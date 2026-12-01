@@ -9,7 +9,7 @@ function merke(){try{localStorage.setItem(K,String(Date.now()))}catch(e){}}
 if(lies())return;
 if(d.getElementById("nlb-h"))return; /* 01.12.: Seite hat schon das Anmeldeformular im Text -> kein Pop-up */
 var el=null,zeigt=false,vorher=null;
-function root(){var s=d.querySelector('link[rel=stylesheet][href$="assets/style.css"]');var h=s?s.getAttribute("href"):"assets/style.css";return h.replace(/assets\/style\.css$/,"")}
+function root(){var s=d.querySelector('link[rel=stylesheet][href*="assets/style.css"]');var h=s?s.getAttribute("href"):"assets/style.css";return h.replace(/assets\/style\.css.*$/,"")}
 function zu(){if(!el)return;el.hidden=true;zeigt=false;merke();d.removeEventListener("keydown",esc);if(vorher&&vorher.focus){try{vorher.focus({preventScroll:true})}catch(e){}}}
 function esc(e){if(e.key==="Escape")zu()}
 function zeige(){

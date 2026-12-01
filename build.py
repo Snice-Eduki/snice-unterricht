@@ -303,7 +303,7 @@ def head(title, desc, url, cover, root="", date=None, article=False, extra_ld=No
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="{SITE}/feed.xml">
 <link rel="icon" type="image/png" href="{root}assets/logo.png">
 <link rel="apple-touch-icon" href="{root}assets/logo.png">
-<link rel="stylesheet" href="{root}assets/style.css">
+<link rel="stylesheet" href="{root}assets/style.css?v=20261201">
 <script>document.documentElement.className+=' js';</script>
 {ld_tags}
 </head><body>
@@ -332,7 +332,7 @@ def foot(root=""):
 <p><a href="{root}index.html">Startseite</a> · <a href="{root}materialien.html">Alle Materialien</a> · <a href="{root}kostenlos.html">Kostenloses Unterrichtsmaterial</a> · <a class="hl" href="{root}tagesaktuell.html">Gratis-News-Blätter</a> · <a href="{root}baukasten.html">Baukasten für Lehrkräfte</a> · <a href="{root}noten.html">Notenrechner</a> · <a href="{root}ueber-mich.html">Über mich</a> · <a href="{root}newsletter.html">Newsletter</a> · <a href="{root}impressum.html">Impressum</a> · <a href="{root}datenschutz.html">Datenschutz</a></p>
 </footer>
 {NAV_SCRIPT}
-<script src="{root}assets/nl.js?v=3" defer></script>
+<script src="{root}assets/nl.js?v=4" defer></script>
 </body></html>"""
 
 
