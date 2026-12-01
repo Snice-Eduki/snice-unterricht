@@ -328,3 +328,109 @@ Seiten 17445, interne Links 1489854, Ziele 26700, Weiterle (Log `Skripte\_homepa
     result = func(*args)
   File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
     raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 23.11. 20:57 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 23.11. 22:54 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 24.11. 00:54 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 24.11. 01:04 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 24.11. 01:36 Homepage-Tageslauf: i18n-Check fehlgeschlagen -> kein Push: .eu/en/ <-> https://snice-unterricht.eu/cz/', 'https://snice-unterricht.eu/en/ <-> https://snice-unterricht.eu/se/', 'https://snice-unterricht.eu/en/ <-> https://snice-unterricht.eu/dk/', 'https://snice-unterri (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 24.11. 02:53 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 24.11. 03:49 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 24.11. 04:53 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 24.11. 06:54 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 24.11. 08:54 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 24.11. 10:53 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 25.11. 03:48 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 25.11. 04:34 Homepage-Tageslauf: i18n-Check fehlgeschlagen -> kein Push: .eu/en/ <-> https://snice-unterricht.eu/cz/', 'https://snice-unterricht.eu/en/ <-> https://snice-unterricht.eu/se/', 'https://snice-unterricht.eu/en/ <-> https://snice-unterricht.eu/dk/', 'https://snice-unterri (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 26.11. 03:48 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 27.11. 03:48 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 27.11. 22:13 Homepage-Tageslauf: i18n-Check fehlgeschlagen -> kein Push: .eu/en/ <-> https://snice-unterricht.eu/cz/', 'https://snice-unterricht.eu/en/ <-> https://snice-unterricht.eu/se/', 'https://snice-unterricht.eu/en/ <-> https://snice-unterricht.eu/dk/', 'https://snice-unterri (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 28.11. 03:49 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 29.11. 03:48 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 30.11. 04:01 Homepage-Tageslauf: build.py fehlgeschlagen: Tagesaktuell: 8 Tage, Auswahl aktiv (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 30.11. 04:31 Homepage-Tageslauf: i18n-Check fehlgeschlagen -> kein Push: .eu/en/ <-> https://snice-unterricht.eu/cz/', 'https://snice-unterricht.eu/en/ <-> https://snice-unterricht.eu/se/', 'https://snice-unterricht.eu/en/ <-> https://snice-unterricht.eu/dk/', 'https://snice-unterri (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 01.12. 03:48 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, cod (Log `Skripte\_homepage_daily.log`)

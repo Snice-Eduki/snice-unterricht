@@ -312,3 +312,21 @@ p.soon{color:var(--muted);text-align:left;margin:0}
 footer.site a.hl{font-weight:800;color:var(--accent)}
 
 @media(min-width:721px){.topnav .links{flex-wrap:wrap;white-space:normal;overflow:visible;justify-content:flex-end;row-gap:4px;gap:6px 14px}}
+
+/* 01.12.: Newsletter-Block auf der Startseite (Anmeldung direkt auf der Seite) */
+.nlblock{max-width:1100px;margin:44px auto;padding:0 16px}
+.nlb-box{position:relative;background:#f6f1e4;border:1px solid #e2d9bd;border-radius:24px;padding:30px 32px 24px;color:#2f5d46}
+.nlb-box h2{margin:0 0 8px;color:#2f5d46}
+.nlb-lead{margin:0 0 14px;max-width:760px;color:#24402f;font-size:17px;line-height:1.5}
+.nlb-badge{position:absolute;top:-22px;right:26px;width:112px;height:112px;border-radius:50%;background:#2f5d46;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:15px;line-height:1.2;transform:rotate(8deg);box-shadow:0 6px 18px rgba(47,93,70,.28);border:4px solid #fff}
+.nlb-form label{display:block;font-weight:700;margin:6px 0 6px}
+.nlb-row{display:flex;gap:10px;flex-wrap:wrap;max-width:620px}
+.nlb-row input{flex:1 1 260px;min-width:0;padding:12px 14px;border:1px solid #b8c2cc;border-radius:12px;font:inherit;background:#fff;color:#111}
+.nlb-row .btn{border:0;cursor:pointer;font:inherit;font-weight:700;padding:12px 26px;border-radius:999px}
+.nlb-hp{position:absolute;left:-9999px}
+.nlb-form .nlb-ein{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:14px 0 0;max-width:760px;font-size:15px;line-height:1.5}
+.nlb-ein input{margin-top:4px;width:20px;height:20px;flex:none}
+.nlb-klein{margin:12px 0 0;font-size:14px;color:#4a6355;max-width:760px}
+.nlb-box a{color:#2f5d46;text-decoration:underline}
+.nlb-row input:focus-visible,.nlb-ein input:focus-visible,.nlb-row .btn:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+@media(max-width:640px){.nlb-box{padding:44px 18px 20px}.nlb-badge{width:92px;height:92px;font-size:13px;top:-34px;right:14px}.nlb-row .btn{width:100%;min-height:48px}.nlb-row input{min-height:48px}}

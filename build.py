@@ -199,6 +199,25 @@ def nl_band(root="", url=""):
             f'<a class="nlb-btn" href="{root}newsletter.html">Jetzt Geschenke sichern</a></div></aside>')
 
 
+def nl_block(root=""):
+    """01.12.: Newsletter-Anmeldung direkt auf der Seite (E-Mail + Haken, Double-Opt-in ueber /api/newsletter)."""
+    return f"""<section class="section nlblock" id="newsletter" aria-labelledby="nlb-h"><div class="nlb-box">
+<div class="nlb-badge" aria-hidden="true"><span>2 Geschenke<br>zum Start</span></div>
+<h2 id="nlb-h">Newsletter für Lehrkräfte</h2>
+<p class="nlb-lead">Etwa alle zwei Wochen eine fertige Idee für deinen Unterricht, die dir Vorbereitungszeit spart. Zur Begrüßung: dein persönlicher 50-%-Gutschein und ein Wunschmaterial gratis. Kostenlos und jederzeit abbestellbar.</p>
+<form class="nlb-form" method="post" action="/api/newsletter">
+<label for="nlb-mail">Deine E-Mail-Adresse</label>
+<div class="nlb-row"><input type="email" id="nlb-mail" name="email" maxlength="200" required autocomplete="email" placeholder="name@schule.de">
+<button class="btn" type="submit">Anmelden</button></div>
+<div class="nlb-hp" aria-hidden="true"><label for="nlb-web">Bitte leer lassen</label><input type="text" id="nlb-web" name="website" tabindex="-1" autocomplete="off"></div>
+<label class="nlb-ein"><input type="checkbox" name="einwilligung" value="1" required>
+<span>Ja, ich möchte den Newsletter von {SITE_NAME} per E-Mail erhalten – mit Unterrichtsideen, Gratis-Material und Hinweisen auf neue Materialien und Angebote. Ich kann mich jederzeit über den Link in jeder Mail abmelden. Näheres in der <a href="{root}datenschutz.html">Datenschutzerklärung</a>.</span></label>
+</form>
+<p class="nlb-klein">Nach dem Absenden bekommst du eine Mail mit einem Bestätigungslink – erst nach deinem Klick bist du angemeldet. Alle Gratis-Materialien bleiben auch ohne Anmeldung frei. <a href="{root}newsletter.html">Mehr zum Newsletter</a></p>
+</div></section>
+"""
+
+
 def topnav(root="", url=""):
     saison = "".join(f'<a href="{root}{s}.html">{SAISON_NAV[s]}</a>' for s in saison_aktuell()[:1])
     return (nl_band(root, url) + f'<header class="topnav" id="topnav">'
@@ -310,10 +329,10 @@ def foot(root=""):
 <p>{TAGLINE}. Alle Materialien im <a href="{SHOP}" rel="noopener">Snice-Shop auf eduki</a> · English materials on <a href="https://www.teacherspayteachers.com/store/snice" rel="noopener">Teachers Pay Teachers</a>.</p>
 {cols}
 <p>Andere Sprachen: <a href="{root}en/" hreflang="en" lang="en">English</a> · <a href="{root}es/" hreflang="es" lang="es">Español</a> · <a href="{root}fr/" hreflang="fr" lang="fr">Français</a> · <a href="{root}it/" hreflang="it" lang="it">Italiano</a> · <a href="{root}material-in-anderen-sprachen.html">Übersicht</a></p>
-<p><a href="{root}index.html">Startseite</a> · <a href="{root}materialien.html">Alle Materialien</a> · <a href="{root}kostenlos.html">Kostenloses Unterrichtsmaterial</a> · <a class="hl" href="{root}tagesaktuell.html">Gratis-News-Blätter</a> · <a href="{root}baukasten.html">Baukasten für Lehrkräfte</a> · <a href="{root}noten.html">Notenrechner</a> · <a href="{root}ueber-mich.html">Über mich</a> · <a href="{root}impressum.html">Impressum</a> · <a href="{root}datenschutz.html">Datenschutz</a></p>
+<p><a href="{root}index.html">Startseite</a> · <a href="{root}materialien.html">Alle Materialien</a> · <a href="{root}kostenlos.html">Kostenloses Unterrichtsmaterial</a> · <a class="hl" href="{root}tagesaktuell.html">Gratis-News-Blätter</a> · <a href="{root}baukasten.html">Baukasten für Lehrkräfte</a> · <a href="{root}noten.html">Notenrechner</a> · <a href="{root}ueber-mich.html">Über mich</a> · <a href="{root}newsletter.html">Newsletter</a> · <a href="{root}impressum.html">Impressum</a> · <a href="{root}datenschutz.html">Datenschutz</a></p>
 </footer>
 {NAV_SCRIPT}
-<script src="{root}assets/nl.js?v=2" defer></script>
+<script src="{root}assets/nl.js?v=3" defer></script>
 </body></html>"""
 
 
@@ -1881,6 +1900,7 @@ def render_index(posts=None):
     out += f"""
 
 {blog_html}
+{nl_block()}
 <section class="section faq">
 <h2>Häufige Fragen</h2>
 {faq_html}
