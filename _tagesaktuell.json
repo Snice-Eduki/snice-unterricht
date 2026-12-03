@@ -1617,6 +1617,171 @@
      "foto": "Ichwarsnur, CC BY-SA 4.0, Wikimedia Commons"
     }
    ]
+  },
+  {
+   "datum": "2026-12-03",
+   "themen": [
+    {
+     "id": "o1",
+     "titel": "Starkregen in Los Angeles",
+     "fach": "Erdkunde",
+     "teaser": "Los Angeles, USA: Ein Unwetter hat in Südkalifornien viele Straßen überflutet.",
+     "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_starkregen-los-angeles.jpg",
+     "foto": "Camiloarenivar, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o2",
+     "titel": "Die Innenministerkonferenz in Hamburg",
+     "fach": "Politik",
+     "teaser": "Hamburg, Deutschland: In Hamburg hat die Innenministerkonferenz begonnen.",
+     "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_innenministerkonferenz-hamburg.jpg",
+     "foto": "Llez, CC BY-SA 3.0, Wikimedia Commons"
+    },
+    {
+     "id": "o3",
+     "titel": "So viele Pakete wie noch nie",
+     "fach": "Wirtschaft",
+     "teaser": "Hannover, Deutschland: Der Paketdienst DHL hat in Deutschland an einem Tag rund 13 Millionen Pakete sortiert.",
+     "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_paketrekord.jpg",
+     "foto": "Flocci Nivis, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o4",
+     "titel": "Ein Museum in Kassel wird erneuert",
+     "fach": "Geschichte",
+     "teaser": "Kassel, Deutschland: Ein Museum in Kassel soll saniert und neu gestaltet werden.",
+     "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_museum-kassel.jpg",
+     "foto": "Olgi87, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o5",
+     "titel": "Ein Rechenzentrum in Wenzenbach?",
+     "fach": "Erdkunde",
+     "teaser": "Wenzenbach, Deutschland: In der Gemeinde gibt es Widerstand gegen ein geplantes Rechenzentrum.",
+     "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-03/Tagesaktuell_2026-12-03_rechenzentrum-wenzenbach.jpg",
+     "foto": "H.Helmlechner, CC BY-SA 4.0, Wikimedia Commons"
+    }
+   ]
   }
  ]
 }
