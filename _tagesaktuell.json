@@ -2447,6 +2447,134 @@
    "datum": "2026-12-08",
    "themen": [
     {
+     "id": "o8",
+     "titel": "Wehrhafte Demokratie: Wie schützt sich das Grundgesetz?",
+     "fach": "Politik · Demokratiebildung",
+     "teaser": "Das Blatt erklärt, wie sich das Grundgesetz gegen Feinde der Demokratie schützt.",
+     "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-wehrhafte-demokratie.jpg",
+     "foto": "FalkoMD, CC BY-SA 2.0, Wikimedia Commons"
+    },
+    {
+     "id": "o9",
+     "titel": "Gewaltenteilung: Wer kontrolliert eine Landesregierung?",
+     "fach": "Politik · Demokratiebildung",
+     "teaser": "Das Blatt erklärt, wer eine Landesregierung kontrolliert.",
+     "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-gewaltenteilung-landesregierung.jpg",
+     "foto": "FalkoMD, CC BY-SA 2.0, Wikimedia Commons"
+    },
+    {
+     "id": "o10",
+     "titel": "Was ist Rechtsextremismus? Erkennen und handeln",
+     "fach": "Politik · Demokratiebildung",
+     "teaser": "Das Blatt erklärt Merkmale von Rechtsextremismus und wie man handelt.",
+     "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-rechtsextremismus-erkennen.jpg",
+     "foto": "FalkoMD, CC BY-SA 2.0, Wikimedia Commons"
+    },
+    {
+     "id": "o11",
+     "titel": "Aus der Geschichte lernen: Weimarer Republik und 1933",
+     "fach": "Geschichte · Politik",
+     "teaser": "Das Blatt zeigt, wie 1933 die Demokratie endete und was das Grundgesetz daraus lernt.",
+     "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_demokratie-weimar-1933-lehren.jpg",
+     "foto": "Erich Greiser, 1918, gemeinfrei, Wikimedia Commons"
+    },
+    {
      "id": "o7",
      "titel": "Das steht im AfD-Programm für die Schule in Sachsen-Anhalt",
      "fach": "Politik · Demokratiebildung",
