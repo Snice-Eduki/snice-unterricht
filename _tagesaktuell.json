@@ -2442,6 +2442,171 @@
      "foto": "Strubbl, CC BY-SA 4.0, Wikimedia Commons"
     }
    ]
+  },
+  {
+   "datum": "2026-12-08",
+   "themen": [
+    {
+     "id": "o1",
+     "titel": "Audi und das Werk Neckarsulm",
+     "fach": "Wirtschaft",
+     "teaser": "Neckarsulm, Deutschland: Audi will in seinem Werk auch künftig Autos bauen.",
+     "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_audi-neckarsulm.jpg",
+     "foto": "qwesy, CC BY 3.0, Wikimedia Commons"
+    },
+    {
+     "id": "o2",
+     "titel": "Wasserstoff-Brand in Rotterdam",
+     "fach": "Naturwissenschaften",
+     "teaser": "Rotterdam, Niederlande: Im größten Hafen Europas hat eine Leitung für Wasserstoff gebrannt.",
+     "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserstoff-rotterdam.jpg",
+     "foto": "Olivier Cleynen, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o3",
+     "titel": "Konferenz über Wasser",
+     "fach": "Erdkunde",
+     "teaser": "Abu Dhabi, Vereinigte Arabische Emirate: Heute beginnt eine große Konferenz über Wasser.",
+     "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_wasserkonferenz-abu-dhabi.jpg",
+     "foto": "Wadiia, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o4",
+     "titel": "Neue Bilder aus dem Weltraum",
+     "fach": "Naturwissenschaften",
+     "teaser": "San Francisco, USA: Ein neues Teleskop im Weltraum hat die ersten Bilder geschickt.",
+     "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_weltraumteleskop-bilder.jpg",
+     "foto": "NASA/Chris Gunn, Public domain, Wikimedia Commons"
+    },
+    {
+     "id": "o5",
+     "titel": "Hochmoor: Boden des Jahres",
+     "fach": "Biologie",
+     "teaser": "Braunschweig, Deutschland: Das Hochmoor ist der Boden des Jahres 2027.",
+     "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_hochmoor-boden.jpg",
+     "foto": "HHAssistants, CC BY-SA 4.0, Wikimedia Commons"
+    }
+   ]
   }
  ]
 }
