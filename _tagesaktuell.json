@@ -2447,6 +2447,38 @@
    "datum": "2026-12-08",
    "themen": [
     {
+     "id": "o7",
+     "titel": "Das steht im AfD-Programm für die Schule in Sachsen-Anhalt",
+     "fach": "Politik · Demokratiebildung",
+     "teaser": "Das Blatt zeigt, was im AfD-Programm für die Schule steht, wörtlich zitiert, mit Einschätzungen und Aufgaben.",
+     "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-08/Tagesaktuell_2026-12-08_afd-programm-schule-sachsen-anhalt.jpg",
+     "foto": "FalkoMD, CC BY-SA 2.0, Wikimedia Commons"
+    },
+    {
      "id": "o6",
      "titel": "Sachsen-Anhalt: Erstmals stellt die AfD den Ministerpräsidenten",
      "fach": "Politik · Demokratiebildung",
