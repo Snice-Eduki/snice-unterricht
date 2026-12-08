@@ -202,8 +202,8 @@ def nl_band(root="", url=""):
 def nl_block(root=""):
     """01.12.: Newsletter-Anmeldung direkt auf der Seite (E-Mail + Haken, Double-Opt-in ueber /api/newsletter)."""
     return f"""<section class="section nlblock" id="newsletter" aria-labelledby="nlb-h"><div class="nlb-box">
-<div class="nlb-badge" aria-hidden="true"><span>2 Geschenke<br>zum Start</span></div>
-<h2 id="nlb-h">Newsletter für Lehrkräfte</h2>
+<div class="nlb-badge" aria-hidden="true"><span>Exklusive<br>Vorteile</span></div>
+<h2 id="nlb-h">Der <span class="hw">Newsletter</span> für Lehrkräfte</h2>
 <p class="nlb-lead">Etwa alle zwei Wochen eine fertige Idee für deinen Unterricht, die dir Vorbereitungszeit spart. Zur Begrüßung: dein persönlicher 50-%-Gutschein und ein Wunschmaterial gratis. Kostenlos und jederzeit abbestellbar.</p>
 <form class="nlb-form" method="post" action="/api/newsletter">
 <label for="nlb-mail">Deine E-Mail-Adresse</label>
@@ -223,6 +223,7 @@ def topnav(root="", url=""):
     return (nl_band(root, url) + f'<header class="topnav" id="topnav">'
             f'<a class="brand" href="{root}index.html" aria-label="{SITE_NAME} – Startseite">'
             f'<img src="{root}assets/logo-h.png" alt="{SITE_NAME}" width="303" height="97"></a>'
+            f'<input type="checkbox" id="mnu" class="mnu-cb" aria-label="Menü"><label for="mnu" class="menubtn"><span>Menü</span></label>'
             f'<nav class="links">'
             f'<a class="hl" href="{root}tagesaktuell.html">Gratis-News-Blätter</a>'
             f'<a href="{root}materialien.html">Materialien</a>'
@@ -1835,8 +1836,9 @@ def hero_html(mats):
 <form class="searchwrap" action="materialien.html" method="get" role="search">
 <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path></svg>
 <input name="q" type="search" placeholder="Thema suchen: z. B. St. Martin, Igel, Bruchrechnung …" autocomplete="off" aria-label="Materialien durchsuchen">
+<button class="sbtn" type="submit">Suchen</button>
 </form>
-{hero_sale()}<p class="btnrow"><a class="btn" href="{cta_href}">{cta}</a><a class="btn ghost" href="materialien.html">Alle Materialien</a></p>
+{hero_sale()}<p class="btnrow"><a class="btn" href="{cta_href}">{cta}</a><a class="btn ghost" href="materialien.html">Alle {nfmt(n_all)} Materialien ansehen</a></p>
 <nav class="wege" aria-label="Schnell zum Ziel"><a class="w1" href="{cta_href}">{cta}</a><a href="kostenlos.html">Gratis-Material</a><a href="newsletter.html">Newsletter + Geschenke</a><a href="noten.html">Notenrechner</a><a href="materialien.html">Alle Materialien</a><a href="https://eduki.com/de/shop/400839" target="_blank" rel="noopener">eduki-Shop</a></nav>
 <ul class="trust"><li><b>{nfmt(n_all // 100 * 100)}+</b> Materialien</li><li><b>{nfmt(n_ls // 10 * 10)}+</b> Lesespurgeschichten</li><li><b>Lösungen</b> inklusive</li><li><b>Kl. 1–10</b> alle Fächer</li></ul>
 </div>
@@ -1876,7 +1878,7 @@ def render_index(posts=None):
 </section>"""
 
     fach_tiles = "".join(
-        f'<a class="fach-tile" href="{fach_slug(f)}.html"><span class="fname">{html.escape(f)}</span>'
+        f'<a class="fach-tile" href="{fach_slug(f)}.html"><span class="fb" aria-hidden="true">{html.escape(f[:1].upper())}</span><span class="fname">{html.escape(f)}</span>'
         f'<span class="fn">{nfmt(n)} Materialien</span></a>'
         for f, n in sorted(fach_c.items(), key=lambda x: -x[1]) if n >= 10)
     kl_chips = "".join(f'<a class="chip big" href="klasse-{n}.html">{n}. Klasse<span class="n">{nfmt(kl_c[n])}</span></a>'

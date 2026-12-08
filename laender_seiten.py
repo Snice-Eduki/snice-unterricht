@@ -61,6 +61,7 @@ def seite(g, code, ordner, lang, name):
     out = out.replace('<html lang="de">', f'<html lang="{lang}">').replace('"inLanguage": "de"', f'"inLanguage": "{lang}"').replace('content="de_DE"', f'content="{lang}"')
     out = out.replace("</head>", hreflang_block(g) + "</head>", 1)
     top = g["topnav"]("../", url)
+    top = top.replace('<span>Menü</span>', '<span>Menu</span>').replace('aria-label="Menü"', 'aria-label="Menu"')
     out = out.split("</head><body>")[0] + "</head><body>\n" + top + "\n"
     bsp = "".join(f'<li><a href="{E(m["url"])}" target="_blank" rel="noopener">{E(m["title"])}</a></li>' for m in S.get("materials", []))
     andere = " ".join(f'<a href="{"../" + d + "/" if d else "../"}" hreflang="{l}" lang="{l}">{E(n)}</a>' for c, d, l, n in menue_liste() if c != code)

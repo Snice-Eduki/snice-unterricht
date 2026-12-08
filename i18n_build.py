@@ -1240,6 +1240,10 @@ def head_i18n(lang, title, desc, url, key, depth, extra_ld=(), og_img="", robots
 """
 
 
+MENU_LBL = {"de": "Menü", "es": "Menú", "sv": "Meny", "da": "Meny", "no": "Meny", "fi": "Valikko", "hu": "Menü", "cz": "Nabídka", "sk": "Ponuka",
+            "pl": "Menu", "nl": "Menu", "fr": "Menu", "it": "Menu", "en": "Menu"}
+
+
 def topnav_i18n(lang, key, depth):
     t = T[lang]; pre = lang_root(lang, depth); P = PAGES.get(lang, {})
     links = [(P.get("all"), t["all"]), (P.get("free"), t["free_nav"])]
@@ -1256,6 +1260,7 @@ def topnav_i18n(lang, key, depth):
     store = TPT_STORE if lang == "en" else B.SHOP.replace("/de/", f"/{lang}/")
     return (f'<header class="topnav" id="topnav"><a class="brand" href="{pre}./" aria-label="Snice – {esc(t["home"])}">'
             f'<img src="{site_root(depth)}assets/logo-h.png" alt="Snice" width="303" height="97"></a>'
+            f'<input type="checkbox" id="mnu" class="mnu-cb" aria-label="{esc(MENU_LBL.get(lang, "Menu"))}"><label for="mnu" class="menubtn"><span>{esc(MENU_LBL.get(lang, "Menu"))}</span></label>'
             f'<nav class="links" aria-label="{esc(t["nav_label"])}">{nav}<a href="{store}" target="_blank" rel="noopener">{esc(t["store"])}</a></nav>'
             f'{switcher(key, lang, site_root(depth))}</header>')
 
@@ -1354,7 +1359,8 @@ def search_box(lang, form=False):
            '<path d="M21 21l-4.3-4.3"></path></svg>')
     if form:
         return (f'<form class="searchwrap" action="{PAGES[lang]["all"]}.html" method="get" role="search">{svg}'
-                f'<input name="q" type="search" placeholder="{esc(t["search_ph"])}" autocomplete="off" aria-label="{esc(t["search_label"])}"></form>')
+                f'<input name="q" type="search" placeholder="{esc(t["search_ph"])}" autocomplete="off" aria-label="{esc(t["search_label"])}">'
+                f'<button class="sbtn" type="submit" aria-label="{esc(t["search_label"])}"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path></svg></button></form>')
     return (f'<div class="searchwrap">{svg}<input id="q" type="search" placeholder="{esc(t["search_ph"])}" '
             f'autocomplete="off" aria-label="{esc(t["search_label"])}"></div>')
 
@@ -1542,7 +1548,7 @@ def render_home(lang):
             sel = sort_items([it for it in items if it["fam"] == f])
             body += sec(lang, t[f], t["fam_blurb"][f], P[f], sel, len(sel))
     cc = collections.Counter(it["cat"] for it in items)
-    tiles = "".join(f'<a class="fach-tile" href="{P["cat:" + c]}.html"><span class="fname">{esc(CAT_NAME[lang][c])}</span>'
+    tiles = "".join(f'<a class="fach-tile" href="{P["cat:" + c]}.html"><span class="fb" aria-hidden="true">{esc(CAT_NAME[lang][c][:1].upper())}</span><span class="fname">{esc(CAT_NAME[lang][c])}</span>'
                     f'<span class="fn">{esc(t["n_items"].format(n=cc[c]))}</span></a>' for c in CATS if P.get("cat:" + c))
     body += (f'<section class="section"><div class="sec-head"><div><h2>{esc(t["by_subject"])}</h2><p class="lead">{esc(t["by_subject_lead"])}</p></div></div>'
              f'<div class="fachgrid">{tiles}</div></section>\n')

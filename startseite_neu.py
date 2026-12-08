@@ -38,9 +38,9 @@ def teile(fach_tiles, kl_chips, neu_html, lp_html):
     a = ('<div class="kach">' + "".join(f'<a class="{c}" href="{h}"><b>{t}</b><span>{s}</span></a>' for c, t, s, h in schnell) + "</div>")
     return f"""{CSS}
 <div class="sn">
-<section><h2>Nach Fach stöbern</h2><p class="sub">Alles zu deinem Fach auf einer Seite.</p>
+<section><h2>Nach Fach <span class="hw">stöbern</span></h2><p class="sub">Alles zu deinem Fach auf einer Seite.</p>
 <div class="fachgrid">{fach_tiles}</div>
-<p><a class="mehr" href="materialien.html">Alle Fächer ansehen</a></p>
+<p class="fmore"><a class="mehr" href="materialien.html">Alle Fächer &amp; Filter →</a></p>
 <div class="chips">{kl_chips}</div></section>
 <section><div class="pak"><div><h2>Materialpakete</h2><p>Komplette Themenpakete zum halben Einzelpreis.</p></div>
 <a class="mehr" href="materialpakete.html">Pakete ansehen</a></div></section>

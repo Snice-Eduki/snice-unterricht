@@ -399,3 +399,102 @@ footer.site a.hl{font-weight:800;color:var(--accent)}
   .article-wrap{padding-left:14px;padding-right:14px}
   .mat .buy{flex-direction:column;align-items:stretch}.mat .buy .btn{width:100%;text-align:center}
 }
+
+/* ---------- 08.12.2026 Design v2 (Vorbild: runde Karten, Nunito, Handschrift-Akzent, Menue-/Sprach-Pillen) ---------- */
+@font-face{font-family:"Nunito";src:url(fonts/nunito.woff2) format("woff2");font-weight:200 1000;font-style:normal;font-display:swap}
+@font-face{font-family:"SniceHand";src:url(fonts/hand.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{--font:"Nunito",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--hw:#c2672a;--hand:"SniceHand","Segoe Script","Bradley Hand",cursive;--soft-blue:#e7eef8;--soft-card:#f3f5f9}
+.hw,.hero2 h1 span,.sn h2 .hw{font-family:var(--hand);font-weight:400;color:var(--hw);letter-spacing:0;font-size:1.12em}
+.mnu-cb{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+.menubtn,.sbtn{display:none}
+.fach-tile .fb{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;color:#fff;font-weight:800;font-size:21px;margin-bottom:8px;background:#2f6a5e}
+.fach-tile:nth-child(8n+1) .fb{background:#2b5d8a}.fach-tile:nth-child(8n+2) .fb{background:#b0561a}.fach-tile:nth-child(8n+3) .fb{background:#8a5a2b}
+.fach-tile:nth-child(8n+4) .fb{background:#2f6a5e}.fach-tile:nth-child(8n+5) .fb{background:#7a5a1e}.fach-tile:nth-child(8n+6) .fb{background:#6b4a8a}
+.fach-tile:nth-child(8n+7) .fb{background:#1f2d4f}.fach-tile:nth-child(8n+8) .fb{background:#4a5f7a}
+.fach-tile{border-radius:24px}
+.sn .fmore{margin:14px 0 0}.sn .fmore a.mehr{background:none;color:var(--accent);padding:0;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.hero2 .collage:before{content:"";position:absolute;left:50%;bottom:0;width:34%;max-width:170px;aspect-ratio:3/4;transform:translateX(-50%);z-index:6;background:url(avatar.webp) center bottom/contain no-repeat;pointer-events:none}
+.nlb-box{border-radius:28px;background:var(--soft-blue);border-color:#d3e0f1;color:#1b3a5c}
+.nlb-box h2,.nlb-box a{color:#1b3a5c}
+.nlb-badge{background:#e8913a;color:#1b2a44;border-color:#fff}
+.nlb-row .btn{background:var(--accent);color:#fff}
+@media(min-width:721px){.hero2 .collage:before{display:none}.sn .kach a,.sn .pak,.sn .haken div,.sn .schritte div{border-radius:24px}}
+@media(max-width:720px){
+  body{font-size:17px;background:#fff}
+  /* Kopf: Bildbanner mit Logo, darunter Menue- und Sprach-Pille */
+  .topnav{position:relative;display:flex;flex-direction:column;align-items:center;height:auto;padding:0 0 14px;gap:0;background:#fff;box-shadow:0 2px 14px rgba(20,40,70,.08);border-bottom:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .topnav .brand{order:1;width:100%;height:200px;border-radius:0;box-shadow:none;padding:0;justify-content:center;align-items:center;position:relative;overflow:hidden;
+    background:radial-gradient(120% 90% at 50% 40%,#fff 0%,#eef3f9 55%,#e3ebf5 100%)}
+  .topnav .brand:before,.topnav .brand:after{content:"";position:absolute;top:-6px;bottom:-6px;width:42%;opacity:.95;background-repeat:no-repeat;background-size:78px auto}
+  .topnav .brand:before{left:-6px;transform:rotate(-7deg);background-image:url(hero/2324381.webp),url(hero/2341186.webp),url(hero/2348548.webp);background-position:6px 4px,52px 112px,-4px 150px}
+  .topnav .brand:after{right:-6px;transform:rotate(7deg);background-image:url(hero/2324800.webp),url(hero/2341189.webp),url(hero/2324483.webp);background-position:calc(100% - 4px) 6px,calc(100% - 50px) 110px,calc(100% + 6px) 148px}
+  .topnav .brand img{position:relative;z-index:2;height:78px;width:auto;max-width:78%;background:rgba(255,255,255,.93);border-radius:22px;padding:10px 16px;box-shadow:0 6px 22px rgba(20,40,70,.16)}
+  .menubtn{order:2;display:inline-flex;align-items:center;justify-content:center;gap:10px;margin:16px auto 10px;min-height:48px;padding:0 38px;border-radius:999px;background:#eef2f7;color:#1b2a44;font-weight:700;font-size:17px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .menubtn:after{content:"";width:9px;height:9px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+  .mnu-cb:checked+.menubtn:after{transform:rotate(-135deg) translate(-2px,-2px)}
+  .mnu-cb:focus-visible+.menubtn{outline:3px solid #f0b429;outline-offset:2px}
+  .topnav #langmenu,.topnav .langsw{order:3;margin:0 auto;position:relative}
+  .topnav #langmenu .lmb{min-height:48px;padding:0 22px;border:0;border-radius:999px;background:#e7eef8;color:#1b2a44;font-size:17px;gap:12px;justify-content:center;min-width:190px}
+  .topnav #langmenu .lml{position:absolute;left:50%;right:auto;top:calc(100% + 8px);transform:translateX(-50%);width:min(88vw,340px);border-radius:20px}
+  .topnav .langsw{border:0;background:#e7eef8;border-radius:999px;padding:6px}
+  .topnav .links{order:4;display:none;flex-direction:column;align-items:stretch;width:100%;padding:14px 16px 4px;gap:8px;overflow:visible;-webkit-mask-image:none;mask-image:none;white-space:normal}
+  .mnu-cb:checked~.links{display:flex}
+  .topnav .links a{justify-content:center;text-align:center;min-height:50px;border-radius:18px;background:#f3f5f9;font-size:17px;font-weight:700;white-space:normal;padding:6px 14px}
+  .topnav .links a.hl{background:var(--accent);color:#fff!important}
+  .nlband{font-size:13.5px}
+  /* Hero-Karte */
+  .hero2{display:flex;flex-direction:column;margin:20px 14px 0;padding:22px 18px 26px;gap:0;border-radius:28px;max-width:none;
+    background:linear-gradient(165deg,#e4edf9 0%,#eef2fa 52%,#fbeee0 100%);box-shadow:0 10px 36px rgba(30,60,100,.10)}
+  .hero2 .collage{order:-1;position:relative;height:270px;width:100%;max-width:none;margin:0 0 14px}
+  .hero2 .collage a{border-radius:12px;box-shadow:0 10px 26px rgba(30,50,90,.22);width:38%}
+  .hero2 .collage .c1{left:1%;top:8%;transform:rotate(-7deg)}
+  .hero2 .collage .c2{right:1%;top:2%;left:auto;transform:rotate(6deg)}
+  .hero2 .collage .c0{right:6%;left:auto;top:auto;bottom:0;width:34%;transform:rotate(4deg);z-index:7}
+  .hero2 .collage .c3,.hero2 .collage .c4{display:none}
+  .hero2.noimg .collage{display:block;height:210px}
+  .hero2 .collage:before{width:44%;max-width:190px;left:42%;z-index:5}
+  .hero2 .eyebrow{font-size:15px;text-transform:none;letter-spacing:0;color:#1b2a44;font-weight:800;line-height:1.55;margin:4px 0 12px}
+  .hero2 h1{font-size:38px;line-height:1.16;letter-spacing:-.02em;color:#1b2a44;margin:0 0 16px}
+  .hero2 .sub{font-size:18px;line-height:1.6;color:#55607a;margin:0 0 22px}
+  .hero2 .searchwrap{display:block;position:relative;margin:0 0 14px;max-width:none;background:#fff;border-radius:22px;padding:8px;box-shadow:0 6px 22px rgba(30,60,100,.10)}
+  .hero2 .searchwrap svg{display:none}
+  .hero2 .searchwrap input[type=search]{border:0;box-shadow:none;background:transparent;padding:14px 12px;min-height:50px;font-size:17px;border-radius:14px}
+  .hero2 .sbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;margin-top:4px;border:0;border-radius:999px;background:var(--accent);color:#fff;font:inherit;font-weight:800;font-size:18px;cursor:pointer}
+  .hero2 .sbtn svg{display:block;position:static;transform:none;width:22px;height:22px;stroke:#fff}
+  .hero2 .btnrow{display:flex;margin:0}
+  .hero2 .btnrow .btn:not(.ghost){display:none}
+  .hero2 .btnrow .ghost{width:100%;min-height:54px;text-align:center;border:2px solid #1b2a44;background:transparent;color:#1b2a44;border-radius:999px;font-weight:800;font-size:17px;line-height:1.25;padding:8px 16px}
+  .hero2 .wege,.hero2 .trust{display:none}
+  /* Newsletter-Karte */
+  .nlblock{margin:64px auto 36px;padding:0 14px}
+  .nlb-box{padding:0 20px 24px;border-radius:28px}
+  .nlb-badge{position:relative;top:-46px;right:auto;margin:0 auto -26px;width:112px;height:112px;font-size:15px;transform:rotate(-8deg);box-shadow:0 8px 22px rgba(30,50,90,.2)}
+  .nlb-box h2{font-size:30px;line-height:1.2}
+  .nlb-lead{font-size:17px;color:#2a4263}
+  .nlb-form label{color:#1b2a44}
+  .nlb-row{display:block;max-width:none}
+  .nlb-row input{width:100%;min-height:54px;border-radius:18px;border:1.5px solid #c3d1e4;margin:0 0 14px}
+  .nlb-row .btn{width:auto;min-height:50px;padding:0 30px;margin-top:6px}
+  .nlb-form .nlb-ein{font-size:16px;color:#2a4263}
+  .nlb-klein{color:#4a6385}
+  /* Faecher als grosse Karten */
+  .sn h2{text-align:center;font-size:30px;color:#1b2a44}
+  .sn .sub{text-align:center}
+  .sn section{margin-top:56px}
+  .sn .fachgrid{grid-template-columns:1fr;gap:14px}
+  .fach-tile{align-items:center;text-align:center;background:var(--soft-card);border:0;border-radius:26px;padding:26px 18px 24px}
+  .fach-tile .fb{width:64px;height:64px;font-size:30px;margin-bottom:12px}
+  .fach-tile .fname{font-size:20px;font-weight:800;color:#1b2a44}
+  .fach-tile .fn{font-size:15px}
+  .sn .fmore{text-align:center}
+  .sn .chips{justify-content:center}
+}
+@media(max-width:720px){
+  /* Gratis-Aktionen: wischbare Kartenreihe, damit Hero und Faecher weiter oben bleiben */
+  .akgrid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -12px;padding:2px 12px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .akgrid::-webkit-scrollbar{display:none}
+  .akgrid>.akt{flex:0 0 88%;scroll-snap-align:center;border-radius:24px}
+  .topnav .brand:before,.topnav .brand:after{opacity:.55;background-size:66px auto}
+  .topnav .brand:after{background-image:url(hero/2324800.webp),url(hero/2341189.webp),url(hero/2324483.webp)}
+}
+@media(max-width:720px){.grid-home{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px;scroll-padding-left:14px}}
