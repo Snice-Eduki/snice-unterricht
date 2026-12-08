@@ -1730,6 +1730,8 @@ def render_free_de():
 </section>
 {B.chips_html(mats)}
 <main>
+{__import__("gratis_aktionen").aktionen_html("")}
+{__import__("gratis_aktionen").box("")}
 <div class="grid" id="grid"{grid_attr}>
 {chr(10).join(B.cat_card_html(m) for m in static)}
 </div>

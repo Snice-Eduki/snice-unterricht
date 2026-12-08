@@ -89,7 +89,8 @@ def home_block(root=""):
             f'<p class="dt">{_datum(t["datum"])}</p>'
             f'<form class="ws" onsubmit="var v=this.t.value;if(v)location.href=v;return false"><label for="ta_sel">Thema wählen</label>'
             f'<select id="ta_sel" name="t">{opts}</select><button type="submit">Zum Arbeitsblatt</button></form>'
-            f'<a class="alle" href="{root}tagesaktuell.html">Alle Nachrichten-Blätter</a></section>')
+            f'<a class="alle" href="{root}tagesaktuell.html">Alle Nachrichten-Blätter</a></section>'
+            + __import__("gratis_aktionen").aktionen_html(root))
 
 
 def schnell(root=""):
@@ -134,7 +135,8 @@ def render(g):
     for th in heute["themen"]:
         karten += (f'<article class="tk" id="{_cid(heute, th)}"><img src="{e(th["thumb"])}" alt="Deckblatt: {e(th["titel"])}" loading="lazy" width="424" height="600">'
                    f'<div class="b"><span class="fach">{e(th["fach"])}</span><h3>{e(th["titel"])}</h3><p>{e(th["teaser"])}</p>'
-                   + _stufen_html(th) + f'<span class="nach">Foto: {e(th["foto"])}</span></div></article>')
+                   + _stufen_html(th) + f'<span class="nach">Foto: {e(th["foto"])}</span>'
+                   '<a class="nlhint" href="newsletter.html">Neue Gratis-Blätter per E-Mail: Newsletter</a></div></article>')
     wahl = ""
     if v3:
         wahl = ('<div class="wahl" id="wahl"><fieldset><legend>Klassenstufe</legend><button type="button" data-set="k" data-v="alle" aria-pressed="true">Beide</button>'
@@ -161,6 +163,8 @@ def render(g):
 <nav class="sprung" aria-label="Auf dieser Seite"><a href="#heute">Heute</a><a href="#archiv">Archiv</a><a href="#hinweise">Hinweise</a><a href="newsletter.html">Newsletter</a></nav>
 <h2 id="heute">Heute: {_datum(heute["datum"])}</h2>{wahl}
 <div class="cards">{karten}</div>
+{__import__("gratis_aktionen").box("")}
+{__import__("gratis_aktionen").aktionen_html("")}
 {archiv}
 <h2 id="hinweise">Hinweise</h2>
 <ul><li><strong>Kostenlos und kopierfreundlich:</strong> alle Blätter als PDF, auf Wunsch in der Schwarz-Weiß-Fassung mit wenig Tinte.</li>

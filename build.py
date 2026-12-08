@@ -195,8 +195,8 @@ def nl_band(root="", url=""):
     if slug in NL_BAND_AUS:
         return ""
     return (f'<aside class="nlband" aria-label="Newsletter für Lehrkräfte"><div class="in">'
-            f'<span><b>Newsletter für Lehrkräfte: 2 Geschenke zur Anmeldung</b> – dein 50-%-Gutschein + ein Wunschmaterial gratis</span>'
-            f'<a class="nlb-btn" href="{root}newsletter.html">Jetzt Geschenke sichern</a></div></aside>')
+            f'<span><b>Newsletter für Lehrkräfte: 2 Geschenke zur Anmeldung</b><span class="nlb-rest"> – dein 50-%-Gutschein + ein Wunschmaterial gratis</span></span>'
+            f'<a class="nlb-btn" href="{root}newsletter.html">Geschenke sichern</a></div></aside>')
 
 
 def nl_block(root=""):
@@ -303,7 +303,7 @@ def head(title, desc, url, cover, root="", date=None, article=False, extra_ld=No
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="{SITE}/feed.xml">
 <link rel="icon" type="image/png" href="{root}assets/logo.png">
 <link rel="apple-touch-icon" href="{root}assets/logo.png">
-<link rel="stylesheet" href="{root}assets/style.css?v=20261201">
+<link rel="stylesheet" href="{root}assets/style.css?v=20261208">
 <script>document.documentElement.className+=' js';</script>
 {ld_tags}
 </head><body>
@@ -332,7 +332,7 @@ def foot(root=""):
 <p><a href="{root}index.html">Startseite</a> · <a href="{root}materialien.html">Alle Materialien</a> · <a href="{root}kostenlos.html">Kostenloses Unterrichtsmaterial</a> · <a class="hl" href="{root}tagesaktuell.html">Gratis-News-Blätter</a> · <a href="{root}baukasten.html">Baukasten für Lehrkräfte</a> · <a href="{root}noten.html">Notenrechner</a> · <a href="{root}ueber-mich.html">Über mich</a> · <a href="{root}newsletter.html">Newsletter</a> · <a href="{root}impressum.html">Impressum</a> · <a href="{root}datenschutz.html">Datenschutz</a></p>
 </footer>
 {NAV_SCRIPT}
-<script src="{root}assets/nl.js?v=4" defer></script>
+<script src="{root}assets/nl.js?v=5" defer></script>
 </body></html>"""
 
 
@@ -2540,7 +2540,7 @@ def render_material_page(m, related):
 <p class="meta">Passende Übersichten: <a href="../{fach_slug(fach)}.html">{html.escape(fach)}</a>{(" · " + kl_links) if kl_links else ""} · <a href="../{line_href}">{html.escape(line_name)}</a>{_lp("mat_links", m)}</p>
 </div>
 </div>
-{idee_html}{"<h2>Ähnliche Materialien</h2><div class='grid'>" + rel_html + "</div>" if related else ""}
+{idee_html}{__import__("gratis_aktionen").box("../") if (is_free(m) or gratis_bis(m)) else ""}{"<h2>Ähnliche Materialien</h2><div class='grid'>" + rel_html + "</div>" if related else ""}
 </main>
 """
     page = head(seo_title_de(m, [n for n in nums if 1 <= n <= 13]), meta_desc, url, m.get("cover"), root="../",
@@ -2686,6 +2686,7 @@ def main():
     import laender_seiten; laender_seiten.render(globals())   # 20.11.: Landessprachen-Seiten + Sprachmenue
     import tagesaktuell_seite; tagesaktuell_seite.render(globals())   # 23.11.: Tagesaktuell-Gratis-Arbeitsblaetter zum Nachrichten-Reel
     n_matpages = render_material_pages()
+    import gratis_aktionen; gratis_aktionen.nachbessern(globals())   # 08.12.: Newsletter-Kasten auf statischen Gratis-Seiten
     render_page("impressum", "Impressum", f"""<h1>Impressum</h1>
 <p>Angaben gemäß § 5 DDG:</p>
 <p>{INHABER}<br>{ANSCHRIFT}</p>

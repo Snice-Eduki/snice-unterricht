@@ -99,6 +99,20 @@ def nachbessern(g):
         if len(menue_liste()) > 5:
             t = t.replace("</head>", extra + "</head>", 1)
         open(p, "w", encoding="utf-8").write(t); n += 1
+    # 08.12.2026 Wurzelfix hreflang_rueckverweis: fertig im Repo liegende Marktseiten (texte.json fehlt, seite() laeuft nicht)
+    # tragen den vollen Cluster sonst nicht -> Rueckverweis der Bestandsseiten ins Leere. Cluster hier idempotent einsetzen.
+    MARK2 = "<!--hl-cluster-->"
+    block = MARK2 + hreflang_block(g) + MARK2
+    for c, d, l, nm in NEU:
+        if c not in aktiv(): continue
+        p = os.path.join(out, d, "index.html")
+        if not os.path.exists(p): continue
+        t = open(p, encoding="utf-8").read()
+        t = re.sub(re.escape(MARK2) + ".*?" + re.escape(MARK2), "", t, flags=re.S)
+        if 'rel="alternate" hreflang=' not in t:
+            t = t.replace("</head>", block + "</head>", 1)
+            open(p, "w", encoding="utf-8").write(t)
+        n += 1
     return n
 
 

@@ -330,3 +330,72 @@ footer.site a.hl{font-weight:800;color:var(--accent)}
 .nlb-box a{color:#2f5d46;text-decoration:underline}
 .nlb-row input:focus-visible,.nlb-ein input:focus-visible,.nlb-row .btn:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
 @media(max-width:640px){.nlb-box{padding:44px 18px 20px}.nlb-badge{width:92px;height:92px;font-size:13px;top:-34px;right:14px}.nlb-row .btn{width:100%;min-height:48px}.nlb-row input{min-height:48px}}
+
+/* ---------- 08.12.2026 Mobil v2: klar, kachelig, gut lesbar; Newsletter-Kasten; dauerhafte Gratis-Aktionen ---------- */
+.nlgratis{max-width:1100px;margin:30px auto;padding:0 16px;box-sizing:border-box}
+.nlgratis .nlg-in{background:#f6f1e4;border:1px solid #e2d9bd;border-left:6px solid #2f5d46;border-radius:20px;padding:22px 24px;color:#24402f}
+.nlgratis .nlg-k{margin:0 0 4px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#2f5d46}
+.nlgratis h2{margin:0 0 10px;font-size:clamp(21px,3vw,28px);line-height:1.2;color:#2f5d46}
+.nlgratis .nlg-v{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:6px}
+.nlgratis .nlg-v li{padding-left:28px;position:relative;font-size:16px;line-height:1.4}
+.nlgratis .nlg-v li:before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:#2f5d46;color:#fff;font-size:13px;line-height:20px;text-align:center;font-weight:700}
+.nlgratis label{display:block;font-weight:700;margin:0 0 6px}
+.nlgratis .nlg-row{display:flex;gap:10px;flex-wrap:wrap;max-width:560px}
+.nlgratis .nlg-row input{flex:1 1 220px;min-width:0;min-height:48px;padding:10px 14px;border:1px solid #b8c2cc;border-radius:12px;font:inherit;font-size:16px;background:#fff;color:#111}
+.nlgratis .nlg-row .btn{min-height:48px;border:0;cursor:pointer;font:inherit;font-weight:700;padding:0 26px;border-radius:999px}
+.nlgratis .nlg-ein{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:12px 0 0;font-size:14px;line-height:1.45;max-width:640px}
+.nlgratis .nlg-ein input{margin-top:3px;width:20px;height:20px;flex:none}
+.nlgratis .nlg-klein{margin:10px 0 0;font-size:14px;color:#4a6355}
+.nlgratis a{color:#2f5d46;text-decoration:underline}
+.nlgratis input:focus-visible,.nlgratis .btn:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+.nlgratis .nlb-hp{position:absolute;left:-9999px}
+.aktionen{max-width:1180px;margin:28px auto;padding:0 16px;box-sizing:border-box}
+.aktionen h2{margin:0 0 4px;font-size:clamp(22px,3vw,32px);letter-spacing:-.02em;line-height:1.15}
+.aktionen .aksub{margin:0 0 16px;color:var(--muted);font-size:16px}
+.akgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.akt{display:flex;flex-direction:row;gap:14px;padding:14px;border-radius:20px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-top:4px solid var(--accent)}
+.akt img{width:96px;height:auto;flex:none;align-self:flex-start;border-radius:10px;border:1px solid var(--line);object-fit:cover;aspect-ratio:1/1.41;background:var(--chip)}
+.akt .akb{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1}
+.akt h3{margin:0;font-size:17px;line-height:1.25}.akt p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.4}
+.akt .akg{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--accent);color:#fff;border-radius:999px;padding:2px 10px}
+.akt .akl{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.akt .akl a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--accent);color:var(--accent);font-weight:700;font-size:15px}
+.akt .akl a.pri{background:var(--accent);color:#fff}
+.ta .tk .nlhint{font-size:.85rem;color:#2f5d46;text-decoration:underline;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:720px){
+  html{-webkit-text-size-adjust:100%}
+  body{line-height:1.55}
+  /* schlanke Kopfzeile: Band einzeilig, Navigation als Chips */
+  .nlband .in{padding:6px 12px;gap:4px 10px;justify-content:space-between;text-align:left;flex-wrap:nowrap}
+  .nlband{font-size:13.5px}.nlband .nlb-rest{display:none}
+  .nlband .nlb-btn{padding:0 14px;min-height:38px;font-size:14px}
+  .topnav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line);padding:6px 12px 2px}
+  .topnav .brand img{height:38px;width:auto}
+  .topnav .links{gap:8px;padding:4px 0 8px}
+  .topnav .links a{min-height:40px;padding:0 14px;border-radius:999px;background:var(--chip);font-size:15px;font-weight:600;white-space:nowrap;color:var(--text)}
+  .topnav .links a.hl{background:var(--accent);color:#fff!important}
+  /* Kachelraster statt langer Liste: 2 Spalten */
+  .grid:not(.grid-home){grid-template-columns:repeat(2,1fr);gap:12px;padding-left:12px;padding-right:12px}
+  .grid:not(.grid-home) .card{border-radius:16px}
+  .grid:not(.grid-home) .card-body{padding:10px 11px 12px}
+  .grid:not(.grid-home) .card-body h3{font-size:14.5px;line-height:1.28}
+  .card-meta{font-size:13px}
+  .hero.small{padding:28px 16px 18px}
+  .hero.small h1,.article-wrap h1{font-size:28px;line-height:1.12}
+  .hero.small p.sub{font-size:16px}
+  .section{padding:30px 14px 4px}
+  .crumbs{font-size:14px}
+  /* Gratis-Block + Aktionen als volle Karten */
+  .tablock{margin:14px 12px 0;border-radius:20px}
+  .tablock .ws select,.tablock .ws button{width:100%;min-height:48px}
+  .aktionen{padding:0 12px;margin:22px auto}
+  .akgrid{grid-template-columns:1fr;gap:12px}
+  .akt img{width:84px}
+  .nlgratis{padding:0 12px;margin:22px auto}
+  .nlgratis .nlg-in{padding:18px 16px;border-radius:18px}
+  .nlgratis .nlg-row .btn{width:100%}
+  .ta .cards{gap:14px}
+  .ta .tk{border-radius:18px}
+  .article-wrap{padding-left:14px;padding-right:14px}
+  .mat .buy{flex-direction:column;align-items:stretch}.mat .buy .btn{width:100%;text-align:center}
+}
