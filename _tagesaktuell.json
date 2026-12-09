@@ -2799,6 +2799,171 @@
      "foto": "HHAssistants, CC BY-SA 4.0, Wikimedia Commons"
     }
    ]
+  },
+  {
+   "datum": "2026-12-09",
+   "themen": [
+    {
+     "id": "o1",
+     "titel": "Sachsen-Anhalt: Erstmals stellt die AfD den Ministerpräsidenten",
+     "fach": "Politik · Demokratiebildung",
+     "teaser": "Sachsen-Anhalt, Deutschland: Erstmals stellt die AfD den Ministerpräsidenten und die Minister eines Bundeslandes.",
+     "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_ministerpraesidentenwahl-sachsen-anhalt.jpg",
+     "foto": "FalkoMD, CC BY-SA 2.0, Wikimedia Commons"
+    },
+    {
+     "id": "o2",
+     "titel": "Drittes Kita-Jahr ohne Beiträge",
+     "fach": "Politik",
+     "teaser": "Düsseldorf, Deutschland: Das Land Nordrhein-Westfalen will die Kita für Familien billiger machen.",
+     "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_kita-nordrhein-westfalen.jpg",
+     "foto": "Anil Öztas, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o3",
+     "titel": "Großbritannien: Soziale Medien erst ab 16",
+     "fach": "Medienbildung",
+     "teaser": "London, Großbritannien: Jugendliche unter 16 sollen keine sozialen Medien mehr nutzen dürfen.",
+     "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_soziale-medien-grossbritannien.jpg",
+     "foto": "Colin, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o4",
+     "titel": "Immer mehr Firmen sind pleite",
+     "fach": "Wirtschaft",
+     "teaser": "Neuss, Deutschland: In diesem Jahr sind so viele Firmen pleite wie seit 14 Jahren nicht.",
+     "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_firmenpleiten-deutschland.jpg",
+     "foto": "Paintdog, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o5",
+     "titel": "Kenia: Gericht schützt Daten",
+     "fach": "Politik",
+     "teaser": "Nairobi, Kenia: Ein Gericht hat ein Gesundheitsabkommen mit den USA gestoppt.",
+     "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-09/Tagesaktuell_2026-12-09_gesundheitsdaten-kenia.jpg",
+     "foto": "Kriddl, CC0, Wikimedia Commons"
+    }
+   ]
   }
  ]
 }
