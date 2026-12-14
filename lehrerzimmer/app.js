@@ -106,18 +106,21 @@
   }
   function shareBar(spec, text, url) {
     url = url || baseUrl;
-    var bar = el("div", "sharebar"), file = null;
-    var canvas = card(spec);
-    canvas.toBlob(function (b) {
-      if (b && window.File) file = new File([b], P.slug + ".png", { type: "image/png" });
-    }, "image/png");
+    var bar = el("div", "sharebar"), canvas = null;
+    var draw = function () { return canvas || (canvas = card(spec)); }; /* erst beim Klick zeichnen (Lighthouse TBT) */
+    var mkFile = function () {
+      if (!window.File) return null;
+      var bin = atob(draw().toDataURL("image/png").split(",")[1]), u = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+      return new File([u], P.slug + ".png", { type: "image/png" });
+    };
     var save = function () {
       var a = el("a");
-      a.href = canvas.toDataURL("image/png"); a.download = P.slug + ".png";
+      a.href = draw().toDataURL("image/png"); a.download = P.slug + ".png";
       document.body.appendChild(a); a.click(); a.remove();
     };
     bar.appendChild(btn(U.share, "btn primary", function () {
-      var data = { title: document.title, text: text, url: url };
+      var data = { title: document.title, text: text, url: url }, file = navigator.share && navigator.canShare ? mkFile() : null;
       if (file && navigator.canShare && navigator.canShare({ files: [file] })) data = { files: [file], text: text + " " + url };
       if (navigator.share) navigator.share(data).catch(function (e) { if (e.name !== "AbortError") copy(text + " " + url); });
       else copy(text + " " + url);
