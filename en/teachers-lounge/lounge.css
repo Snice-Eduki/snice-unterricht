@@ -201,3 +201,4 @@ h1{letter-spacing:-.02em}
 .kreide b{font-size:clamp(20px,5.4vw,28px);line-height:1.15;margin:4px 0 6px}
 .kreide .kt .kbtn{display:inline-block;margin-top:12px;background:#ffcc33;color:#232946;font-weight:800;border-radius:999px;padding:10px 20px}
 @keyframes glow{50%{box-shadow:0 0 0 6px rgba(255,204,51,.35),var(--sh)}}
+.s-teacher,.s-kids,.mascot img{will-change:transform}
