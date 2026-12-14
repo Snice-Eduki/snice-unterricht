@@ -1,0 +1,853 @@
+{
+ "start": "elternraum",
+ "startMin": 1140,
+ "kreideTotal": 6,
+ "random": {
+  "wetter": 1,
+  "ball": 1
+ },
+ "items": {
+  "namensschilder": {
+   "name": {
+    "de": "Namensschilder",
+    "en": "Name tags"
+   },
+   "img": "img/icon_namensschilder.png"
+  },
+  "kaffee": {
+   "name": {
+    "de": "Kaffeekanne",
+    "en": "Coffee pot"
+   },
+   "img": "img/icon_kaffee.png"
+  },
+  "elternbrief": {
+   "name": {
+    "de": "Elternbrief",
+    "en": "Parents' letter"
+   },
+   "img": "img/icon_elternbrief.png"
+  },
+  "fehlzettel": {
+   "name": {
+    "de": "Entschuldigungszettel",
+    "en": "Absence note"
+   },
+   "img": "img/icon_fehlzettel.png"
+  }
+ },
+ "combine": [],
+ "quests": [
+  {
+   "text": {
+    "de": "Elternabend, 19:00 Uhr: Bring Herrn Brandt und die Elternsprecherin auf eine Linie – oder beende den Abend früh.",
+    "en": "Parents' evening, 7 pm: get Mr Brandt and the parent rep on the same page – or end the evening early."
+   },
+   "if": "start4",
+   "done": "ende"
+  }
+ ],
+ "intro": [
+  {
+   "say": {
+    "de": "19:00 Uhr. Elternabend. Zwölf Stühle in Kindergröße für zwanzig Erwachsene. Ein Vater hat schon die Arme verschränkt.",
+    "en": "7 pm. Parents' evening. Twelve child-sized chairs for twenty adults. One father already has his arms crossed."
+   }
+  },
+  {
+   "set": "start4"
+  }
+ ],
+ "scenes": {
+  "elternraum": {
+   "bg": "img/elternraum.png",
+   "name": {
+    "de": "Klassenzimmer am Abend",
+    "en": "Classroom at night"
+   },
+   "spots": [
+    {
+     "id": "pult4",
+     "x": 12,
+     "y": 43,
+     "w": 28,
+     "h": 27,
+     "name": {
+      "de": "Lehrerpult",
+      "en": "Teacher's desk"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Auf dem Pult liegen Namensschilder. Niemand will eines tragen.",
+         "en": "Name tags on the desk. Nobody wants to wear one."
+        }
+       }
+      ],
+      "take": [
+       {
+        "if": [
+         "!ns_da"
+        ],
+        "then": [
+         {
+          "set": "ns_da"
+         },
+         {
+          "give": "namensschilder"
+         },
+         {
+          "say": {
+           "de": "Du nimmst die Namensschilder. Sie kleben schlechter als jede Ausrede.",
+           "en": "You take the name tags. They stick worse than any excuse."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Du hast sie schon.",
+           "en": "Already have them."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "brandt",
+     "x": 46,
+     "y": 36,
+     "w": 12,
+     "h": 52,
+     "name": {
+      "de": "Herr Brandt",
+      "en": "Mr Brandt"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Herr Brandt hat die Arme verschränkt und das Handy bereit. Er hat Fragen. Viele.",
+         "en": "Mr Brandt has crossed arms and phone ready. He has questions. Many."
+        }
+       }
+      ],
+      "talk": [
+       {
+        "dialog": "brandt"
+       }
+      ],
+      "use:kaffee": [
+       {
+        "if": [
+         "liste_ok"
+        ],
+        "then": [
+         {
+          "ende": "harmonie"
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Herr Brandt: 'Kaffee? Erst will ich wissen, wer hier die Liste führt.'",
+           "en": "Mr Brandt: 'Coffee? First I want to know who keeps the list.'"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "img": "img/brandt.png"
+    },
+    {
+     "id": "ehlers",
+     "x": 66,
+     "y": 36,
+     "w": 12,
+     "h": 52,
+     "name": {
+      "de": "Frau Ehlers",
+      "en": "Mrs Ehlers"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Frau Ehlers ist Elternsprecherin. Sie lächelt immer. Das ist beunruhigend.",
+         "en": "Mrs Ehlers is parent rep. She always smiles. Unsettling."
+        }
+       }
+      ],
+      "talk": [
+       {
+        "dialog": "ehlers"
+       }
+      ],
+      "use:elternbrief": [
+       {
+        "if": [
+         "!eb_ok"
+        ],
+        "then": [
+         {
+          "set": "eb_ok"
+         },
+         {
+          "ende": "kurz"
+         }
+        ],
+        "else": []
+       }
+      ]
+     },
+     "img": "img/ehlers.png"
+    },
+    {
+     "id": "tafel4",
+     "x": 41,
+     "y": 11,
+     "w": 31,
+     "h": 20,
+     "name": {
+      "de": "Tafel",
+      "en": "Blackboard"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "An der Tafel steht noch die Mathe-Hausaufgabe. Niemand fragt danach. Ein Wunder.",
+         "en": "Maths homework still on the board. Nobody asks. A miracle."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_tafel4"
+        ],
+        "then": [
+         {
+          "kreide": "tafel4"
+         },
+         {
+          "set": "k_tafel4"
+         },
+         {
+          "say": {
+           "de": "In der Rinne: Kreide. Wenigstens die hält durch.",
+           "en": "Chalk in the tray."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nichts mehr.",
+           "en": "Nothing more."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "fensterbank4",
+     "x": 0,
+     "y": 31,
+     "w": 11,
+     "h": 34,
+     "name": {
+      "de": "Fensterbank",
+      "en": "Window sill"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Eine Pflanze und ein vergessenes Pausenbrot aus dem letzten Halbjahr.",
+         "en": "A plant and a forgotten sandwich from last term."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_fb4"
+        ],
+        "then": [
+         {
+          "kreide": "fensterbank4"
+         },
+         {
+          "set": "k_fb4"
+         },
+         {
+          "say": {
+           "de": "Neben dem Brot: Kreide.",
+           "en": "Chalk next to the sandwich."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Leer.",
+           "en": "Empty."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "zkueche",
+     "x": 0,
+     "y": 80,
+     "w": 16,
+     "h": 18,
+     "name": {
+      "de": "➡ Teeküche",
+      "en": "➡ Kitchenette"
+     },
+     "on": {
+      "use": [
+       {
+        "time": 3
+       },
+       {
+        "goto": "teekueche"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zflur4",
+     "x": 83,
+     "y": 80,
+     "w": 17,
+     "h": 18,
+     "name": {
+      "de": "➡ Flur",
+      "en": "➡ Corridor"
+     },
+     "on": {
+      "use": [
+       {
+        "time": 3
+       },
+       {
+        "goto": "abendflur"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "teekueche": {
+   "bg": "img/teekueche.png",
+   "name": {
+    "de": "Teeküche",
+    "en": "Kitchenette"
+   },
+   "spots": [
+    {
+     "id": "kaffeemaschine",
+     "x": 21,
+     "y": 33,
+     "w": 9,
+     "h": 22,
+     "name": {
+      "de": "Kaffeemaschine",
+      "en": "Coffee machine"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Die Maschine blinkt 'Entkalken'. Seit März.",
+         "en": "The machine blinks 'descale'. Since March."
+        }
+       }
+      ],
+      "take": [
+       {
+        "if": [
+         "!kaffee_da"
+        ],
+        "then": [
+         {
+          "set": "kaffee_da"
+         },
+         {
+          "give": "kaffee"
+         },
+         {
+          "say": {
+           "de": "Du nimmst die Kanne. Heißer Kaffee ist die einzige Diplomatie, die immer funktioniert.",
+           "en": "You take the pot. Hot coffee is the only diplomacy that always works."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Die Kanne hast du.",
+           "en": "You have the pot."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "tassen",
+     "x": 30,
+     "y": 12,
+     "w": 30,
+     "h": 20,
+     "name": {
+      "de": "Tassenregal",
+      "en": "Mug shelf"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Alle Tassen gehören jemandem. Keiner weiß wem.",
+         "en": "All mugs belong to somebody. Nobody knows whom."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_tassen"
+        ],
+        "then": [
+         {
+          "kreide": "tassen"
+         },
+         {
+          "set": "k_tassen"
+         },
+         {
+          "say": {
+           "de": "Hinter den Tassen: Kreide.",
+           "en": "Chalk behind the mugs."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nichts.",
+           "en": "Nothing."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "kuehlschrank",
+     "x": 82,
+     "y": 16,
+     "w": 17,
+     "h": 67,
+     "name": {
+      "de": "Kühlschrank",
+      "en": "Fridge"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Ein Zettel: 'Wer Joghurt nimmt, bekommt Post.' Es ist Post gekommen.",
+         "en": "A note: 'Who takes yoghurt gets mail.' Mail came."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_kuehl"
+        ],
+        "then": [
+         {
+          "kreide": "kuehlschrank"
+         },
+         {
+          "set": "k_kuehl"
+         },
+         {
+          "say": {
+           "de": "Hinter dem Joghurt: Kreide. Ein Kühlschrank-Geheimnis.",
+           "en": "Chalk behind the yoghurt."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Leer.",
+           "en": "Empty."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "zzurueck4",
+     "x": 40,
+     "y": 82,
+     "w": 20,
+     "h": 16,
+     "name": {
+      "de": "⬅ Zurück",
+      "en": "⬅ Back"
+     },
+     "on": {
+      "use": [
+       {
+        "time": 2
+       },
+       {
+        "goto": "elternraum"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "abendflur": {
+   "bg": "img/abendflur.png",
+   "name": {
+    "de": "Abendflur",
+    "en": "Evening corridor"
+   },
+   "spots": [
+    {
+     "id": "pinnwand4",
+     "x": 31,
+     "y": 23,
+     "w": 23,
+     "h": 23,
+     "name": {
+      "de": "Pinnwand",
+      "en": "Notice board"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Ein Elternbrief hängt schief. Die Antwort ist längst überfällig.",
+         "en": "A parents' letter hangs crooked. Replies are long overdue."
+        }
+       }
+      ],
+      "take": [
+       {
+        "if": [
+         "!eb_da"
+        ],
+        "then": [
+         {
+          "set": "eb_da"
+         },
+         {
+          "give": "elternbrief"
+         },
+         {
+          "say": {
+           "de": "Du nimmst den Elternbrief ab. Er ist ein Kompromiss zwischen Hoffnung und Kopierer.",
+           "en": "You take the letter. A compromise between hope and the copier."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Du hast ihn.",
+           "en": "You have it."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "automat",
+     "x": 56,
+     "y": 23,
+     "w": 18,
+     "h": 47,
+     "name": {
+      "de": "Getränkeautomat",
+      "en": "Vending machine"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Der Automat nimmt nur passende Münzen. Und Hoffnung.",
+         "en": "The machine takes exact coins. And hope."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_aut"
+        ],
+        "then": [
+         {
+          "kreide": "automat"
+         },
+         {
+          "set": "k_aut"
+         },
+         {
+          "say": {
+           "de": "Im Ausgabefach: Kreide. Der Automat hat Humor.",
+           "en": "Chalk in the tray."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nichts mehr.",
+           "en": "Nothing more."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "bank4",
+     "x": 27,
+     "y": 54,
+     "w": 27,
+     "h": 20,
+     "name": {
+      "de": "Bank",
+      "en": "Bench"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Hier haben schon viele Eltern auf einen Termin gewartet. Und viele Lehrer auf Feierabend.",
+         "en": "Many parents waited here for an appointment. Many teachers for closing time."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_bank4"
+        ],
+        "then": [
+         {
+          "kreide": "bank4"
+         },
+         {
+          "set": "k_bank4"
+         },
+         {
+          "say": {
+           "de": "Unter der Bank: Kreide.",
+           "en": "Chalk under the bench."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nichts.",
+           "en": "Nothing."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "zzurueck5",
+     "x": 40,
+     "y": 82,
+     "w": 20,
+     "h": 16,
+     "name": {
+      "de": "⬅ Klassenzimmer",
+      "en": "⬅ Classroom"
+     },
+     "on": {
+      "use": [
+       {
+        "goto": "elternraum"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "dialogs": {
+  "ehlers": {
+   "start": [
+    {
+     "if": "liste_ok",
+     "node": "c"
+    },
+    {
+     "node": "a"
+    }
+   ],
+   "nodes": {
+    "a": {
+     "who": {
+      "de": "Frau Ehlers",
+      "en": "Mrs Ehlers"
+     },
+     "say": {
+      "de": "Wunderbar, dass Sie da sind! Wir brauchen die Namensschilder, sonst weiß niemand, wer wessen Eltern ist. Und eine Anwesenheitsliste.",
+      "en": "Wonderful you're here! We need the name tags, or nobody knows whose parents are whose. And an attendance list."
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Hier die Namensschilder.",
+        "en": "Here are the name tags."
+       },
+       "if": [
+        "has:namensschilder"
+       ],
+       "do": [
+        {
+         "set": "liste_ok"
+        },
+        {
+         "give": "fehlzettel"
+        }
+       ],
+       "next": "c"
+      },
+      {
+       "text": {
+        "de": "Ich hole sie gleich.",
+        "en": "Fetching them."
+       },
+       "if": [
+        "!has:namensschilder"
+       ]
+      },
+      {
+       "text": {
+        "de": "Später.",
+        "en": "Later."
+       }
+      }
+     ]
+    },
+    "c": {
+     "who": {
+      "de": "Frau Ehlers",
+      "en": "Mrs Ehlers"
+     },
+     "say": {
+      "de": "Perfekt, die Liste steht. Herr Brandt wirkt etwas gereizt. Ein Kaffee wirkt bei ihm Wunder.",
+      "en": "Perfect, the list is done. Mr Brandt seems tense. Coffee works wonders on him."
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Verstanden.",
+        "en": "Understood."
+       }
+      }
+     ]
+    }
+   }
+  },
+  "brandt": {
+   "start": [
+    {
+     "node": "a"
+    }
+   ],
+   "nodes": {
+    "a": {
+     "who": {
+      "de": "Herr Brandt",
+      "en": "Mr Brandt"
+     },
+     "say": {
+      "de": "Ich habe drei Fragen zu den Noten, zwei zur Hausaufgabe und eine zur Raumtemperatur. Gibt es hier etwas zu trinken?",
+      "en": "I have three questions on grades, two on homework and one on room temperature. Anything to drink here?"
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Hier, ein Kaffee.",
+        "en": "Here, a coffee."
+       },
+       "if": [
+        "has:kaffee",
+        "liste_ok"
+       ],
+       "do": [
+        {
+         "ende": "harmonie"
+        }
+       ]
+      },
+      {
+       "text": {
+        "de": "Gleich, einen Moment.",
+        "en": "In a moment."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "endings": {
+  "harmonie": {
+   "title": {
+    "de": "Ende: Der Friedenskaffee",
+    "en": "Ending: The Peace Coffee"
+   },
+   "text": {
+    "de": "Herr Brandt trinkt. Seine Arme lösen sich. Die Fragen werden zu einer. Der Elternabend endet pünktlich. Niemand versteht, wie.",
+    "en": "Mr Brandt drinks. His arms relax. The questions become one. The evening ends on time. Nobody understands how."
+   }
+  },
+  "kurz": {
+   "title": {
+    "de": "Ende: Der kurze Abend",
+    "en": "Ending: The Short Evening"
+   },
+   "text": {
+    "de": "Du verteilst den Elternbrief. Alle lesen ihn, nicken und gehen. Der Abend dauert elf Minuten. Frau Ehlers lächelt immer noch.",
+    "en": "You hand out the letter. Everyone reads it, nods and leaves. The evening lasts eleven minutes. Mrs Ehlers still smiles."
+   }
+  }
+ }
+}

@@ -1,0 +1,1031 @@
+{
+ "start": "schulhof",
+ "startMin": 565,
+ "kreideTotal": 6,
+ "random": {
+  "wetter": 3,
+  "ball": 2
+ },
+ "items": {
+  "muenze": {
+   "name": {
+    "de": "Euro-Münze",
+    "en": "Euro coin"
+   },
+   "img": "img/icon_muenze.png"
+  },
+  "taschenlampe": {
+   "name": {
+    "de": "Taschenlampe",
+    "en": "Torch"
+   },
+   "img": "img/icon_taschenlampe.png"
+  },
+  "besen": {
+   "name": {
+    "de": "Besen",
+    "en": "Broom"
+   },
+   "img": "img/icon_besen.png"
+  },
+  "ball": {
+   "name": {
+    "de": "Fußball",
+    "en": "Football"
+   },
+   "img": "img/icon_ball.png"
+  },
+  "pfeife": {
+   "name": {
+    "de": "Trillerpfeife",
+    "en": "Whistle"
+   },
+   "img": "img/icon_pfeife.png"
+  },
+  "kellerschluessel": {
+   "name": {
+    "de": "Kellerschlüssel",
+    "en": "Cellar key"
+   },
+   "img": "img/icon_kellerschluessel.png"
+  }
+ },
+ "combine": [],
+ "quests": [
+  {
+   "text": {
+    "de": "Pausenaufsicht: Die Schulglocke ist ausgefallen. Beende die Pause pünktlich (Sicherung oder andere Lösung).",
+    "en": "Break duty: the school bell is dead. End the break on time (fuse box or another way)."
+   },
+   "if": "start2",
+   "done": "ende"
+  }
+ ],
+ "intro": [
+  {
+   "say": {
+    "de": "9:25 Uhr. Große Pause, du hast Aufsicht. Die Schulglocke schweigt seit einer Viertelstunde. 300 Kinder wissen das bereits. Du als Letzter.",
+    "en": "9:25 am. Big break, you are on duty. The bell has been silent for a quarter of an hour. 300 children know. You are the last to."
+   }
+  },
+  {
+   "set": "start2"
+  }
+ ],
+ "scenes": {
+  "schulhof": {
+   "bg": "img/schulhof.png",
+   "name": {
+    "de": "Schulhof",
+    "en": "Schoolyard"
+   },
+   "spots": [
+    {
+     "id": "bank",
+     "x": 13,
+     "y": 46,
+     "w": 14,
+     "h": 14,
+     "name": {
+      "de": "Bank",
+      "en": "Bench"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Eine Bank mit Graffiti-Resten. Darunter etwas Glänzendes.",
+         "en": "A bench with graffiti remains. Something shiny underneath."
+        }
+       }
+      ],
+      "take": [
+       {
+        "if": [
+         "!muenze_da"
+        ],
+        "then": [
+         {
+          "set": "muenze_da"
+         },
+         {
+          "give": "muenze"
+         },
+         {
+          "say": {
+           "de": "Ein Euro. Das ist mehr Trinkgeld, als der Beruf je abwirft.",
+           "en": "One euro. More tip than this job ever yields."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nur noch Kaugummi.",
+           "en": "Only gum left."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "baum",
+     "x": 0,
+     "y": 0,
+     "w": 40,
+     "h": 44,
+     "name": {
+      "de": "Kastanie",
+      "en": "Chestnut tree"
+     },
+     "on": {
+      "look": [
+       {
+        "if": [
+         "!ball_ok",
+         "!has:ball"
+        ],
+        "then": [
+         {
+          "say": {
+           "de": "Irgendwo im dichten Laub blitzt etwas Weißes: der Fußball. Seit dem Frühjahr. Er hat sich eingelebt.",
+           "en": "Something white gleams in the dense leaves: the football. Since spring. It has settled in."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Ein Baum. Er sieht erleichtert aus.",
+           "en": "A tree. It looks relieved."
+          }
+         }
+        ]
+       }
+      ],
+      "use": [
+       {
+        "say": {
+         "de": "Hochklettern ist keine Dienstpflicht. Zum Glück.",
+         "en": "Climbing is not in the job description. Thankfully."
+        }
+       }
+      ],
+      "use:besen": [
+       {
+        "if": [
+         "!ball_ok",
+         "!has:ball"
+        ],
+        "then": [
+         {
+          "give": "ball"
+         },
+         {
+          "time": 3
+         },
+         {
+          "say": {
+           "de": "Ein gezielter Stoß mit dem Besenstiel. Der Ball fällt dir direkt in die Hände. Die Kinder jubeln, ohne zu wissen, warum.",
+           "en": "A precise poke. The ball drops into your hands. Children cheer without knowing why."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Der Baum hat genug erlebt.",
+           "en": "The tree has been through enough."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "kinder",
+     "x": 58,
+     "y": 62,
+     "w": 38,
+     "h": 26,
+     "name": {
+      "de": "Fußballgruppe",
+      "en": "Football group"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Sieben Kinder, ein Tor, null Ball. Die Diskussion über Schuld läuft seit zehn Minuten.",
+         "en": "Seven kids, one goal, no ball. The blame debate has run for ten minutes."
+        }
+       }
+      ],
+      "talk": [
+       {
+        "dialog": "kinder"
+       }
+      ],
+      "use:pfeife": [
+       {
+        "if": [
+         "!pfiff"
+        ],
+        "then": [
+         {
+          "set": "pfiff"
+         },
+         {
+          "ende": "pfeife"
+         }
+        ],
+        "else": []
+       }
+      ],
+      "use:ball": [
+       {
+        "drop": "ball"
+       },
+       {
+        "set": "ball_ok"
+       },
+       {
+        "give": "pfeife"
+       },
+       {
+        "time": 2
+       },
+       {
+        "say": {
+         "de": "Sie nehmen den Ball und vergessen dich augenblicklich. Aus Dankbarkeit stecken sie dir eine Trillerpfeife zu. Auch das ist Anerkennung.",
+         "en": "They take the ball and forget you at once. In gratitude they hand you a whistle. Also a kind of appreciation."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "id": "tt",
+     "x": 50,
+     "y": 38,
+     "w": 23,
+     "h": 20,
+     "name": {
+      "de": "Tischtennisplatte",
+      "en": "Table tennis"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Der Tisch hat ein Netz, aber keinen Schläger. Typisch.",
+         "en": "The table has a net but no bat. Typical."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_tt"
+        ],
+        "then": [
+         {
+          "kreide": "tt"
+         },
+         {
+          "set": "k_tt"
+         },
+         {
+          "say": {
+           "de": "Unter der Platte klebt ein Stück Kreide. Der Hausmeister behauptet, das sei Kunst.",
+           "en": "Chalk stuck under the table."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Mehr Kunst gibt es hier nicht.",
+           "en": "No more art here."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "muell",
+     "x": 28,
+     "y": 44,
+     "w": 6,
+     "h": 13,
+     "name": {
+      "de": "Mülleimer",
+      "en": "Bin"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Ein Mülleimer. Er hat Dinge gesehen.",
+         "en": "A bin. It has seen things."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_muell"
+        ],
+        "then": [
+         {
+          "kreide": "muell"
+         },
+         {
+          "set": "k_muell"
+         },
+         {
+          "say": {
+           "de": "Zwischen Pausenbroten: Kreide. Du bist nicht stolz, aber erfolgreich.",
+           "en": "Chalk among lunch scraps."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nichts mehr.",
+           "en": "Nothing more."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "zhalle",
+     "x": 35,
+     "y": 74,
+     "w": 30,
+     "h": 22,
+     "name": {
+      "de": "➡ Zur Pausenhalle",
+      "en": "➡ To break hall"
+     },
+     "on": {
+      "use": [
+       {
+        "time": 2
+       },
+       {
+        "goto": "pausenhalle"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "pausenhalle": {
+   "bg": "img/pausenhalle.png",
+   "name": {
+    "de": "Pausenhalle",
+    "en": "Break hall"
+   },
+   "spots": [
+    {
+     "id": "kiosk",
+     "x": 11,
+     "y": 14,
+     "w": 27,
+     "h": 45,
+     "name": {
+      "de": "Kiosk (Frau Brandt)",
+      "en": "Kiosk (Mrs Brandt)"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Frau Brandt verkauft seit 19 Jahren Brötchen und Meinungen. Die Meinungen sind kostenlos.",
+         "en": "Mrs Brandt has sold rolls and opinions for 19 years. Opinions are free."
+        }
+       }
+      ],
+      "talk": [
+       {
+        "dialog": "brandt"
+       }
+      ]
+     }
+    },
+    {
+     "id": "automat",
+     "x": 39,
+     "y": 27,
+     "w": 13,
+     "h": 39,
+     "name": {
+      "de": "Getränkeautomat",
+      "en": "Vending machine"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Er nimmt Münzen, gibt Dosen und manchmal beides nicht.",
+         "en": "It takes coins and gives cans, sometimes neither."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_auto"
+        ],
+        "then": [
+         {
+          "kreide": "automat"
+         },
+         {
+          "set": "k_auto"
+         },
+         {
+          "say": {
+           "de": "Hinter dem Ausgabefach steckt ein Stück Kreide. Der Automat gibt es nicht gern her.",
+           "en": "Chalk behind the dispensing flap."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Keine weitere Kreide. Auch kein Getränk.",
+           "en": "No more chalk. No drink either."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "brett",
+     "x": 52,
+     "y": 23,
+     "w": 25,
+     "h": 24,
+     "name": {
+      "de": "Schwarzes Brett",
+      "en": "Notice board"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "'Kellerschlüssel bitte bei Frau Brandt. Nicht bei Herrn Kowalke. Er weiß warum.' Ein Kreidestück klebt am Rand.",
+         "en": "'Cellar key from Mrs Brandt. Not Mr Kowalke. He knows why.'"
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_brett"
+        ],
+        "then": [
+         {
+          "kreide": "brett"
+         },
+         {
+          "set": "k_brett"
+         },
+         {
+          "say": {
+           "de": "Du löst das Kreidestück vom Brett. Eine Zeitung wäre nützlicher gewesen.",
+           "en": "You peel the chalk off."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nur noch Aushänge.",
+           "en": "Just notices."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "zkeller",
+     "x": 82,
+     "y": 23,
+     "w": 18,
+     "h": 48,
+     "name": {
+      "de": "Kellertür",
+      "en": "Cellar door"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Eine Metalltür. Hinter ihr liegt die Wahrheit über die Schulglocke. Oder zumindest die Sicherung.",
+         "en": "A metal door. Behind it lies the truth about the bell. Or at least the fuse."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "has:kellerschluessel"
+        ],
+        "then": [
+         {
+          "time": 3
+         },
+         {
+          "goto": "keller"
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Abgeschlossen. Heute ist offenbar der Tag der verschlossenen Türen.",
+           "en": "Locked. Apparently today is the day of locked doors."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "zhof",
+     "x": 33,
+     "y": 60,
+     "w": 36,
+     "h": 38,
+     "name": {
+      "de": "⬅ Zum Schulhof",
+      "en": "⬅ To schoolyard"
+     },
+     "on": {
+      "use": [
+       {
+        "time": 2
+       },
+       {
+        "goto": "schulhof"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "keller": {
+   "bg": "img/keller.png",
+   "name": {
+    "de": "Hausmeisterkeller",
+    "en": "Caretaker's cellar"
+   },
+   "spots": [
+    {
+     "id": "sicherung",
+     "x": 56,
+     "y": 20,
+     "w": 22,
+     "h": 34,
+     "name": {
+      "de": "Sicherungskasten",
+      "en": "Fuse box"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Ein grauer Kasten mit 40 Schaltern. Einer steht schief. Natürlich der falsche, nein: der richtige.",
+         "en": "A grey box with 40 switches. One is crooked. Of course the right one."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!has:taschenlampe"
+        ],
+        "then": [
+         {
+          "say": {
+           "de": "Es ist dunkel. Du tastest an etwas Warmem und beschließt, nichts mehr anzufassen.",
+           "en": "It's dark. You touch something warm and decide to touch nothing else."
+          }
+         }
+        ],
+        "else": [
+         {
+          "ende": "gong"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "besen",
+     "x": 88,
+     "y": 54,
+     "w": 12,
+     "h": 32,
+     "name": {
+      "de": "Besen",
+      "en": "Broom"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Ein Besen. Die Lehrkraft in dir nennt ihn Lehrmittel.",
+         "en": "A broom. The teacher in you calls it teaching aid."
+        }
+       }
+      ],
+      "take": [
+       {
+        "if": [
+         "!besen_da"
+        ],
+        "then": [
+         {
+          "set": "besen_da"
+         },
+         {
+          "give": "besen"
+         },
+         {
+          "say": {
+           "de": "Du nimmst den Besen. Er sieht dich an wie ein erfahrener Kollege.",
+           "en": "You take the broom."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Du hast ihn schon.",
+           "en": "You already have it."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "werkbank",
+     "x": 0,
+     "y": 48,
+     "w": 37,
+     "h": 40,
+     "name": {
+      "de": "Werkbank",
+      "en": "Workbench"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Eine Werkbank voller Werkzeug und Gerüchte.",
+         "en": "A workbench full of tools and rumours."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_bank"
+        ],
+        "then": [
+         {
+          "kreide": "werkbank"
+         },
+         {
+          "set": "k_bank"
+         },
+         {
+          "say": {
+           "de": "In einer Dose Schrauben: ein Stück Kreide. Der Hausmeister weiß es und schweigt.",
+           "en": "Chalk in a tin of screws."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nur Schrauben.",
+           "en": "Only screws."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "regal",
+     "x": 27,
+     "y": 11,
+     "w": 26,
+     "h": 35,
+     "name": {
+      "de": "Regal",
+      "en": "Shelf"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Kartons mit Beschriftungen von 1994.",
+         "en": "Boxes labelled 1994."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_regal"
+        ],
+        "then": [
+         {
+          "kreide": "regal"
+         },
+         {
+          "set": "k_regal"
+         },
+         {
+          "say": {
+           "de": "Hinter einem Karton: Kreide. Jahrgang 1994, noch brauchbar.",
+           "en": "Chalk, vintage 1994."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nur noch Staub.",
+           "en": "Just dust."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "zurueck4",
+     "x": 32,
+     "y": 64,
+     "w": 43,
+     "h": 34,
+     "name": {
+      "de": "⬆ Zur Pausenhalle",
+      "en": "⬆ To break hall"
+     },
+     "on": {
+      "use": [
+       {
+        "goto": "pausenhalle"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "dialogs": {
+  "kinder": {
+   "start": [
+    {
+     "if": "ball_ok",
+     "node": "c"
+    },
+    {
+     "if": "has:ball",
+     "node": "b"
+    },
+    {
+     "node": "a"
+    }
+   ],
+   "nodes": {
+    "a": {
+     "who": {
+      "de": "Kind",
+      "en": "Kid"
+     },
+     "say": {
+      "de": "Der Ball ist im Baum, Herr Lehrer! Können Sie nicht einfach … hochspringen?",
+      "en": "The ball is in the tree! Can't you just … jump?"
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Ich finde eine Lösung.",
+        "en": "I'll find a solution."
+       }
+      },
+      {
+       "text": {
+        "de": "Springen gehört nicht zu meinen Kernkompetenzen.",
+        "en": "Jumping is not a core competence."
+       }
+      }
+     ]
+    },
+    "b": {
+     "who": {
+      "de": "Kind",
+      "en": "Kid"
+     },
+     "say": {
+      "de": "Der Ball! Wirklich? Sie sind der Beste! Der Zweitbeste. Der Beste ist Herr Kowalke.",
+      "en": "The ball! Really? You're the best! Second best. The best is Mr Kowalke."
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Bitte sehr.",
+        "en": "You're welcome."
+       }
+      }
+     ]
+    },
+    "c": {
+     "who": {
+      "de": "Kind",
+      "en": "Kid"
+     },
+     "say": {
+      "de": "Jetzt streiten wir über die Mannschaften. Aber friedlich. Fast.",
+      "en": "Now we argue about teams. Peacefully. Almost."
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Fast reicht.",
+        "en": "Almost is enough."
+       }
+      }
+     ]
+    }
+   }
+  },
+  "brandt": {
+   "start": [
+    {
+     "if": "taschenlampe_da",
+     "node": "d"
+    },
+    {
+     "if": "key_da",
+     "node": "c"
+    },
+    {
+     "node": "a"
+    }
+   ],
+   "nodes": {
+    "a": {
+     "who": {
+      "de": "Frau Brandt",
+      "en": "Mrs Brandt"
+     },
+     "say": {
+      "de": "Na? Die Glocke, ja? Ich hör nichts, das ist der beste Teil meines Tages. Der Kellerschlüssel hängt bei mir. Unterschrift reicht.",
+      "en": "The bell, yes? I hear nothing, best part of my day. The cellar key hangs here. A signature will do."
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Hier meine Unterschrift. Den Schlüssel, bitte.",
+        "en": "Here's my signature. The key, please."
+       },
+       "do": [
+        {
+         "set": "key_da"
+        },
+        {
+         "give": "kellerschluessel"
+        }
+       ],
+       "next": "c"
+      },
+      {
+       "text": {
+        "de": "Später.",
+        "en": "Later."
+       }
+      }
+     ]
+    },
+    "c": {
+     "who": {
+      "de": "Frau Brandt",
+      "en": "Mrs Brandt"
+     },
+     "say": {
+      "de": "Im Keller ist es dunkel. Eine Taschenlampe gibt's bei mir für einen Euro. Alle Lampen sind Rückläufer der Schulleitung.",
+      "en": "It's dark in the cellar. Torches cost one euro. All returned items from the principal's office."
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Hier, ein Euro.",
+        "en": "Here's a euro."
+       },
+       "if": [
+        "has:muenze"
+       ],
+       "do": [
+        {
+         "drop": "muenze"
+        },
+        {
+         "give": "taschenlampe"
+        },
+        {
+         "set": "taschenlampe_da"
+        }
+       ],
+       "next": "d"
+      },
+      {
+       "text": {
+        "de": "Ich habe keinen Euro.",
+        "en": "I don't have a euro."
+       },
+       "if": [
+        "!has:muenze"
+       ]
+      },
+      {
+       "text": {
+        "de": "Danke, vorerst.",
+        "en": "Thanks, for now."
+       }
+      }
+     ]
+    },
+    "d": {
+     "who": {
+      "de": "Frau Brandt",
+      "en": "Mrs Brandt"
+     },
+     "say": {
+      "de": "Viel Erfolg. Wenn die Sicherung geht, jubelt die Schule. Sie dürfen den Applaus ruhig annehmen.",
+      "en": "Good luck. When the fuse is back the school cheers. Do take the applause."
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Danke.",
+        "en": "Thanks."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "endings": {
+  "gong": {
+   "title": {
+    "de": "Ende: Der Gong",
+    "en": "Ending: The Gong"
+   },
+   "text": {
+    "de": "Mit einem Klacken springt die Sicherung zurück. Oben schrillt die Glocke. 300 Kinder erschrecken, 28 Lehrkräfte atmen auf. Du auch.",
+    "en": "The fuse clicks back. Upstairs the bell shrills. 300 kids startle, 28 teachers exhale. So do you."
+   },
+   "next": "ch3"
+  },
+  "pfeife": {
+   "title": {
+    "de": "Ende: Die Pfeife",
+    "en": "Ending: The Whistle"
+   },
+   "text": {
+    "de": "Ein langer Pfiff. Die Schule gehorcht schneller als je der Glocke. Vielleicht solltest du einfach immer pfeifen.",
+    "en": "One long blast. The school obeys faster than it ever obeyed the bell. Maybe just whistle always."
+   },
+   "next": "ch3"
+  }
+ }
+}
