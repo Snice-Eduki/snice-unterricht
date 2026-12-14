@@ -1,0 +1,901 @@
+{
+ "start": "konferenzraum",
+ "startMin": 900,
+ "kreideTotal": 6,
+ "random": {
+  "wetter": 1,
+  "ball": 1
+ },
+ "items": {
+  "kekse": {
+   "name": {
+    "de": "Keksdose",
+    "en": "Biscuit tin"
+   },
+   "img": "img/icon_kekse.png"
+  },
+  "stempel": {
+   "name": {
+    "de": "Schulstempel",
+    "en": "School stamp"
+   },
+   "img": "img/icon_stempel.png"
+  },
+  "protokoll": {
+   "name": {
+    "de": "Protokollvorlage",
+    "en": "Minutes template"
+   },
+   "img": "img/icon_protokoll.png"
+  },
+  "tagesordnung": {
+   "name": {
+    "de": "Tagesordnung",
+    "en": "Agenda"
+   },
+   "img": "img/icon_tagesordnung.png"
+  }
+ },
+ "combine": [],
+ "quests": [
+  {
+   "text": {
+    "de": "Gesamtkonferenz, 15:00 Uhr: Das Protokoll muss bis zum Ende unterschrieben sein – oder die Konferenz endet früher.",
+    "en": "Staff meeting, 3 pm: the minutes must be signed by the end – or the meeting ends sooner."
+   },
+   "if": "start3",
+   "done": "ende"
+  }
+ ],
+ "intro": [
+  {
+   "say": {
+    "de": "15:00 Uhr. Gesamtkonferenz. Tagesordnung: 14 Punkte, davon 11 mit dem Titel 'Verschiedenes'. Du hast Protokolldienst. Natürlich hast du den.",
+    "en": "3 pm. Staff meeting. Agenda: 14 items, 11 of them titled 'Any other business'. You have minute duty. Of course you do."
+   }
+  },
+  {
+   "set": "start3"
+  }
+ ],
+ "scenes": {
+  "konferenzraum": {
+   "bg": "img/konferenzraum.png",
+   "name": {
+    "de": "Konferenzraum",
+    "en": "Meeting room"
+   },
+   "spots": [
+    {
+     "id": "sideboard",
+     "x": 4,
+     "y": 49,
+     "w": 20,
+     "h": 22,
+     "name": {
+      "de": "Sideboard",
+      "en": "Sideboard"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Kaffeekanne und eine Keksdose. Beides streng bewacht von Kollegin Maurer.",
+         "en": "Coffee pot and a biscuit tin. Both guarded sternly by a colleague."
+        }
+       }
+      ],
+      "take": [
+       {
+        "if": [
+         "!kekse_da"
+        ],
+        "then": [
+         {
+          "set": "kekse_da"
+         },
+         {
+          "give": "kekse"
+         },
+         {
+          "say": {
+           "de": "Du nimmst die Keksdose. Niemand widerspricht. Alle schauen auf ihr Handy.",
+           "en": "You take the tin. Nobody objects. Everyone is looking at their phone."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nur noch Krümel.",
+           "en": "Only crumbs."
+          }
+         }
+        ]
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_side"
+        ],
+        "then": [
+         {
+          "kreide": "sideboard"
+         },
+         {
+          "set": "k_side"
+         },
+         {
+          "say": {
+           "de": "Unter der Kaffeekanne klebt Kreide. Eine Spende des Kollegiums, vermutlich unfreiwillig.",
+           "en": "Chalk under the coffee pot."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Mehr Kreide gibt es nicht. Mehr Kaffee schon.",
+           "en": "No more chalk. More coffee though."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "tisch",
+     "x": 28,
+     "y": 57,
+     "w": 45,
+     "h": 20,
+     "name": {
+      "de": "Konferenztisch",
+      "en": "Meeting table"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Zwölf Stühle, sechzehn Kollegen. Mathematik passt hier nicht.",
+         "en": "Twelve chairs, sixteen colleagues. Maths does not apply here."
+        }
+       }
+      ],
+      "use": [
+       {
+        "say": {
+         "de": "Du setzt dich nicht. Wer sitzt, protokolliert.",
+         "en": "You do not sit. Who sits, takes minutes."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "id": "beamer",
+     "x": 44,
+     "y": 3,
+     "w": 12,
+     "h": 8,
+     "name": {
+      "de": "Beamer",
+      "en": "Projector"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Der Beamer zeigt Punkt 1 von 14. Seit 40 Minuten.",
+         "en": "The projector shows item 1 of 14. For 40 minutes."
+        }
+       }
+      ],
+      "use": [
+       {
+        "say": {
+         "de": "Ohne Zettel kein Plan.",
+         "en": "No sheet, no plan."
+        }
+       }
+      ],
+      "use:tagesordnung": [
+       {
+        "if": [
+         "!ta_ok"
+        ],
+        "then": [
+         {
+          "set": "ta_ok"
+         },
+         {
+          "ende": "kurz"
+         }
+        ],
+        "else": []
+       }
+      ]
+     }
+    },
+    {
+     "id": "flipchart",
+     "x": 70,
+     "y": 26,
+     "w": 9,
+     "h": 26,
+     "name": {
+      "de": "Flipchart",
+      "en": "Flipchart"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Leer. Eine Flipchart ist die Hoffnung, dass Ergebnisse existieren.",
+         "en": "Empty. A flipchart is the hope that results exist."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_flip"
+        ],
+        "then": [
+         {
+          "kreide": "flipchart"
+         },
+         {
+          "set": "k_flip"
+         },
+         {
+          "say": {
+           "de": "Auf der Ablage: Kreide. Der einzige Beschluss des Tages.",
+           "en": "Chalk on the ledge. Today's only resolution."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nichts mehr.",
+           "en": "Nothing more."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "zsekr",
+     "x": 0,
+     "y": 78,
+     "w": 14,
+     "h": 22,
+     "name": {
+      "de": "➡ Zum Sekretariat",
+      "en": "➡ To office"
+     },
+     "on": {
+      "use": [
+       {
+        "time": 3
+       },
+       {
+        "goto": "sekretariat"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "sekretariat": {
+   "bg": "img/sekretariat.png",
+   "name": {
+    "de": "Sekretariat",
+    "en": "Office"
+   },
+   "spots": [
+    {
+     "id": "sommer",
+     "x": 60,
+     "y": 38,
+     "w": 13,
+     "h": 50,
+     "name": {
+      "de": "Frau Sommer",
+      "en": "Mrs Sommer"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Frau Sommer kennt jedes Formular und jede Ausrede. Sie vertraut keiner.",
+         "en": "Mrs Sommer knows every form and every excuse. She trusts none."
+        }
+       }
+      ],
+      "talk": [
+       {
+        "dialog": "sommer"
+       }
+      ]
+     },
+     "img": "img/sommer.png"
+    },
+    {
+     "id": "stempelregal",
+     "x": 51,
+     "y": 8,
+     "w": 25,
+     "h": 19,
+     "name": {
+      "de": "Stempelregal",
+      "en": "Stamp rack"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Dreißig Stempel. 'Gesehen' ist der mächtigste.",
+         "en": "Thirty stamps. 'Seen' is the mightiest."
+        }
+       }
+      ],
+      "take": [
+       {
+        "if": [
+         "!stempel_da",
+         "has:protokoll"
+        ],
+        "then": [
+         {
+          "set": "stempel_da"
+         },
+         {
+          "give": "stempel"
+         },
+         {
+          "say": {
+           "de": "Du nimmst den Schulstempel. Zuständigkeit fühlt sich gut an.",
+           "en": "You take the stamp. Authority feels good."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Frau Sommer beobachtet dich. Ohne Vorlage kein Stempel.",
+           "en": "Mrs Sommer watches you. No template, no stamp."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "akten",
+     "x": 29,
+     "y": 10,
+     "w": 18,
+     "h": 38,
+     "name": {
+      "de": "Aktenschrank",
+      "en": "Filing cabinet"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Darin liegen Akten aus drei Schulreformen.",
+         "en": "Files from three school reforms."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_akten"
+        ],
+        "then": [
+         {
+          "kreide": "akten"
+         },
+         {
+          "set": "k_akten"
+         },
+         {
+          "say": {
+           "de": "In Schublade 'Sonstiges': Kreide. Sonstiges ist hier alles.",
+           "en": "Chalk in drawer 'Misc'."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Leer.",
+           "en": "Empty."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "pflanze",
+     "x": 68,
+     "y": 30,
+     "w": 10,
+     "h": 25,
+     "name": {
+      "de": "Topfpflanze",
+      "en": "Potted plant"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Die Pflanze überlebt trotz Verwaltung.",
+         "en": "The plant survives despite administration."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_pfl"
+        ],
+        "then": [
+         {
+          "kreide": "pflanze"
+         },
+         {
+          "set": "k_pfl"
+         },
+         {
+          "say": {
+           "de": "Im Übertopf: Kreide. Die Pflanze hat sie nicht verlangt.",
+           "en": "Chalk in the pot."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nur Erde.",
+           "en": "Only soil."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "brett3",
+     "x": 50,
+     "y": 1,
+     "w": 25,
+     "h": 7,
+     "name": {
+      "de": "Aushang",
+      "en": "Notice"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Ein Aushang: 'Tagesordnung bitte nicht entfernen.' Jemand hat sie entfernt. Sie liegt auf dem Tresen.",
+         "en": "A notice: 'Do not remove agenda.' Someone did. It lies on the counter."
+        }
+       }
+      ],
+      "take": [
+       {
+        "if": [
+         "!ta_da"
+        ],
+        "then": [
+         {
+          "set": "ta_da"
+         },
+         {
+          "give": "tagesordnung"
+         },
+         {
+          "say": {
+           "de": "Du nimmst die Tagesordnung. Sie hat Eselsohren und 14 Punkte.",
+           "en": "You take the agenda. Dog-eared, 14 items."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Du hast sie.",
+           "en": "You have it."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "zbuero",
+     "x": 81,
+     "y": 7,
+     "w": 19,
+     "h": 76,
+     "name": {
+      "de": "➡ Schulleitung",
+      "en": "➡ Principal's office"
+     },
+     "on": {
+      "use": [
+       {
+        "time": 2
+       },
+       {
+        "goto": "buero"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zkonf",
+     "x": 0,
+     "y": 78,
+     "w": 14,
+     "h": 22,
+     "name": {
+      "de": "⬅ Zur Konferenz",
+      "en": "⬅ To meeting"
+     },
+     "on": {
+      "use": [
+       {
+        "time": 3
+       },
+       {
+        "goto": "konferenzraum"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "buero": {
+   "bg": "img/buero.png",
+   "name": {
+    "de": "Schulleiterbüro",
+    "en": "Principal's office"
+   },
+   "spots": [
+    {
+     "id": "lindner",
+     "x": 44,
+     "y": 30,
+     "w": 12,
+     "h": 50,
+     "name": {
+      "de": "Dr. Lindner",
+      "en": "Dr Lindner"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Dr. Lindner lächelt. Das tut er immer, wenn er etwas ablehnt.",
+         "en": "Dr Lindner smiles. He always does when declining."
+        }
+       }
+      ],
+      "talk": [
+       {
+        "dialog": "lindner"
+       }
+      ],
+      "use:protokoll": [
+       {
+        "if": [
+         "stempel_da",
+         "keks_ok"
+        ],
+        "then": [
+         {
+          "ende": "unterschrift"
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Dr. Lindner: 'Ohne Stempel und ohne Keks unterschreibe ich nichts.'",
+           "en": "Dr Lindner: 'No stamp, no biscuit, no signature.'"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "img": "img/lindner.png"
+    },
+    {
+     "id": "pokal",
+     "x": 84,
+     "y": 6,
+     "w": 8,
+     "h": 14,
+     "name": {
+      "de": "Pokal",
+      "en": "Trophy"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "'Bester Schulleiter 2009'. Verliehen vom Schulleiter.",
+         "en": "'Best principal 2009'. Awarded by the principal."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_pok"
+        ],
+        "then": [
+         {
+          "kreide": "pokal"
+         },
+         {
+          "set": "k_pok"
+         },
+         {
+          "say": {
+           "de": "Im Pokal: Kreide. Passt irgendwie.",
+           "en": "Chalk in the trophy."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Leer.",
+           "en": "Empty."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "palme",
+     "x": 0,
+     "y": 13,
+     "w": 25,
+     "h": 70,
+     "name": {
+      "de": "Zimmerpalme",
+      "en": "Palm"
+     },
+     "on": {
+      "look": [
+       {
+        "say": {
+         "de": "Die Palme sieht gesünder aus als das Kollegium.",
+         "en": "The palm looks healthier than the staff."
+        }
+       }
+      ],
+      "use": [
+       {
+        "if": [
+         "!k_pal"
+        ],
+        "then": [
+         {
+          "kreide": "palme"
+         },
+         {
+          "set": "k_pal"
+         },
+         {
+          "say": {
+           "de": "Hinter der Palme: Kreide.",
+           "en": "Chalk behind the palm."
+          }
+         }
+        ],
+        "else": [
+         {
+          "say": {
+           "de": "Nichts mehr.",
+           "en": "Nothing more."
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "zurueck5",
+     "x": 82,
+     "y": 78,
+     "w": 18,
+     "h": 20,
+     "name": {
+      "de": "⬅ Zum Sekretariat",
+      "en": "⬅ To office"
+     },
+     "on": {
+      "use": [
+       {
+        "goto": "sekretariat"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "dialogs": {
+  "sommer": {
+   "start": [
+    {
+     "if": "protokoll_da",
+     "node": "c"
+    },
+    {
+     "node": "a"
+    }
+   ],
+   "nodes": {
+    "a": {
+     "who": {
+      "de": "Frau Sommer",
+      "en": "Mrs Sommer"
+     },
+     "say": {
+      "de": "Protokollvorlage? Die gibt es nur gegen etwas Süßes. Ich habe Prinzipien, aber Diabetes ist keine.",
+      "en": "Minutes template? Only against something sweet. I have principles, but diabetes is not one."
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Hier, die Keksdose.",
+        "en": "Here, the biscuit tin."
+       },
+       "if": [
+        "has:kekse"
+       ],
+       "do": [
+        {
+         "set": "protokoll_da"
+        },
+        {
+         "give": "protokoll"
+        }
+       ],
+       "next": "c"
+      },
+      {
+       "text": {
+        "de": "Ich habe nichts Süßes.",
+        "en": "Nothing sweet on me."
+       },
+       "if": [
+        "!has:kekse"
+       ]
+      },
+      {
+       "text": {
+        "de": "Später.",
+        "en": "Later."
+       }
+      }
+     ]
+    },
+    "c": {
+     "who": {
+      "de": "Frau Sommer",
+      "en": "Mrs Sommer"
+     },
+     "say": {
+      "de": "Gut. Die Vorlage hast du. Der Stempel liegt im Regal, und Dr. Lindner unterschreibt nur mit Keks. Frag nicht.",
+      "en": "Good. You have the template. The stamp is on the rack, and Dr Lindner signs only with a biscuit. Don't ask."
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Verstanden.",
+        "en": "Understood."
+       }
+      }
+     ]
+    }
+   }
+  },
+  "lindner": {
+   "start": [
+    {
+     "node": "a"
+    }
+   ],
+   "nodes": {
+    "a": {
+     "who": {
+      "de": "Dr. Lindner",
+      "en": "Dr Lindner"
+     },
+     "say": {
+      "de": "Ah, der Protokollführer. Haben Sie die Vorlage gestempelt? Und einen Keks für mich? Ohne beides läuft hier nichts.",
+      "en": "Ah, the minute taker. Template stamped? Biscuit for me? Without both nothing happens."
+     },
+     "choices": [
+      {
+       "text": {
+        "de": "Hier ein Keks.",
+        "en": "Here's a biscuit."
+       },
+       "if": [
+        "has:kekse",
+        "!keks_ok"
+       ],
+       "do": [
+        {
+         "set": "keks_ok"
+        },
+        {
+         "say": {
+          "de": "Er nimmt einen Keks. Ein gutes Zeichen.",
+          "en": "He takes a biscuit. A good sign."
+         }
+        }
+       ],
+       "next": "a"
+      },
+      {
+       "text": {
+        "de": "Ich arbeite daran.",
+        "en": "Working on it."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "endings": {
+  "unterschrift": {
+   "title": {
+    "de": "Ende: Die Unterschrift",
+    "en": "Ending: The Signature"
+   },
+   "text": {
+    "de": "Dr. Lindner unterschreibt mit einer Geste, als verleihe er einen Orden. Das Protokoll ist gültig. Niemand hat es gelesen. Es ist perfekt.",
+    "en": "Dr Lindner signs with a gesture as if awarding a medal. The minutes are valid. Nobody read them. Perfect."
+   },
+   "next": "ch4"
+  },
+  "kurz": {
+   "title": {
+    "de": "Ende: Die kurze Konferenz",
+    "en": "Ending: The Short Meeting"
+   },
+   "text": {
+    "de": "Du legst die Tagesordnung auf den Beamer. Alle sehen: 14 Punkte. Es herrscht Panik, dann Beschluss: Alles wird per Mail geklärt. Die Konferenz endet nach neun Minuten. Du bist ein Held.",
+    "en": "You put the agenda on the projector. 14 items. Panic, then a resolution: everything via email. The meeting ends after nine minutes. You are a hero."
+   },
+   "next": "ch4"
+  }
+ }
+}
