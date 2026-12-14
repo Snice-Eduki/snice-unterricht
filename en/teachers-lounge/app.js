@@ -725,8 +725,8 @@
       stopAll(); bell(); clock.textContent = "🔔";
       var pct = P.lang === "en" ? "%" : " %";
       var v = D.verdicts.filter(function (x) { return avg < x[0]; })[0][1];
-      var isBest = best === null || avg < best;
-      if (isBest) { best = avg; try { localStorage.setItem("lz_sim_best_" + P.lang, String(avg)); } catch (e) { /* privat */ } }
+      var isBest = best !== null && avg < best;
+      if (best === null || avg < best) { best = avg; try { localStorage.setItem("lz_sim_best_" + P.lang, String(avg)); } catch (e) { /* privat */ } }
       paintBest();
       var c = el("div", "card result pop"), cf = el("div", "confbox");
       c.append(cf, el("p", "count", D.done), el("p", "huge-num", avg + pct), el("p", "center", D.noise), el("p", "big", v));
