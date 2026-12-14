@@ -57,7 +57,7 @@ p.label{font-weight:700;margin:16px 0 4px}
 .reels{margin:8px 0}
 .reel{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin:6px 0;min-height:64px}
 .reel small{color:var(--mut)}
-.scene{position:relative;background:#e9f1ea;border:6px solid #8a6b45;border-radius:14px;height:320px;overflow:hidden;--amp:0px;--spd:1.6s;scroll-margin-top:8px}
+.scene{position:relative;background:#e9f1ea;border:6px solid #8a6b45;border-radius:14px;height:400px;overflow:hidden;--amp:0px;--spd:1.6s;scroll-margin-top:8px}
 .clock{position:absolute;right:10px;top:8px;font-weight:800;font-size:20px;background:#fff;border-radius:8px;padding:2px 10px}
 .teacher{position:absolute;left:50%;top:14px;transform:translateX(-50%);text-align:center;font-size:52px;line-height:1}
 .teacher small{display:block;font-size:13px;font-weight:700}
@@ -69,6 +69,7 @@ p.label{font-weight:700;margin:16px 0 4px}
 @keyframes wob{from{transform:translate(calc(var(--amp)*-.6),0) rotate(calc(var(--amp)*-1px/1px))}to{transform:translate(calc(var(--amp)*.6),calc(var(--amp)*-1)) rotate(8deg)}}
 .layer{position:absolute;inset:0;pointer-events:none}
 .bubble{position:absolute;max-width:52%;background:#fff;border:2px solid var(--ink);border-radius:14px 14px 14px 2px;padding:5px 9px;font-size:14px;font-weight:700;line-height:1.25;animation:pop .25s}
+.bubble.s0{top:96px}.bubble.s1{top:164px}
 @keyframes pop{from{transform:scale(.9)}}
 .fly{position:absolute;left:-40px;font-size:30px;animation:fly 2.4s linear forwards}
 @keyframes fly{to{left:105%;transform:rotate(380deg) translateY(30px)}}

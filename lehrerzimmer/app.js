@@ -516,7 +516,7 @@
         var old = layer.querySelector(".s" + slot);
         if (old) old.remove();
         b.classList.add("s" + slot);
-        b.style.left = (3 + rnd(45)) + "%"; b.style.top = (slot ? 68 : 38) + "%";
+        b.style[slot ? "right" : "left"] = (3 + rnd(12)) + "%";
         layer.appendChild(b); setTimeout(function () { b.remove(); }, 2300);
       }
       if (c > 0.35 && Math.random() < c) {
