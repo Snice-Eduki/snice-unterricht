@@ -4413,7 +4413,7 @@ async function post(S){try{const r=await fetch(API+'/save',{method:'POST',header
 window.AdvSpeicher={get code(){return fmt(code)},auto(S){clearTimeout(timer);if(!code)return;timer=setTimeout(()=>post(S),4000)},async mail(m,nl,lang){try{const r=await fetch(API+'/mail',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code,email:m,newsletter:nl,lang})});return r.ok}catch(e){return false}},async erzeugen(S){return post(S)},async laden(c){try{const r=await fetch(API+'/load?code='+encodeURIComponent(c));if(!r.ok)return null;return (await r.json()).state}catch(e){return null}}}})();
 </script><script>(()=>{
 const $=s=>document.querySelector(s);
-let LANG=(localStorage.adv_lang||navigator.language||'de').slice(0,2)==='en'?'en':'de';
+let LANG=(localStorage.adv_lang||window.ADV_LANG||navigator.language||'de').slice(0,2)==='en'?'en':'de';
 const T=x=>x==null?'':(typeof x==='string'?x:(x[LANG]||x.de||''));
 let CH={},S=null,SEL=null,BUSY=false,MUTE=localStorage.adv_mute==='1';
 const SAVEKEY='adv_save_v1';
@@ -4470,17 +4470,18 @@ function dialog(id){return new Promise(res=>{const D=CH.dialogs[id],box=$('#dlg'
   const ch=(n.choices||[]).filter(c=>cond(c.if));if(!ch.length){const b=document.createElement('button');b.textContent='…';b.onclick=()=>{box.hidden=true;res()};box.appendChild(b);return}
   ch.forEach(c=>{const b=document.createElement('button');b.textContent=T(c.text);b.onclick=async()=>{if(c.do)await run(c.do);c.next?show(c.next):(box.hidden=true,res())};box.appendChild(b)})};
  show(Array.isArray(D.start)?(D.start.find(x=>cond(x.if))||{node:D.start[D.start.length-1].node}).node:D.start)})}
-async function ending(id){const e=CH.endings[id];const p=$('#panel');p.hidden=false;p.innerHTML='<h2>'+T(e.title)+'</h2><p>'+T(e.text)+'</p><p>✦ '+S.kreide.length+' / '+CH.kreideTotal+'</p><p><a href="https://www.snice-unterricht.eu/" style="color:#9fd">Snice – Material für Lehrkräfte</a></p>';
+async function ending(id){const e=CH.endings[id];const p=$('#panel');p.hidden=false;p.innerHTML='<h2>'+T(e.title)+'</h2><p>'+T(e.text)+'</p><p>✦ '+S.kreide.length+' / '+CH.kreideTotal+'</p><p><a href="https://www.snice-unterricht.eu/" style="color:#9fd">'+(LANG==='de'?'Snice – Material für Lehrkräfte':'Snice – resources for teachers')+'</a></p>';
  const b=document.createElement('button');b.textContent=LANG==='de'?'Neues Spiel (andere Zufälle)':'New game (new random events)';b.onclick=()=>{localStorage.removeItem(SAVEKEY);location.reload()};p.appendChild(b);if(e.next){const n=document.createElement('button');n.textContent=LANG==='de'?'Weiter zu Kapitel '+e.next.replace('ch','')+' ▶':'Continue to chapter '+e.next.replace('ch','')+' ▶';n.onclick=()=>{const keep=Object.fromEntries(Object.entries(S.flags).filter(([k])=>k.startsWith('r_')||k.startsWith('g_')));S={ch:e.next,scene:null,flags:keep,inv:[],hidden:{},seed:S.seed,min:7*60+10,kreide:[],ende:null,erledigt:(S.erledigt||[]).concat(S.ch)};localStorage[SAVEKEY]=JSON.stringify(S);location.href=location.pathname};p.insertBefore(n,b)}}
 function panel(html,btns){const p=$('#panel');p.hidden=false;p.innerHTML=html;(btns||[]).forEach(([t,f])=>{const b=document.createElement('button');b.textContent=t;b.onclick=f;p.appendChild(b)});const c=document.createElement('button');c.textContent=LANG==='de'?'Schließen':'Close';c.onclick=()=>p.hidden=true;p.appendChild(c)}
 $('#bTag').onclick=()=>{const q=(CH.quests||[]).filter(q=>cond(q.if)&&!cond(q.done));panel('<h3>'+(LANG==='de'?'Tagebuch':'Journal')+'</h3>'+q.map(x=>'<p>• '+T(x.text)+'</p>').join('')+'<p>✦ '+S.kreide.length+' / '+CH.kreideTotal+'</p>')};
 $('#bTon').onclick=()=>{MUTE=!MUTE;localStorage.adv_mute=MUTE?'1':'0';$('#bTon').textContent=MUTE?'🔇':'🔊'};
-$('#bMenu').onclick=()=>{const de=LANG==='de',c=window.AdvSpeicher&&AdvSpeicher.code;
- panel('<h3>Menü</h3><p>'+(de?'Spielstand wird automatisch auf diesem Gerät gespeichert. Speichercode zum Weiterspielen auf anderen Geräten folgt in Kürze.':'Progress is saved automatically on this device.')+'</p>'+(c?'<p>'+(de?'Dein Code: ':'Your code: ')+'<b style="font-size:28px;letter-spacing:6px">'+c+'</b></p>':''),[
+$('#bMenu').onclick=()=>{const de=LANG==='de';
+ panel('<h3>'+(de?'Menü':'Menu')+'</h3><p>'+(de?'Spielstand wird automatisch auf diesem Gerät gespeichert. Speichercode zum Weiterspielen auf anderen Geräten folgt in Kürze.':'Progress is saved automatically on this device. A save code for continuing on other devices is coming soon.')+'</p>',[
+ [de?'Datenschutz':'Privacy',()=>{panel(de?'<h3>Datenschutz</h3><p>Dein Spielstand wird nur in deinem Browser auf deinem Gerät gespeichert und nicht an uns übertragen. Das Spiel setzt keine Cookies und kein Tracking ein. Mit „Neues Spiel“ löschst du den Spielstand.</p><p><a href="https://snice-unterricht.eu/datenschutz.html" style="color:#9fd">Datenschutzerklärung der Website</a></p>':'<h3>Privacy</h3><p>Your progress is stored only in your browser on your device and is not sent to us. The game uses no cookies and no tracking. “New game” deletes your progress.</p><p><a href="https://snice-unterricht.eu/datenschutz.html" style="color:#9fd">Website privacy policy (German)</a></p>',[])}],
  [de?'English':'Deutsch',()=>{localStorage.adv_lang=de?'en':'de';location.reload()}],
- [de?'Neues Spiel':'New game',()=>{if(confirm('?')){localStorage.removeItem(SAVEKEY);location.reload()}}]])};
+ [de?'Neues Spiel':'New game',()=>{if(confirm(de?'Wirklich neu anfangen? Der Spielstand geht verloren.':'Really start over? Your progress will be lost.')){localStorage.removeItem(SAVEKEY);location.reload()}}]])};
 document.addEventListener('click',e=>{if(!e.target.closest('#menu'))hideMenu()});
-async function start(){$('#bTon').textContent=MUTE?'🔇':'🔊';
+async function start(){document.documentElement.lang=LANG;if(LANG==='en'){const t=$('#titel');if(t)t.textContent='Chalkdust';document.title='Chalkdust – the teacher adventure'}$('#bTon').textContent=MUTE?'🔇':'🔊';
  const q=new URLSearchParams(location.search); try{S=JSON.parse(localStorage[SAVEKEY]||'null')}catch(e){S=null}
  const cid=q.get('ch')||(S&&S.ch)||'ch1';CH=(window.ADV_CHS&&window.ADV_CHS[cid])||await (await fetch('kapitel/'+cid+'.json')).json();
  if(S&&S.ch!==cid&&!(S.ch===undefined&&cid==='ch1'))S=null;
