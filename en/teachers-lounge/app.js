@@ -547,7 +547,7 @@
   E.sim = function () {
     var Q1 = P.lang === "en" ? "\u201c" : "\u201e", Q2 = P.lang === "en" ? "\u201d" : "\u201c";
     var val = {}, wasp = false, running = false, ctx = null, master = null, soundOn = true;
-    var slot = 0, timers = [], t0 = 0, sum = 0, samples = 0, step = 0, calm = 0, spike = 0, used = 0, lastAct = 0, peak = 0;
+    var timers = [], t0 = 0, sum = 0, samples = 0, step = 0, calm = 0, spike = 0, used = 0, lastAct = 0, peak = 0;
     var A = P.assets || "../img/";
     var img = function (n, cls) { var i = el("img", cls); i.src = (P.imgmap && P.imgmap[n]) || A + n + ".webp"; i.alt = ""; i.decoding = "async"; i.draggable = false; return i; };
     var scene = el("div", "scene2"), layer = el("div", "layer");
@@ -556,7 +556,7 @@
     tw.append(t1, t2, t3); kw.append(k1, k2);
     var vign = el("div", "s-vign"), clock = el("div", "s-clock", "0:45"), mood = el("div", "s-mood", "🙂");
     var combo = el("div", "s-combo");
-    scene.append(bg, kw, tw, vign, layer, clock, mood, combo);
+    scene.append(bg, vign, tw, kw, layer, clock, mood, combo);
     var inner = el("p", "inner"), innerL = el("small", "", U.brand);
     var meters = el("div", "meters"), bars = {};
     [["lesson", D.lesson], ["noise", D.noise], ["nerves", D.nerves]].forEach(function (m) {
@@ -574,16 +574,21 @@
       if (wasp) c += 0.3;
       return Math.max(0, Math.min(1, c - calm + spike));
     };
-    var op = function (n, v) { n.style.opacity = v.toFixed(2); };
+    /* immer genau EIN Bild je Figur, voll deckend - nie ueberblenden (Nutzer 14.12. 21:07) */
+    var op = function (n, on) {
+      var d = on ? "block" : "none";
+      if (n.style.display && n.style.display !== d) [].forEach.call(layer.querySelectorAll(".bubble"), function (x) { x.remove(); }); /* Sprecher wechselt -> Blase weg */
+      n.style.display = d;
+    };
     var meter = function (c) {
       c = c === undefined ? chaos() : c;
       bars.lesson.style.width = Math.round((1 - c) * 100) + "%";
       bars.noise.style.width = Math.round(8 + c * 92) + "%";
       bars.nerves.style.width = Math.round(Math.max(0.04, Math.min(1, 1 - c * 0.85 + val.coffee / 40)) * 100) + "%";
       mood.textContent = c < 0.2 ? "🙂" : c < 0.4 ? "😐" : c < 0.6 ? "😅" : c < 0.8 ? "😵‍💫" : "🫠";
-      /* Figuren per Ueberblendung der drei Bilder */
-      op(t1, c < 0.4 ? 1 : 0); op(t2, c >= 0.4 && c < 0.7 ? 1 : 0); op(t3, c >= 0.7 ? 1 : 0);
-      op(k1, Math.max(0, 1 - c * 1.6)); op(k2, Math.min(1, c * 1.6));
+      /* Figuren: harter Bildwechsel */
+      op(t1, c < 0.4); op(t2, c >= 0.4 && c < 0.7); op(t3, c >= 0.7);
+      op(k1, c < 0.4); op(k2, c >= 0.4);
       scene.style.setProperty("--c", c.toFixed(2));
       scene.style.setProperty("--amp", (running ? 1 + c * 14 : 0) + "px");
       scene.style.setProperty("--spd", (1.5 - c * 1.1).toFixed(2) + "s");
@@ -639,15 +644,40 @@
     function bell() { for (var i = 0; i < 10; i++) { tone(1320, 0.14, "square", 0.08, 0, i * 0.11); tone(1760, 0.14, "triangle", 0.08, 0, i * 0.11 + 0.05); } }
     function ding() { tone(880, 0.12, "triangle", 0.12); tone(1320, 0.2, "triangle", 0.1, 0, 0.08); }
     /* --- Szene --- */
-    function say(text, side) {
+    /* Sprecher-Ankerpunkte (Kopf) als Anteil der Figurenbilder: [x, y] */
+    var HEADS = { k1: [[0.13, 0.03], [0.375, 0.03], [0.625, 0.03], [0.87, 0.03]], k2: [[0.09, 0.33], [0.41, 0.06], [0.595, 0.34]] };
+    var lastKid = -1;
+    function say(text, who) {
       var dup = false; [].forEach.call(layer.querySelectorAll(".bubble"), function (x) { if (x.textContent === text) dup = true; }); if (dup) return;
-      var b = el("span", "bubble", text);
-      if (side === undefined) { slot = slot === 1 ? 2 : 1; side = slot; }
-      var old = layer.querySelector(".s" + side);
-      if (old) old.remove();
-      b.classList.add("s" + side);
-      b.style[side ? "right" : "left"] = (3 + rnd(6)) + "%";
-      layer.appendChild(b); setTimeout(function () { b.remove(); }, 2400);
+      var fig, pt;
+      if (who === 0) {
+        fig = [t1, t2, t3].filter(function (i) { return i.style.display !== "none"; })[0]; pt = [0.5, 0.04]; who = "teacher";
+      } else {
+        fig = k1.style.display !== "none" ? k1 : k2;
+        var hs = HEADS[fig === k1 ? "k1" : "k2"], j = rnd(hs.length);
+        if (j === lastKid) j = (j + 1) % hs.length;
+        lastKid = j; pt = hs[j]; who = "kid" + j;
+      }
+      var b = el("span", "bubble", text), tail = el("i", "tail");
+      b.appendChild(tail); b.setAttribute("data-who", who); b.setAttribute("data-fx", pt[0]); b.setAttribute("data-fy", pt[1]);
+      layer.appendChild(b);
+      /* offset-Masse sind unabhaengig von der Pop-Animation */
+      var sr = scene.getBoundingClientRect(), fr = fig.getBoundingClientRect();
+      var px = fr.left - sr.left + pt[0] * fr.width, py = fr.top - sr.top + pt[1] * fr.height;
+      if (fig === k2 && (who === "kid0" || who === "kid2")) b.style.maxWidth = "29%"; /* schmal, sonst vor dem Gesicht in der Mitte */
+      var W = scene.clientWidth, bw = b.offsetWidth, bh = b.offsetHeight;
+      var tf = [t1, t2, t3].filter(function (i) { return i.style.display !== "none"; })[0];
+      var minX = who === "teacher" ? 5 : Math.max(5, tf.getBoundingClientRect().right - sr.left - 4);
+      var k = fig === k2 ? (who === "kid0" ? bw - 16 : who === "kid2" ? 16 : bw / 2) : bw / 2; /* nicht vor Nachbargesichter */
+      var x = Math.max(minX, Math.min(W - bw - 5, px - k)), y = Math.max(4, py - bh - 11);
+      b.style.left = x + "px"; b.style.top = y + "px";
+      tail.style.left = Math.max(12, Math.min(bw - 12, px - x)) + "px";
+      b.style.transformOrigin = (px - x) + "px 100%";
+      [].forEach.call(layer.querySelectorAll(".bubble"), function (o) {
+        if (o === b) return;
+        if (o.getAttribute("data-who") === who || (o.offsetLeft < x + bw && o.offsetLeft + o.offsetWidth > x && o.offsetTop < y + bh + 10 && o.offsetTop + o.offsetHeight + 10 > y)) o.remove();
+      });
+      setTimeout(function () { b.remove(); }, 2400);
     }
     function think(c) {
       var set = c < 0.35 ? D.inner.low : c < 0.7 ? D.inner.mid : D.inner.high;
