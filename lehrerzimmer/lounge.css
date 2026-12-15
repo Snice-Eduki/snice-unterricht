@@ -202,3 +202,8 @@ h1{letter-spacing:-.02em}
 .kreide .kt .kbtn{display:inline-block;margin-top:12px;background:#ffcc33;color:#232946;font-weight:800;border-radius:999px;padding:10px 20px}
 @keyframes glow{50%{box-shadow:0 0 0 6px rgba(255,204,51,.35),var(--sh)}}
 .s-teacher,.s-kids,.mascot img{will-change:transform}
+
+.trailer{margin:0 0 18px;padding:12px;border-radius:20px;background:#232946;color:#fff;box-shadow:var(--sh)}
+.trailer figcaption{font-weight:800;margin:0 0 8px}
+.trailer video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#000}
+.trailer a{display:inline-block;margin-top:10px;background:#ffcc33;color:#232946;font-weight:800;border-radius:999px;padding:10px 20px;text-decoration:none}
