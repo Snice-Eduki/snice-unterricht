@@ -142,7 +142,7 @@
     de: { cheek: "Dreistigkeit", best: "Bestwert", newBest: "Neuer Bestwert!", random: "Zufällig", streak: "Serie", mute: "Ton aus", unmute: "Ton an", times: "Mal",
       hit: ["Richtig. Überraschend.", "Genau. Du hast Erfahrung.", "Stimmt. Das Seminar wäre stolz.", "Sitzt. Ohne Handbuch."],
       half: ["Geht so. Nicht falsch, nicht gut.", "Mit Glück überlebt. Mit Plan besser.", "Teilweise. Wie jede Besprechung."],
-      miss: ["Mutig. Aber nein.", "Das merkst du spätestens am Montag.", "Das wäre eine Meldung an das Sekretariat.", "Autsch. Notiz an dich selbst."],
+      miss: ["Mutig. Aber nein.", "Das merkst du spätestens am Montag.", "Das gibt eine Elternmail.", "Autsch. Notiz an dich selbst."],
       share: "Teilen", types: "So verteilt sich dein Lehrertyp", done: "Fertig!", of: "von" },
     en: { cheek: "Audacity", best: "Best", newBest: "New best!", random: "Random", streak: "Streak", mute: "Sound off", unmute: "Sound on", times: "times",
       hit: ["Correct. Surprising.", "Exactly. You've got experience.", "Right. The training college would be proud.", "Nailed it. No manual."],
