@@ -1897,6 +1897,7 @@ def render_index(posts=None):
             "differenziert, mit Lösungen, lehrplanorientiert. Von einer Lehrkraft für Lehrkräfte. Grundschule bis Klasse 10.")
     out = head(title, desc, SITE + "/", "", extra_ld=[site_ld, org_ld, faq_ld], title_raw=True)
     import tagesaktuell_seite; out += tagesaktuell_seite.home_block()   # 23.11.: Gratis-News-Block ganz oben
+    import lehrerzimmer_banner; out += lehrerzimmer_banner.block("de")   # 14.12. lehrer_spass
     out += hero_html(mats)
     import startseite_neu; out += startseite_neu.teile(fach_tiles, kl_chips, neu_html, _lp("home_block"))   # 23.11.: neue Struktur
     out += f"""

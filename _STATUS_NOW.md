@@ -460,3 +460,51 @@ Seiten 17445, interne Links 1489854, Ziele 26700, Weiterle (Log `Skripte\_homepa
     raise HTTPError(req.ful (Log `Skripte\_homepage_daily.log`)
 
 - ⛔ 08.12. 19:35 Homepage-Tageslauf: build.py fehlgeschlagen: Tagesaktuell: 16 Tage, Auswahl aktiv (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 09.12. 03:44 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.ful (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 11.12. 03:44 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.ful (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 12.12. 03:44 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.ful (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 13.12. 03:44 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.ful (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 14.12. 03:44 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.ful (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 15.12. 03:44 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.ful (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 16.12. 03:44 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.ful (Log `Skripte\_homepage_daily.log`)
+
+- ⛔ 17.12. 03:44 Homepage-Tageslauf: Katalog-Pull fehlgeschlagen: ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.ful (Log `Skripte\_homepage_daily.log`)

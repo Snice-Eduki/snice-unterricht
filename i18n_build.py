@@ -1533,6 +1533,8 @@ def render_home(lang):
     t = T[lang]; items = ITEMS[lang]; P = PAGES[lang]
     hero_html, nr = hero(lang, items)
     body = hero_html
+    if lang == "en":   # 14.12. lehrer_spass: Banner Teachers' Lounge
+        import lehrerzimmer_banner; body = lehrerzimmer_banner.block("en") + body
     body += '<section class="section tiles">' + "".join(f'<div class="tile"><h3>{esc(a)}</h3><p>{esc(b)}</p></div>' for a, b in t["tiles"]) + "</section>\n"
     for s in season_now():
         if P.get(s):
