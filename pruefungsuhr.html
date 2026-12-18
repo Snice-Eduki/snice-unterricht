@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>Prüfungsuhr mit Zeitzuschlag | Snice Unterricht</title>
+<meta name="description" content="Prüfungsuhr für Lehrkräfte: Bis zu drei Countdown-Uhren mit prozentualem Zeitzuschlag, Fortschrittsbalken, Halbzeit und Fünf-Minuten-Marke. Mit Beameransicht.">
+<link rel="canonical" href="https://snice-unterricht.eu/pruefungsuhr.html">
+<link rel="stylesheet" href="pruefungsuhr.css">
+<script src="pruefungsuhr.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html">Snice Unterricht</a>
+  <a class="back" href="noten.html">Zum Notenrechner <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+  <div class="intro">
+    <h1>Prüfungsuhr</h1>
+    <p>Für Prüfungen, Proben und Arbeitsaufträge mit bis zu zwei Zeitzuschlägen.</p>
+  </div>
+  <form class="setup" id="setup">
+    <fieldset id="settings">
+      <legend>Zeit einstellen</legend>
+      <div class="inputs">
+        <label>Grundzeit <span class="input"><input id="minutes" type="number" min="1" max="720" step="1" value="45" required><span>min</span></span></label>
+        <label>Zuschlag A <span class="input"><input id="extra-a" type="text" inputmode="decimal" maxlength="6" placeholder="Optional" autocomplete="off"><span>%</span></span></label>
+        <label>Zuschlag B <span class="input"><input id="extra-b" type="text" inputmode="decimal" maxlength="6" placeholder="Optional" autocomplete="off"><span>%</span></span></label>
+      </div>
+      <div class="presets" aria-label="Voreingestellte Grundzeiten">
+        <button type="button" data-minutes="15">15 min</button>
+        <button type="button" data-minutes="30">30 min</button>
+        <button type="button" data-minutes="45" aria-pressed="true">45 min</button>
+        <button type="button" data-minutes="60">60 min</button>
+        <button type="button" data-minutes="90">90 min</button>
+      </div>
+    </fieldset>
+    <p id="error" class="error" role="alert" hidden></p>
+  </form>
+  <section class="stage" id="stage" aria-label="Laufende Prüfungsuhren">
+    <div class="toolbar">
+      <div class="controls">
+        <button type="submit" form="setup" class="primary" id="start">Starten</button>
+        <button type="button" id="reset" disabled>Zurücksetzen</button>
+      </div>
+      <button type="button" id="project" aria-pressed="false">Beameransicht</button>
+    </div>
+    <div id="tracks" class="tracks"></div>
+    <div class="key">
+      <span><i class="half-key" aria-hidden="true"></i>Halbzeit</span>
+      <span><i class="five-key" aria-hidden="true"></i>Noch 5 Minuten</span>
+    </div>
+    <p id="announcement" class="sr-only" role="status"></p>
+  </section>
+  <p class="note">Alle Uhren starten gleichzeitig. Halbzeit und Restzeitmarke beziehen sich auf die jeweilige Uhr. Zuschläge werden auf die nächste volle Sekunde aufgerundet. Eingaben bleiben im Browser-Tab.</p>
+  <noscript><p>Für die Prüfungsuhr muss JavaScript im Browser aktiviert sein.</p></noscript>
+</main>
+<footer><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></footer>
+<template id="track-template">
+  <article class="track">
+    <div class="track-head"><div><h2></h2><p class="duration"></p></div><p class="state"></p></div>
+    <p class="clock" role="timer" aria-live="off"></p>
+    <div class="bar">
+      <progress value="1" max="1"></progress>
+      <span class="marker half" aria-hidden="true"></span>
+      <span class="marker five" aria-hidden="true" hidden></span>
+    </div>
+  </article>
+</template>
+</body>
+</html>

@@ -1839,7 +1839,7 @@ def hero_html(mats):
 <button class="sbtn" type="submit">Suchen</button>
 </form>
 {hero_sale()}<p class="btnrow"><a class="btn" href="{cta_href}">{cta}</a><a class="btn ghost" href="materialien.html">Alle {nfmt(n_all)} Materialien ansehen</a></p>
-<nav class="wege" aria-label="Schnell zum Ziel"><a class="w1" href="{cta_href}">{cta}</a><a href="kostenlos.html">Gratis-Material</a><a href="newsletter.html">Newsletter + Geschenke</a><a href="noten.html">Notenrechner</a><a href="materialien.html">Alle Materialien</a><a href="https://eduki.com/de/shop/400839" target="_blank" rel="noopener">eduki-Shop</a></nav>
+<nav class="wege" aria-label="Schnell zum Ziel"><a class="w1" href="{cta_href}">{cta}</a><a href="kostenlos.html">Gratis-Material</a><a href="newsletter.html">Newsletter + Geschenke</a><a href="pruefungsuhr.html">Prüfungsuhr</a><a href="noten.html">Notenrechner</a><a href="materialien.html">Alle Materialien</a><a href="https://eduki.com/de/shop/400839" target="_blank" rel="noopener">eduki-Shop</a></nav>
 <ul class="trust"><li><b>{nfmt(n_all // 100 * 100)}+</b> Materialien</li><li><b>{nfmt(n_ls // 10 * 10)}+</b> Lesespurgeschichten</li><li><b>Lösungen</b> inklusive</li><li><b>Kl. 1–10</b> alle Fächer</li></ul>
 </div>
 <div class="collage">{imgs}</div>
@@ -2686,6 +2686,7 @@ def main():
     lehrplan_seiten.render(globals())   # 10.11.: Lehrplan-Themenseiten + Uebersicht
     import wissen_seiten; wissen_seiten.render(globals())   # 17.11.: Wissens-Seiten (Textquelle der Hoerblaetter)
     import noten_seiten; noten_seiten.render(globals())   # 18.11.: Notenrechner fuer Lehrkraefte (nur Browser, keine Datenuebertragung)
+    EXTRA_URLS.append(f"{SITE}/pruefungsuhr.html")
     import laender_seiten; laender_seiten.render(globals())   # 20.11.: Landessprachen-Seiten + Sprachmenue
     import tagesaktuell_seite; tagesaktuell_seite.render(globals())   # 23.11.: Tagesaktuell-Gratis-Arbeitsblaetter zum Nachrichten-Reel
     n_matpages = render_material_pages()
