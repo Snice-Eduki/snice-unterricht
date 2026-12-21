@@ -4779,6 +4779,171 @@
      "foto": "TekuraDF, CC0, Wikimedia Commons"
     }
    ]
+  },
+  {
+   "datum": "2026-12-21",
+   "themen": [
+    {
+     "id": "o1",
+     "titel": "Tesla will in Grünheide Tausende neue Stellen schaffen",
+     "fach": "Wirtschaft / Erdkunde",
+     "teaser": "Grünheide, Deutschland: Das Autowerk von Tesla soll noch einmal deutlich wachsen.",
+     "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_tesla-gruenheide-ausbau.jpg",
+     "foto": "Olivier Cleynen, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o2",
+     "titel": "Die Bahn kauft den Leipziger Hauptbahnhof zurück",
+     "fach": "Wirtschaft / Gesellschaft",
+     "teaser": "Leipzig, Deutschland: Die Bahn kauft das Gebäude des Hauptbahnhofs zurück.",
+     "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_leipzig-hauptbahnhof-rueckkauf.jpg",
+     "foto": "Appaloosa, CC BY-SA 3.0, Wikimedia Commons"
+    },
+    {
+     "id": "o3",
+     "titel": "Iran schließt Schulen und Behörden wegen Gasmangels",
+     "fach": "Erdkunde / Politik",
+     "teaser": "Teheran, Iran: Am Dienstag bleiben im ganzen Land Schulen und Behörden geschlossen.",
+     "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_iran-schulen-zu-energiemangel.jpg",
+     "foto": "Herokk, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o4",
+     "titel": "Vereinte Nationen warnen vor großem Hunger im Südsudan",
+     "fach": "Erdkunde / Politik",
+     "teaser": "Juba, Südsudan: Fachleute der Vereinten Nationen warnen vor großem Hunger im Land.",
+     "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_suedsudan-warnung-vor-hunger.jpg",
+     "foto": "MakurProTyler, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o5",
+     "titel": "Zwei Filme sorgen für ein Rekordwochenende im Kino",
+     "fach": "Deutsch / Medien",
+     "teaser": "Hollywood, USA: Zwei neue Filme haben einen Rekord an den Kinokassen aufgestellt.",
+     "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-21/Tagesaktuell_2026-12-21_kino-rekordwochenende-hollywood.jpg",
+     "foto": "Downtowngal, CC BY-SA 4.0, Wikimedia Commons"
+    }
+   ]
   }
  ]
 }
