@@ -1,0 +1,75 @@
+.religions{max-width:1080px}
+.religions section{scroll-margin:20px}
+.lead,.next{display:grid;align-items:center;gap:clamp(24px,5vw,76px);grid-template-columns:1.55fr 1fr}
+.lead{background:#fcf6e8;border-radius:26px;padding:clamp(22px,4vw,55px);min-height:385px}
+.lead h1{margin:14px 0 16px;font-size:clamp(33px,4.35vw,59px);letter-spacing:-.048em}
+.cover{justify-self:center;max-width:262px;display:block}
+.cover img{box-shadow:0 12px 30px #50391a26;border-radius:8px;width:100%;height:auto}
+.short,.religions .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}
+.short a,.sheet a{color:var(--green);font-weight:850;text-decoration:underline;text-underline-offset:4px}
+.short{font-size:15px}
+.religions .row{justify-content:space-between}
+.lesson{margin:48px auto;background:#eef5ed;border-radius:24px;padding:clamp(18px,4vw,50px)}
+.lesson h2,.next h2,.religions #lehrplan h2{margin:8px 0 14px}
+.lesson>p{max-width:70ch}
+.wordset{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0}
+.wordset>*{display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:white;border-radius:12px;color:var(--ink);border:2px solid #d6e5d7;min-height:62px;font-weight:850}
+.wordset button:hover{background:#f8fdf7;color:var(--ink);border-color:var(--green)}
+.wordset [aria-pressed=true],.wordset [aria-pressed=true]:hover{border-color:var(--green);background:var(--green);color:white;text-decoration:underline;text-underline-offset:4px}
+#check:disabled{background:#476b61;cursor:default}
+#resetWords,.lesson .print{background:transparent;color:var(--green);font-size:16px;text-decoration:underline;text-underline-offset:4px;padding:0 3px;min-height:42px}
+#answer{margin:10px 0;font-weight:800;color:var(--ink)}
+.talk{margin:18px 0}
+.lesson details{border-top:1px solid #bdcebf;padding-top:16px}
+.lesson summary{line-height:1.35;color:var(--green)}
+.lesson summary::after{content:" ＋"}
+.lesson details[open] summary::after{content:" −"}
+.sheet p{margin:14px 0 0}
+.religions #lehrplan>a.action{color:white}
+.lesson summary{list-style:none}
+.religions .post p{hyphens:manual}
+.religions .lead h1{hyphens:manual}
+.sheet table{width:100%;max-width:730px;border-collapse:collapse;text-align:left;background:white}
+.sheet caption{text-align:left;padding:16px 0 8px;font-weight:800}
+.sheet th,.sheet td{padding:9px 14px;border:1px solid #d2e0d5}
+.sheet thead th{background:#daebdd}
+.next{grid-template-columns:1.22fr 1fr;margin:58px 0}
+.next p{margin:12px 0 20px}
+.paths{padding:26px;border-left:4px solid #efb74f;background:#fcf8ec;border-radius:0 16px 16px 0}
+.paths h3{margin-bottom:20px}
+.paths p:last-child{margin-bottom:0}
+.printonly{display:none}
+@media(max-width:850px){
+.lead{grid-template-columns:1.6fr 1fr;gap:20px}
+.lead h1{font-size:34px}
+.wordset{grid-template-columns:repeat(3,1fr)}
+.next{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+.lead{grid-template-columns:1fr;gap:22px}
+.lead h1{font-size:clamp(28px,7.9vw,38px);hyphens:manual}
+.cover{width:min(65%,215px)}
+.wordset{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.wordset>*{padding:7px 2px;min-height:51px;font-size:clamp(14px,4.2vw,17px)}
+.sheet th,.sheet td{font-size:clamp(12px,3.55vw,16px);padding:8px 3px}
+.religions .plans article{padding:20px}
+.religions .action{padding:9px 13px;text-align:center}
+.lesson .row{gap:4px 14px}
+#controls .row{justify-content:start}
+.short{gap:10px}
+.lesson,.next{margin:34px 0}
+}
+@page{size:A4;margin:16mm}
+@media print{
+body{font-size:13pt;background:white}
+body> :not(main),main .religions> :not(.lesson),.lesson>.row button,#key,#controls,.notice{display:none!important}
+.lesson,.religions{width:100%;margin:0;padding:0;background:white;max-width:none}
+.lesson h2{font-size:28pt}
+.lesson .row small::after{content:"    ·    Name __________________________"}
+.lesson .row{margin-bottom:8mm}
+.wordset{grid-template-columns:repeat(3,1fr);gap:3mm}
+.wordset>*{font-size:14pt!important;padding:3mm!important;min-height:14mm!important;text-decoration:none!important;background:white!important;color:black!important;border:1px solid #666!important;border-radius:4px!important}
+.printonly{display:block;margin-top:8mm}
+.printonly div{height:11mm;border-bottom:1px solid #789}
+.printonly b{display:block;margin-top:9mm;font-size:11pt}
+}

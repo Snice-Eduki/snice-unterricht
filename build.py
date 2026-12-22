@@ -2983,6 +2983,7 @@ dort findest du alle Materialien nach Fach und Klasse.</p>
     I18N_FILES, _ = i18n_build.render()
     print("i18n:", n_i18n, i18n_build.STATS.get("render"))
     print("Marktseiten hreflang:", laender_seiten.nachbessern(globals()))   # 21.11.: hreflang der Markt-Cluster in die Bestandsstartseiten
+    import snice_portal_hook; print("DE-Portal:", snice_portal_hook.lauf(OUT))   # 22.12.: Codex WEB-DE-1220 R2 + WEB-REL-1220 R1
     write_feed(posts); write_meta(posts)
     print(f"OK: {len(posts)} Artikel, {nmat} DE-Materialien im Finder, {len(faecher)} Fach-Seiten, {len(klassen)} Klassen-Seiten, "
           f"PT {n_pt} / Lückentexte {n_lt} / Gratis {n_gratis} / EN {n_en}, {nls} Lesespuren, {nsa} Saison-Treffer, "
