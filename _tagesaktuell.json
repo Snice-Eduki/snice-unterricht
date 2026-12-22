@@ -4944,6 +4944,171 @@
      "foto": "Downtowngal, CC BY-SA 4.0, Wikimedia Commons"
     }
    ]
+  },
+  {
+   "datum": "2026-12-22",
+   "themen": [
+    {
+     "id": "o1",
+     "titel": "Ein riesiges Rechenzentrum für Schweinfurt",
+     "fach": "Wirtschaft / Informatik",
+     "teaser": "Schweinfurt, Deutschland: Die Telekom möchte hier ein gewaltiges Zentrum für Großrechner errichten.",
+     "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_schweinfurt-ki-rechenzentrum.jpg",
+     "foto": "Bbb, CC BY-SA 1.0, Wikimedia Commons"
+    },
+    {
+     "id": "o2",
+     "titel": "Ein Platz im Pflegeheim wird immer teurer",
+     "fach": "Gesellschaft / Wirtschaft",
+     "teaser": "Helmstedt, Deutschland: Hier ist ein Platz im Pflegeheim am günstigsten, doch überall wird er teurer.",
+     "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_pflegeheim-kosten-steigen.jpg",
+     "foto": "Times, CC BY-SA 3.0, Wikimedia Commons"
+    },
+    {
+     "id": "o3",
+     "titel": "Die Sportler des Jahres 2026 stehen fest",
+     "fach": "Sport / Gesellschaft",
+     "teaser": "Baden-Baden, Deutschland: Hier wurden die Sportler des Jahres geehrt.",
+     "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_sportler-des-jahres-2026.jpg",
+     "foto": "Klaus Graf, CC BY-SA 3.0, Wikimedia Commons"
+    },
+    {
+     "id": "o4",
+     "titel": "Eine Seilbahn verbindet Blatten wieder mit dem Tal",
+     "fach": "Erdkunde / Gesellschaft",
+     "teaser": "Blatten, Schweiz: Das Bergdorf ist jetzt mit einer neuen Seilbahn erreichbar.",
+     "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_blatten-neue-seilbahn.jpg",
+     "foto": "Johannes Löw (WP.de: Mo4jolo), CC BY-SA 2.5, Wikimedia Commons"
+    },
+    {
+     "id": "o5",
+     "titel": "Schnee legt den Flughafen von Seattle lahm",
+     "fach": "Erdkunde / Wetter",
+     "teaser": "Seattle, USA: Starker Schneefall hat den Flughafen zeitweise lahmgelegt.",
+     "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-22/Tagesaktuell_2026-12-22_seattle-schnee-flughafen.jpg",
+     "foto": "Daniel Schwen, CC BY-SA 4.0, Wikimedia Commons"
+    }
+   ]
   }
  ]
 }
