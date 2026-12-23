@@ -5109,6 +5109,171 @@
      "foto": "Daniel Schwen, CC BY-SA 4.0, Wikimedia Commons"
     }
    ]
+  },
+  {
+   "datum": "2026-12-23",
+   "themen": [
+    {
+     "id": "o1",
+     "titel": "Litauen: Extra-Steuer für Ölkonzerne",
+     "fach": "Wirtschaft / Politik",
+     "teaser": "Vilnius, Litauen: Das Parlament hat eine Sondersteuer für Ölkonzerne beschlossen.",
+     "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_litauen-steuer-oelgewinne.jpg",
+     "foto": "BigHead, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o2",
+     "titel": "Sonnenwende am Steinkreis Stonehenge",
+     "fach": "Geschichte / Erdkunde",
+     "teaser": "Stonehenge, Großbritannien: Tausende Menschen haben hier den kürzesten Tag des Jahres gefeiert.",
+     "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_stonehenge-wintersonnenwende.jpg",
+     "foto": "Diego Delso, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o3",
+     "titel": "Eine Frau aus Guyana an der Spitze der UN",
+     "fach": "Politik / Gesellschaft",
+     "teaser": "Guyana, Südamerika: Eine Frau aus diesem Land soll die Vereinten Nationen vorübergehend leiten.",
+     "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_guyana-un-spitze.jpg",
+     "foto": "Dan Sloan, CC BY-SA 2.0, Wikimedia Commons"
+    },
+    {
+     "id": "o4",
+     "titel": "Riesenrakete am Startturm aufgefangen",
+     "fach": "Physik / Technik",
+     "teaser": "Texas, USA: Die Riesenrakete Starship ist wieder getestet worden.",
+     "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_texas-starship-aufgefangen.jpg",
+     "foto": "Jenny Hautmann, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o5",
+     "titel": "Pflegekräfte streiken gegen KI",
+     "fach": "Gesellschaft / Informatik",
+     "teaser": "Oakland, USA: Tausende Pflegekräfte streiken gegen den Einsatz von künstlicher Intelligenz in Kliniken.",
+     "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-23/Tagesaktuell_2026-12-23_oakland-streik-ki-kliniken.jpg",
+     "foto": "Ligocsicnarf89, CC BY 4.0, Wikimedia Commons"
+    }
+   ]
   }
  ]
 }
