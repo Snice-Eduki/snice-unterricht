@@ -5274,6 +5274,171 @@
      "foto": "Ligocsicnarf89, CC BY 4.0, Wikimedia Commons"
     }
    ]
+  },
+  {
+   "datum": "2026-12-24",
+   "themen": [
+    {
+     "id": "o1",
+     "titel": "Merz lehnt Arbeitsgruppe zur AfD-Prüfung ab",
+     "fach": "Politik / Sozialkunde",
+     "teaser": "Kanzleramt, Deutschland: Die Bundesregierung lehnt eine gemeinsame Arbeitsgruppe zur AfD ab.",
+     "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_merz-keine-arbeitsgruppe-afd-pruefung.jpg",
+     "foto": "Perituss, CC0, Wikimedia Commons"
+    },
+    {
+     "id": "o2",
+     "titel": "Schwaches Weihnachtsgeschäft im Handel",
+     "fach": "Wirtschaft / Mathematik",
+     "teaser": "Einzelhandel, Deutschland: Das Weihnachtsgeschäft läuft schwächer als erhofft.",
+     "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachtsgeschaeft-handel-umfrage.jpg",
+     "foto": "Usien, CC BY-SA 3.0, Wikimedia Commons"
+    },
+    {
+     "id": "o3",
+     "titel": "Grüne Weihnachten: Regen statt Schnee",
+     "fach": "Erdkunde / Naturwissenschaften",
+     "teaser": "Erzgebirge, Deutschland: Weiße Weihnachten gibt es in diesem Jahr fast nur in den Bergen.",
+     "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_weihnachten-wetter-regen-mild.jpg",
+     "foto": "Treeem, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o4",
+     "titel": "Kenia ist offiziell frei von Ebola",
+     "fach": "Biologie / Erdkunde",
+     "teaser": "Kenia, Ostafrika: Das Land ist offiziell frei von Ebola.",
+     "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_kenia-frei-von-ebola.jpg",
+     "foto": "Cynthia Omondi, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o5",
+     "titel": "Abschied von Clint Eastwood",
+     "fach": "Deutsch / Medien / Englisch",
+     "teaser": "Carmel, USA: Der Schauspieler und Regisseur Clint Eastwood ist tot.",
+     "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-24/Tagesaktuell_2026-12-24_clint-eastwood-gestorben.jpg",
+     "foto": "Greghenderson2006, CC BY-SA 4.0, Wikimedia Commons"
+    }
+   ]
   }
  ]
 }
