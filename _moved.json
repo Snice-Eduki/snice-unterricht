@@ -94,6 +94,10 @@
 ]
 },
 "en": {
+"en/general-knowledge-grade-4.html": [
+"en/general-knowledge.html",
+"general-knowledge"
+],
 "en/math-grade-2.html": [
 "en/math.html",
 "math"
@@ -110,17 +114,53 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17769398-abies-alba.html": [
+"en/p/17769398-silver-fir-tree-abies-alba-reading-comprehension-cloze-word-search.html",
+"Silver Fir Tree (Abies alba) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17769732-adansonia.html": [
+"en/p/17769732-baobab-trees-adansonia-reading-comprehension-cloze-listening-word-sear.html",
+"Baobab Trees (Adansonia) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17769840-aesculus-hippocastanum.html": [
+"en/p/17769840-horse-chestnut-tree-reading-comprehension-cloze-listening-word-search.html",
+"Horse Chestnut Tree Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17770408-alexanderplatz.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17771022-amanita-muscaria.html": [
+"en/p/17771022-fly-agaric-mushroom-reading-comprehension-cloze-listening-word-search.html",
+"Fly Agaric Mushroom Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17772289-arecaceae.html": [
+"en/p/17772289-palm-trees-arecaceae-reading-comprehension-cloze-listening-word-search.html",
+"Palm Trees (Arecaceae) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17772384-armoured-fighting-vehicle.html": [
+"en/p/17772384-armoured-fighting-vehicles-reading-comprehension-cloze-word-search.html",
+"Armoured Fighting Vehicles Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17772562-attention-deficit-hyperactivity-disorder.html": [
+"en/p/17772562-adhd-reading-comprehension-cloze-listening-word-search.html",
+"ADHD Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17772596-augsburg.html": [
 "en/resources.html",
 "All resources"
 ],
+"en/p/17772779-avena.html": [
+"en/p/17772779-oats-avena-reading-comprehension-cloze-listening-word-search.html",
+"Oats (Avena) Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17776163-bavaria.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17776925-aircraft-pilot.html": [
+"en/p/17776925-airplane-pilot-reading-comprehension-cloze-listening-word-search.html",
+"Airplane Pilot Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17777773-bochum.html": [
 "en/resources.html",
@@ -142,6 +182,26 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17781623-camelidae.html": [
+"en/p/17781623-camels-llamas-alpacas-camelidae-reading-comprehension-cloze-word-searc.html",
+"Camels, Llamas & Alpacas (Camelidae) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17781833-canidae.html": [
+"en/p/17781833-dog-family-wolves-foxes-canidae-reading-comprehension-cloze-word-searc.html",
+"Dog Family: Wolves & Foxes (Canidae) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17781922-capra.html": [
+"en/p/17781922-goats-capra-reading-comprehension-cloze-listening-word-search.html",
+"Goats (Capra) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17782239-carnivora.html": [
+"en/p/17782239-carnivores-carnivora-reading-comprehension-cloze-listening-word-search.html",
+"Carnivores (Carnivora) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17782471-caviidae.html": [
+"en/p/17782471-guinea-pig-family-caviidae-reading-comprehension-cloze-word-search.html",
+"Guinea Pig Family (Caviidae) Reading Comprehension | Cloze & Word Search"
+],
 "en/p/17782503-celle.html": [
 "en/resources.html",
 "All resources"
@@ -150,9 +210,33 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17784264-corvidae.html": [
+"en/p/17784264-crows-ravens-corvidae-reading-comprehension-cloze-listening-word-searc.html",
+"Crows & Ravens (Corvidae) Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17784302-cottbus.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17784533-crocodilia.html": [
+"en/p/17784533-crocodiles-alligators-crocodilia-reading-comprehension-cloze-word-sear.html",
+"Crocodiles & Alligators (Crocodilia) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17784622-cryptobranchoidea.html": [
+"en/p/17784622-giant-salamanders-cryptobranchoidea-reading-comprehension-cloze-word-s.html",
+"Giant Salamanders (Cryptobranchoidea) Reading Comprehension, Cloze & Word Search"
+],
+"en/p/17784882-dalmatian-dog.html": [
+"en/p/17784882-dalmatian-dog-breed-reading-comprehension-cloze-listening-word-search.html",
+"Dalmatian Dog Breed Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17785035-dasypodidae.html": [
+"en/p/17785035-armadillos-dasypodidae-reading-comprehension-cloze-listening-word-sear.html",
+"Armadillos (Dasypodidae) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17785494-dioscorea.html": [
+"en/p/17785494-yams-dioscorea-reading-comprehension-cloze-listening-word-search.html",
+"Yams (Dioscorea) Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17785893-dithmarschen.html": [
 "en/resources.html",
@@ -166,6 +250,10 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17788142-equus.html": [
+"en/p/17788142-horses-donkeys-zebras-equus-reading-comprehension-cloze-word-search.html",
+"Horses, Donkeys & Zebras (Equus) Reading Comprehension | Cloze & Word Search"
+],
 "en/p/17788261-erfurt.html": [
 "en/resources.html",
 "All resources"
@@ -173,6 +261,10 @@
 "en/p/17790243-flensburg.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17790751-fragaria.html": [
+"en/p/17790751-strawberries-fragaria-reading-comprehension-cloze-listening-word-searc.html",
+"Strawberries (Fragaria) Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17790939-frankfurt.html": [
 "en/resources.html",
@@ -185,6 +277,14 @@
 "en/p/17791780-garmisch-partenkirchen.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17792346-gerridae.html": [
+"en/p/17792346-water-striders-gerridae-reading-comprehension-cloze-listening-word-sea.html",
+"Water Striders (Gerridae) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17792696-gomphocerinae.html": [
+"en/p/17792696-grasshoppers-gomphocerinae-reading-comprehension-cloze-word-search.html",
+"Grasshoppers (Gomphocerinae) Reading Comprehension | Cloze & Word Search"
 ],
 "en/p/17792739-goslar.html": [
 "en/resources.html",
@@ -238,6 +338,10 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17831826-lacertidae.html": [
+"en/p/17831826-wall-lizards-lacertidae-reading-comprehension-cloze-listening-word-sea.html",
+"Wall Lizards (Lacertidae) Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17831852-lake-constance.html": [
 "en/resources.html",
 "All resources"
@@ -245,6 +349,18 @@
 "en/p/17832110-leipzig.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17832135-lemuriformes.html": [
+"en/p/17832135-lemurs-lemuriformes-reading-comprehension-cloze-listening-word-search.html",
+"Lemurs (Lemuriformes) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17838293-lumbricidae.html": [
+"en/p/17838293-earthworms-lumbricidae-reading-comprehension-cloze-listening-word-sear.html",
+"Earthworms (Lumbricidae) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17838360-macropodidae.html": [
+"en/p/17838360-kangaroos-wallabies-macropodidae-reading-comprehension-cloze-word-sear.html",
+"Kangaroos & Wallabies (Macropodidae) Reading Comprehension | Cloze & Word Search"
 ],
 "en/p/17838428-magdeburg.html": [
 "en/resources.html",
@@ -254,17 +370,49 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17839338-melolontha.html": [
+"en/p/17839338-cockchafer-beetles-melolontha-reading-comprehension-cloze-word-search.html",
+"Cockchafer Beetles (Melolontha) Reading Comprehension | Cloze & Word Search"
+],
 "en/p/17839426-meissen.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17839498-melinae.html": [
+"en/p/17839498-badgers-melinae-reading-comprehension-cloze-listening-word-search.html",
+"Badgers (Melinae) Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17840353-moselle.html": [
 "en/resources.html",
 "All resources"
 ],
+"en/p/17840423-mollusca.html": [
+"en/p/17840423-mollusks-mollusca-reading-comprehension-cloze-listening-word-search.html",
+"Mollusks (Mollusca) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17840562-mustelidae.html": [
+"en/p/17840562-weasels-badgers-otters-mustelidae-reading-comprehension-word-search.html",
+"Weasels, Badgers & Otters (Mustelidae) Reading Comprehension & Word Search"
+],
+"en/p/17840601-myriapoda.html": [
+"en/p/17840601-centipedes-millipedes-myriapoda-reading-comprehension-cloze-word-searc.html",
+"Centipedes & Millipedes (Myriapoda) Reading Comprehension | Cloze & Word Search"
+],
 "en/p/17840844-munich.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17840971-myocardial-infarction.html": [
+"en/p/17840971-heart-attack-myocardial-infarction-reading-comprehension-cloze-word-se.html",
+"Heart Attack (Myocardial Infarction) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17841085-nematocera.html": [
+"en/p/17841085-mosquitoes-gnats-nematocera-reading-comprehension-cloze-word-search.html",
+"Mosquitoes & Gnats (Nematocera) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17841311-nevus.html": [
+"en/p/17841311-moles-birthmarks-nevus-reading-comprehension-cloze-word-search.html",
+"Moles & Birthmarks (Nevus) Reading Comprehension | Cloze & Word Search"
 ],
 "en/p/17841539-nordfriesland.html": [
 "en/resources.html",
@@ -274,9 +422,33 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17841920-orthoptera.html": [
+"en/p/17841920-grasshoppers-crickets-orthoptera-reading-comprehension-cloze-word-sear.html",
+"Grasshoppers & Crickets (Orthoptera) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17842558-accipitriformes.html": [
+"en/p/17842558-birds-of-prey-accipitriformes-reading-comprehension-cloze-word-search.html",
+"Birds of Prey (Accipitriformes) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17843209-populus.html": [
+"en/p/17843209-poplar-trees-populus-reading-comprehension-cloze-listening-word-search.html",
+"Poplar Trees (Populus) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17843787-prunus-armeniaca.html": [
+"en/p/17843787-apricot-tree-prunus-armeniaca-reading-comprehension-cloze-word-search.html",
+"Apricot Tree (Prunus armeniaca) Reading Comprehension | Cloze & Word Search"
+],
 "en/p/17843944-rhine.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17843955-raphanus-sativus.html": [
+"en/p/17843955-radish-raphanus-sativus-reading-comprehension-cloze-listening-word-sea.html",
+"Radish (Raphanus sativus) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17844013-rattus.html": [
+"en/p/17844013-rats-rattus-reading-comprehension-cloze-listening-word-search.html",
+"Rats (Rattus) Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17844042-rhon-mountains.html": [
 "en/resources.html",
@@ -298,6 +470,14 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17844709-salix-caprea.html": [
+"en/p/17844709-goat-willow-tree-salix-caprea-reading-comprehension-cloze-word-search.html",
+"Goat Willow Tree (Salix caprea) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17844818-sambucus.html": [
+"en/p/17844818-elder-plants-sambucus-reading-comprehension-cloze-listening-word-searc.html",
+"Elder Plants (Sambucus) Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17844923-sanssouci.html": [
 "en/resources.html",
 "All resources"
@@ -318,6 +498,34 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17846515-rectangular-cuboid.html": [
+"en/p/17846515-cuboid-rectangular-prism-reading-comprehension-cloze-word-search.html",
+"Cuboid (Rectangular Prism) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17846994-sport-of-athletics.html": [
+"en/p/17846994-track-and-field-athletics-reading-comprehension-cloze-word-search.html",
+"Track and Field (Athletics) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17847137-suidae.html": [
+"en/p/17847137-pigs-wild-boars-suidae-reading-comprehension-cloze-word-search.html",
+"Pigs & Wild Boars (Suidae) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17849961-allergic-rhinitis.html": [
+"en/p/17849961-hay-fever-allergic-rhinitis-reading-comprehension-cloze-word-search.html",
+"Hay Fever (Allergic Rhinitis) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17850218-association-football.html": [
+"en/p/17850218-soccer-association-football-reading-comprehension-cloze-word-search.html",
+"Soccer (Association Football) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17850323-atopic-dermatitis.html": [
+"en/p/17850323-eczema-atopic-dermatitis-reading-comprehension-cloze-word-search.html",
+"Eczema (Atopic Dermatitis) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17855808-anatinae.html": [
+"en/p/17855808-ducks-anatinae-reading-comprehension-cloze-listening-word-search.html",
+"Ducks (Anatinae) Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17856713-baden-wurttemberg.html": [
 "en/resources.html",
 "All resources"
@@ -325,6 +533,10 @@
 "en/p/17857208-bayreuth.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17857542-bellis-perennis.html": [
+"en/p/17857542-daisy-bellis-perennis-reading-comprehension-cloze-listening-word-searc.html",
+"Daisy (Bellis perennis) Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17857701-berlin.html": [
 "en/resources.html",
@@ -334,9 +546,21 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17858796-brachycera.html": [
+"en/p/17858796-flies-brachycera-reading-comprehension-cloze-listening-word-search.html",
+"Flies (Brachycera) Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17859006-brandenburg-gate.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17859128-brassica.html": [
+"en/p/17859128-cabbage-family-brassica-reading-comprehension-cloze-listening-word-sea.html",
+"Cabbage Family (Brassica) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17859973-bivalvia.html": [
+"en/p/17859973-bivalves-clams-mussels-bivalvia-reading-comprehension-cloze-word-searc.html",
+"Bivalves: Clams & Mussels (Bivalvia) Reading Comprehension | Cloze & Word Search"
 ],
 "en/p/17860451-bonn.html": [
 "en/resources.html",
@@ -346,11 +570,135 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17862193-camino-de-santiago.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17862260-cape-town.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17862302-capital-punishment.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17862409-capsicum.html": [
+"en/p/17862409-peppers-capsicum-reading-comprehension-cloze-listening-word-search.html",
+"Peppers (Capsicum) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17862572-card-game.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17862835-carthage.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17862879-casablanca.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17863157-catalonia.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17863258-catholic-church.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17863520-cecum.html": [
+"en/p/17863520-cecum-part-of-the-intestine-reading-comprehension-cloze-word-search.html",
+"Cecum (Part of the Intestine) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17863615-central-african-republic.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17863667-centrifugal-force.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17863706-ceramic.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17863752-ceres.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17864068-charles-de-gaulle.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17864125-cheese.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17864219-cheloniidae.html": [
+"en/resources.html",
+"All resources"
+],
 "en/p/17864273-chemnitz.html": [
 "en/resources.html",
 "All resources"
 ],
+"en/p/17864344-chinchillidae.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17864390-chisinau.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17864446-chocolate.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17864571-cholera.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17864620-chor.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17864668-christianity.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17864801-circle.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17865432-coccinellidae.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17865550-coconut-tree.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17865599-coin.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17865670-cola.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17865763-coleoidea.html": [
+"en/p/17865763-octopus-squid-cuttlefish-coleoidea-reading-comprehension-word-search.html",
+"Octopus, Squid & Cuttlefish (Coleoidea) Reading Comprehension & Word Search"
+],
 "en/p/17865809-cologne-cathedral.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17865851-color.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17865942-columbidae.html": [
 "en/resources.html",
 "All resources"
 ],
@@ -362,7 +710,83 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17866116-elephantidae.html": [
+"en/p/17866116-elephant-family-elephantidae-reading-comprehension-cloze-word-search.html",
+"Elephant Family (Elephantidae) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17866155-comprehensive-school.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17866194-concrete.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17866297-continental-reformed-protestantism.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17866388-controlled-access-highway.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17866444-cook-islands.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17866543-corsica.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17866602-corylus-avellana.html": [
+"en/p/17866602-hazel-tree-corylus-avellana-reading-comprehension-cloze-word-search.html",
+"Hazel Tree (Corylus avellana) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17866704-court.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17866924-cucurbita.html": [
+"en/p/17866924-pumpkins-squash-cucurbita-reading-comprehension-cloze-word-search.html",
+"Pumpkins & Squash (Cucurbita) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17866970-cutlery.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17867061-cyrillic-script.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17867190-dante-alighieri.html": [
+"en/resources.html",
+"All resources"
+],
 "en/p/17867213-fernsehturm-berlin.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17867279-dead-sea.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17867307-debrecen.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17867329-filling-station.html": [
+"en/p/17867329-gas-station-filling-station-reading-comprehension-cloze-word-search.html",
+"Gas Station (Filling Station) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17867431-dhaka.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17867451-diaper.html": [
+"en/resources.html",
+"All resources"
+],
+"en/p/17867557-dill.html": [
 "en/resources.html",
 "All resources"
 ],
@@ -370,9 +794,17 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17867629-discotheque.html": [
+"en/resources.html",
+"All resources"
+],
 "en/p/17868200-dortmund.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17868230-free-upper-limb.html": [
+"en/p/17868230-the-human-arm-reading-comprehension-cloze-listening-word-search.html",
+"The Human Arm Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17868343-dresden.html": [
 "en/resources.html",
@@ -381,6 +813,26 @@
 "en/p/17868385-fulda.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17868469-galanthus.html": [
+"en/p/17868469-snowdrops-galanthus-reading-comprehension-cloze-listening-word-search.html",
+"Snowdrops (Galanthus) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17868564-gekkonidae.html": [
+"en/p/17868564-geckos-gekkonidae-reading-comprehension-cloze-listening-word-search.html",
+"Geckos (Gekkonidae) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17868607-electronic-visual-display.html": [
+"en/p/17868607-screens-displays-reading-comprehension-cloze-listening-word-search.html",
+"Screens & Displays Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17868807-erinaceidae.html": [
+"en/p/17868807-hedgehogs-erinaceidae-reading-comprehension-cloze-listening-word-searc.html",
+"Hedgehogs (Erinaceidae) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17868863-gossypium.html": [
+"en/p/17868863-cotton-plant-gossypium-reading-comprehension-cloze-listening-word-sear.html",
+"Cotton Plant (Gossypium) Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17869075-fichtel-mountains.html": [
 "en/resources.html",
@@ -410,6 +862,14 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17871710-leucanthemum.html": [
+"en/p/17871710-oxeye-daisies-leucanthemum-reading-comprehension-cloze-word-search.html",
+"Oxeye Daisies (Leucanthemum) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17872510-incandescent-light-bulb.html": [
+"en/p/17872510-light-bulb-incandescent-reading-comprehension-cloze-listening-word-sea.html",
+"Light Bulb (Incandescent) Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17872992-lubeck.html": [
 "en/resources.html",
 "All resources"
@@ -418,9 +878,17 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17873230-major-depressive-disorder.html": [
+"en/p/17873230-depression-major-depressive-disorder-reading-comprehension-word-search.html",
+"Depression (Major Depressive Disorder) Reading Comprehension & Word Search"
+],
 "en/p/17873538-marburg.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17874059-gonepteryx-rhamni.html": [
+"en/p/17874059-brimstone-butterfly-reading-comprehension-cloze-listening-word-search.html",
+"Brimstone Butterfly Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17874338-herzogenaurach.html": [
 "en/resources.html",
@@ -433,6 +901,10 @@
 "en/p/17875495-munster.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17875782-lilium.html": [
+"en/p/17875782-lilies-lilium-reading-comprehension-cloze-listening-word-search.html",
+"Lilies (Lilium) Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17875876-neuschwanstein-castle.html": [
 "en/resources.html",
@@ -458,9 +930,25 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17876515-ovis.html": [
+"en/p/17876515-sheep-ovis-reading-comprehension-cloze-listening-word-search.html",
+"Sheep (Ovis) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17877358-pinales.html": [
+"en/p/17877358-conifers-pinales-reading-comprehension-cloze-listening-word-search.html",
+"Conifers (Pinales) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17877848-musa.html": [
+"en/p/17877848-bananas-plantains-musa-reading-comprehension-cloze-word-search.html",
+"Bananas & Plantains (Musa) Reading Comprehension | Cloze & Word Search"
+],
 "en/p/17878273-quedlinburg.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17878389-rapid-transit.html": [
+"en/p/17878389-subway-metro-rapid-transit-reading-comprehension-cloze-word-search.html",
+"Subway & Metro (Rapid Transit) Reading Comprehension | Cloze & Word Search"
 ],
 "en/p/17878425-regensburg.html": [
 "en/resources.html",
@@ -470,6 +958,18 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17878594-oceanic-dolphin.html": [
+"en/p/17878594-dolphins-oceanic-dolphins-reading-comprehension-cloze-word-search.html",
+"Dolphins (Oceanic Dolphins) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17879135-perciformes.html": [
+"en/p/17879135-perch-like-fish-perciformes-reading-comprehension-cloze-word-search.html",
+"Perch-like Fish (Perciformes) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17879206-phonograph-record.html": [
+"en/p/17879206-vinyl-records-phonograph-record-reading-comprehension-cloze-word-searc.html",
+"Vinyl Records (Phonograph Record) Reading Comprehension | Cloze & Word Search"
+],
 "en/p/17879497-speyer-cathedral.html": [
 "en/resources.html",
 "All resources"
@@ -478,13 +978,57 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17879898-tenpin-bowling.html": [
+"en/p/17879898-bowling-tenpin-bowling-reading-comprehension-cloze-listening-word-sear.html",
+"Bowling (Tenpin Bowling) Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17881801-essen.html": [
 "en/resources.html",
 "All resources"
 ],
+"en/p/17882079-head-louse.html": [
+"en/p/17882079-head-lice-reading-comprehension-cloze-listening-word-search.html",
+"Head Lice Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17882225-humulus.html": [
+"en/p/17882225-hops-humulus-reading-comprehension-cloze-listening-word-search.html",
+"Hops (Humulus) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17882310-ichthyosauria.html": [
+"en/p/17882310-ichthyosaurs-ichthyosauria-reading-comprehension-cloze-word-search.html",
+"Ichthyosaurs (Ichthyosauria) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17882461-leporidae.html": [
+"en/p/17882461-rabbits-hares-leporidae-reading-comprehension-cloze-word-search.html",
+"Rabbits & Hares (Leporidae) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17882781-mus.html": [
+"en/p/17882781-mice-mus-reading-comprehension-cloze-listening-word-search.html",
+"Mice (Mus) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17884110-squalius-cephalus.html": [
+"en/p/17884110-european-chub-fish-reading-comprehension-cloze-listening-word-search.html",
+"European Chub Fish Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17884143-rugby-football.html": [
+"en/p/17884143-rugby-reading-comprehension-cloze-listening-word-search.html",
+"Rugby Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17884320-rugen.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17884381-salvia.html": [
+"en/p/17884381-sage-plants-salvia-reading-comprehension-cloze-listening-word-search.html",
+"Sage Plants (Salvia) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17885029-sheep-dog.html": [
+"en/p/17885029-sheepdogs-reading-comprehension-cloze-listening-word-search.html",
+"Sheepdogs Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17885049-thunnus.html": [
+"en/p/17885049-tuna-thunnus-reading-comprehension-cloze-listening-word-search.html",
+"Tuna (Thunnus) Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17885115-thuringia.html": [
 "en/resources.html",
@@ -494,9 +1038,21 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17887113-true-toad.html": [
+"en/p/17887113-toads-true-toads-reading-comprehension-cloze-listening-word-search.html",
+"Toads (True Toads) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17887121-talpidae.html": [
+"en/p/17887121-moles-talpidae-reading-comprehension-cloze-listening-word-search.html",
+"Moles (Talpidae) Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17887604-tubingen.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17887741-tetraodontidae.html": [
+"en/p/17887741-pufferfish-tetraodontidae-reading-comprehension-cloze-word-search.html",
+"Pufferfish (Tetraodontidae) Reading Comprehension | Cloze & Word Search"
 ],
 "en/p/17887878-ulm.html": [
 "en/resources.html",
@@ -509,6 +1065,22 @@
 "en/p/17889312-thuringian-forest.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17889454-vaccinium-myrtillus.html": [
+"en/p/17889454-bilberry-vaccinium-myrtillus-reading-comprehension-cloze-word-search.html",
+"Bilberry (Vaccinium myrtillus) Reading Comprehension | Cloze & Word Search"
+],
+"en/p/17890072-vicugna-pacos.html": [
+"en/p/17890072-alpaca-vicugna-pacos-reading-comprehension-cloze-listening-word-search.html",
+"Alpaca (Vicugna pacos) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17890219-viola.html": [
+"en/p/17890219-violets-viola-reading-comprehension-cloze-listening-word-search.html",
+"Violets (Viola) Reading Comprehension | Cloze, Listening & Word Search"
+],
+"en/p/17890444-transverse-flute.html": [
+"en/p/17890444-flute-transverse-flute-reading-comprehension-cloze-listening-word-sear.html",
+"Flute (Transverse Flute) Reading Comprehension | Cloze, Listening & Word Search"
 ],
 "en/p/17890549-walhalla.html": [
 "en/resources.html",
@@ -526,6 +1098,10 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/17891292-urtica.html": [
+"en/p/17891292-nettles-urtica-reading-comprehension-cloze-listening-word-search.html",
+"Nettles (Urtica) Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/17891331-usedom.html": [
 "en/resources.html",
 "All resources"
@@ -533,6 +1109,10 @@
 "en/p/17891457-wittenberg.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17891605-vespinae.html": [
+"en/p/17891605-wasps-hornets-vespinae-reading-comprehension-cloze-word-search.html",
+"Wasps & Hornets (Vespinae) Reading Comprehension | Cloze & Word Search"
 ],
 "en/p/17891665-wurzburg.html": [
 "en/resources.html",
@@ -553,6 +1133,10 @@
 "en/p/17892206-zugspitze.html": [
 "en/resources.html",
 "All resources"
+],
+"en/p/17892663-wellington-boot.html": [
+"en/p/17892663-rain-boots-wellington-boots-reading-comprehension-cloze-word-search.html",
+"Rain Boots (Wellington Boots) Reading Comprehension | Cloze & Word Search"
 ],
 "en/p/17892812-wiesbaden.html": [
 "en/resources.html",
@@ -714,6 +1298,10 @@
 "en/resources.html",
 "All resources"
 ],
+"en/p/18192195-st-petersburg-florida.html": [
+"en/p/18192195-st-petersburg-florida-reading-comprehension-cloze-listening-word-searc.html",
+"St. Petersburg, Florida Reading Comprehension | Cloze, Listening & Word Search"
+],
 "en/p/18211764-artikelubersicht-christentum-deutsch-german-arbeitsblatt.html": [
 "en/resources.html",
 "All resources"
@@ -796,11 +1384,11 @@
 "es/arte-y-cultura.html",
 "arte-y-cultura"
 ],
-"es/ciencias-y-salud-grado-6-primaria.html": [
-"es/ciencias-y-salud.html",
-"ciencias-y-salud"
+"es/arte-y-cultura-grado-7.html": [
+"es/arte-y-cultura.html",
+"arte-y-cultura"
 ],
-"es/ciencias-y-salud-grado-9.html": [
+"es/ciencias-y-salud-grado-6-primaria.html": [
 "es/ciencias-y-salud.html",
 "ciencias-y-salud"
 ],
@@ -820,15 +1408,19 @@
 "es/cultura-general.html",
 "cultura-general"
 ],
-"es/cultura-general-grado-6-primaria.html": [
-"es/cultura-general.html",
-"cultura-general"
-],
 "es/deportes-grado-6-primaria.html": [
 "es/deportes.html",
 "deportes"
 ],
+"es/deportes-grado-7.html": [
+"es/deportes.html",
+"deportes"
+],
 "es/fichas-de-lectura-grado-4.html": [
+"es/fichas-de-lectura.html",
+"fichas-de-lectura"
+],
+"es/fichas-de-lectura-grado-5-primaria.html": [
 "es/fichas-de-lectura.html",
 "fichas-de-lectura"
 ],
@@ -840,7 +1432,11 @@
 "es/fiestas-y-tradiciones.html",
 "fiestas-y-tradiciones"
 ],
-"es/fiestas-y-tradiciones-grado-5-primaria.html": [
+"es/fiestas-y-tradiciones-grado-6-primaria.html": [
+"es/fiestas-y-tradiciones.html",
+"fiestas-y-tradiciones"
+],
+"es/fiestas-y-tradiciones-grado-7.html": [
 "es/fiestas-y-tradiciones.html",
 "fiestas-y-tradiciones"
 ],
@@ -864,13 +1460,17 @@
 "es/matematicas.html",
 "matematicas"
 ],
+"es/matematicas-grado-7.html": [
+"es/matematicas.html",
+"matematicas"
+],
 "es/musica-grado-6-primaria.html": [
 "es/musica.html",
 "musica"
 ],
-"es/p/17899305-automovil.html": [
-"es/recursos.html",
-"Todos los recursos"
+"es/musica-grado-7.html": [
+"es/musica.html",
+"musica"
 ],
 "es/p/17899786-bamberg.html": [
 "es/recursos.html",
@@ -936,7 +1536,15 @@
 "es/recursos.html",
 "Todos los recursos"
 ],
+"es/p/17913861-marmol.html": [
+"es/recursos.html",
+"Todos los recursos"
+],
 "es/p/17914305-nordlingen.html": [
+"es/recursos.html",
+"Todos los recursos"
+],
+"es/p/17915815-ortoedro.html": [
 "es/recursos.html",
 "Todos los recursos"
 ],
@@ -961,10 +1569,6 @@
 "Todos los recursos"
 ],
 "es/p/17921165-rothenburg-ob-der-tauber.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/17922497-tecnecio.html": [
 "es/recursos.html",
 "Todos los recursos"
 ],
@@ -1028,10 +1632,6 @@
 "es/p/17909776-henri-rousseau.html",
 "Henri Rousseau – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2095694-marbach-am-neckar.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/p/2095796-somalia.html": [
 "es/p/17922828-somalia.html",
 "Somalia – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
@@ -1040,9 +1640,9 @@
 "es/p/17910589-imperio-otomano.html",
 "Imperio otomano – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2096020-tractor.html": [
-"es/recursos.html",
-"Todos los recursos"
+"es/p/2095919-muerte.html": [
+"es/p/17913811-muerte.html",
+"Muerte – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
 "es/p/2096367-vasco-da-gama.html": [
 "es/p/18183395-vasco-da-gama.html",
@@ -1064,17 +1664,9 @@
 "es/p/18178861-tribunal-de-justicia.html",
 "Tribunal de justicia – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2097588-reproduccion.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/p/2097762-timbal-de-concierto.html": [
 "es/p/18178746-timbal-de-concierto.html",
 "Timbal de concierto – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
-],
-"es/p/2097981-marsberg.html": [
-"es/recursos.html",
-"Todos los recursos"
 ],
 "es/p/2098295-tarjeta-postal.html": [
 "es/p/18178581-tarjeta-postal.html",
@@ -1084,49 +1676,9 @@
 "es/p/18175317-cancer.html",
 "Cáncer – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2099936-menstruacion.html": [
-"es/p/18147789-menstruacion.html",
-"Menstruación – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
-],
-"es/p/2099975-distrito-de-starnberg.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2099979-distrito-de-erding.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2100053-manuel-neuer.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/p/2100114-squalius-cephalus.html": [
 "es/p/18177180-squalius-cephalus.html",
 "Squalius cephalus – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
-],
-"es/p/2100133-el-flautista-de-hamelin.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2100301-recklinghausen.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2100499-distrito-de-frisia-septentrional.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101008-jura.html": [
-"es/p/18134427-jura.html",
-"Jura – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
-],
-"es/p/2101100-rugen.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101115-the-weeknd.html": [
-"es/recursos.html",
-"Todos los recursos"
 ],
 "es/p/2101211-spiel-des-jahres.html": [
 "es/p/18177150-spiel-des-jahres.html",
@@ -1136,58 +1688,6 @@
 "es/p/17917323-psicologia.html",
 "Psicología – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2101377-kerpen.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101397-gernsbach.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101404-vilsbiburg.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101408-helmstedt.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101425-distrito-de-maguncia-bingen.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101457-osterode-am-harz.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101474-holzminden.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101613-distrito-de-rin-neckar.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101778-ingelheim-am-rhein.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101793-hemer.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101811-meiningen.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101818-radeberg.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2101822-nidda.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/p/2101942-ventana.html": [
 "es/p/18183511-ventana.html",
 "Ventana – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
@@ -1196,101 +1696,9 @@
 "es/p/18175451-poesia-lirica.html",
 "Poesía lírica – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2103895-leonardo-dicaprio.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2103901-muhammad-ali.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2103949-paul-maar.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104013-horno-de-microondas.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104108-trostberg.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104122-leuna.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104127-sulzbach-rosenberg.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104137-distrito-de-osnabruck.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104189-los-verdes.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104257-werlte.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104261-grafenhainichen.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104271-rheine.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104286-emsdetten.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104317-ludinghausen.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104477-august-heinrich-hoffmann-von-fallersleben.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104645-bob-dylan.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104653-kirsten-boie.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104662-essen.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104676-hermannsdenkmal.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104699-monster.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2104744-tangermunde.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2358701-albrecht-von-wallenstein.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2359847-barack-obama.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2364312-estado-federal-de-austria.html": [
-"es/recursos.html",
-"Todos los recursos"
+"es/p/2105087-juglans.html": [
+"es/p/17912444-juglans.html",
+"Juglans – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
 "es/p/2366217-sodio.html": [
 "es/p/18177106-sodio.html",
@@ -1368,10 +1776,6 @@
 "es/p/18179000-torax.html",
 "Tórax – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2366514-unicef.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/p/2366520-unicornio.html": [
 "es/p/18179026-unicornio.html",
 "Unicornio – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
@@ -1404,50 +1808,6 @@
 "es/p/18183564-verdura.html",
 "Verdura – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2367679-velez-de-benaudalla.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2367841-palma-de-mallorca.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2367871-las-palmas-de-gran-canaria.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2367896-alicante.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2368137-cordoba.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2368189-santa-cruz-de-tenerife.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2368201-pamplona.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2368241-leganes.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2368575-san-cristobal-de-la-laguna.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2368599-logrono.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2368694-leon.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/p/2369364-terremoto.html": [
 "es/p/18178681-terremoto.html",
 "Terremoto – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
@@ -1476,10 +1836,6 @@
 "es/p/18175476-porcentaje.html",
 "Porcentaje – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2372809-prisma.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/p/2372829-producto-interno-bruto.html": [
 "es/p/18175496-producto-interno-bruto.html",
 "Producto interno bruto – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
@@ -1504,69 +1860,21 @@
 "es/p/18177082-radon.html",
 "Radón – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2374490-tejido-cartilaginoso.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2374509-lemuriformes.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2374681-bovini.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2374701-passeri.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2374731-picidae.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2374764-tecnica.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2374822-cambio-climatico-global.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2374846-ensueno.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/p/2375020-eco.html": [
 "es/p/18175343-eco.html",
 "Eco – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2375072-extremismo.html": [
-"es/recursos.html",
-"Todos los recursos"
+"es/p/2375749-tecnecio.html": [
+"es/p/17922497-tecnecio.html",
+"Tecnecio – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2375148-walhalla.html": [
-"es/recursos.html",
-"Todos los recursos"
+"es/p/2375761-automovil.html": [
+"es/p/17899305-automovil.html",
+"Automóvil – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2375265-meleagris-gallopavo.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2375473-batalla-naval.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2375730-marmol.html": [
-"es/p/17913861-marmol.html",
-"Mármol – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
-],
-"es/p/2375739-ortoedro.html": [
-"es/p/17915815-ortoedro.html",
-"Ortoedro – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
-],
-"es/p/2376074-juglans.html": [
-"es/p/17912444-juglans.html",
-"Juglans – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
+"es/p/2376077-jura.html": [
+"es/p/18134427-jura.html",
+"Jura – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
 ],
 "es/p/2378962-gremio.html": [
 "es/p/18175366-gremio.html",
@@ -1624,33 +1932,13 @@
 "es/p/18170212-pensamiento.html",
 "Pensamiento – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
 ],
-"es/p/2380657-cienaga.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2380674-occidente.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2381158-cometas-en-otono-busqueda-del-tesoro-de-lectura-de-ciencias-naturales.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/p/2392540-horno-de-microondas.html": [
 "es/p/18129967-horno-de-microondas.html",
 "Horno de microondas – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
 ],
-"es/p/2392572-adler.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/p/2392612-menstruacion.html": [
 "es/p/18147789-menstruacion.html",
 "Menstruación – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2392621-muerte.html": [
-"es/p/17913811-muerte.html",
-"Muerte – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
 ],
 "es/p/2397511-taller-de-deporte-atletismo-correr-saltar-y-lanzar-tarjetas-de-tareas.html": [
 "es/recursos.html",
@@ -1661,30 +1949,6 @@
 "Todos los recursos"
 ],
 "es/p/2400861-taller-de-tarjetas-las-mascotas-plus-tarjetas-de-pinza-frases-con-huec.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2409945-comecocos-la-escuela-y-el-aula-comecocos-1-o-a-4-o-de-primaria.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2409996-sopa-de-letras-la-escuela-y-el-aula-sopa-de-letras-1-o-a-4-o-de-primar.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2410153-domino-otono-juegos-de-imagen-y-palabra-1-o-a-4-o-de-primaria.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2410463-tarjetas-con-pinzas-la-granja-tarjetas-con-pinzas-1-o-a-4-o-de-primari.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2410554-juegos-de-palabras-no-lo-digas-en-el-restaurante-2-o-a-4-o-de-primaria.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2410902-sopa-de-letras-profesiones-sopa-de-letras-1-o-a-4-o-de-primaria.html": [
 "es/recursos.html",
 "Todos los recursos"
 ],
@@ -1716,79 +1980,11 @@
 "es/p/18358923-sigue-dibujando-5-inicios-de-dibujo-para-tu-imaginacion-1-o4-o-de-prim.html",
 "¡Sigue dibujando!: 5 inicios de dibujo para tu imaginación, 1.º–4.º de Primaria"
 ],
-"es/p/2455036-tarjeta-taza-con-bolsillo-plantilla-imprimible-para-pequenos-regalos-d.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2456016-calendario-de-adviento-para-rascar-para-la-clase-24-casillas-version-r.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2457324-el-camino-de-los-cuentos-mundo-interactivo-con-8-estaciones-y-3-nivele.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/2461335-comecocos-la-musica-muestra-gratuita.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/361574-tablas-de-multiplicar-del-bingo-juego-educativo.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/361586-arte-mandalas-mandala-hora-sustituta.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/361619-senales-de-corona-senales-de-informacion-de-coronavirus.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/361625-arte-monstruos-de-cubo-tambien-horas-de-sustitucion.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/361751-ficha-del-artista-salvador-dali-espanol.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/361754-ficha-del-artista-sandro-botticelli-espanol.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/361766-los-7-continentes-hoja-de-ejercicio-espanol.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/361805-artist-profile-giovanni-antonio-canal-english.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/361883-solar-system-material-package-solar-system-english.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/361913-sistema-solar-paquete-de-material-sistema-solar-espanol.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/372292-pintar-como-paul-cezanne-plantillas-de-arte-impresionismo.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/372318-pintar-como-franz-marc-plantillas-de-arte-expresionismo.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/373731-paquete-de-materiales-william-turner-romance.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
-"es/p/378751-ficha-de-roble-arbol-arboles.html": [
-"es/recursos.html",
-"Todos los recursos"
-],
 "es/tecnologia-grado-6-primaria.html": [
+"es/tecnologia.html",
+"tecnologia"
+],
+"es/tecnologia-grado-7.html": [
 "es/tecnologia.html",
 "tecnologia"
 ]
@@ -1883,8 +2079,8 @@
 "histoire-et-societe"
 ],
 "fr/p/17974549-bowling.html": [
-"fr/p/2106866-bowling.html",
-"Bowling – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100668-bowling.html",
+"Bowling - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/17980062-castor.html": [
 "fr/p/2359815-castor.html",
@@ -2211,8 +2407,8 @@
 "Apôtre – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18116178-aquarium.html": [
-"fr/p/2106865-aquarium.html",
-"Aquarium – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100666-aquarium.html",
+"Aquarium - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18116218-arabe.html": [
 "fr/p/2101052-arabe.html",
@@ -2271,8 +2467,8 @@
 "Argentine – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18116925-arthropodes.html": [
-"fr/p/2106885-arthropodes.html",
-"Arthropodes – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100822-arthropodes.html",
+"Arthropodes - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18117095-argent.html": [
 "fr/p/2103382-argent.html",
@@ -2619,8 +2815,8 @@
 "Botswana – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18120489-bouche.html": [
-"fr/p/2099294-bouche.html",
-"Bouche - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2104737-bouche.html",
+"Bouche – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18120533-bouddha.html": [
 "fr/p/2106836-bouddha.html",
@@ -2831,8 +3027,8 @@
 "Canton du Tessin – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18122509-caoutchouc-naturel.html": [
-"fr/p/2379465-caoutchouc-naturel.html",
-"Caoutchouc naturel – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2101771-caoutchouc-naturel.html",
+"Caoutchouc naturel – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18122543-cap-vert.html": [
 "fr/p/2101399-cap-vert.html",
@@ -2863,16 +3059,16 @@
 "Carl Friedrich Gauss – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18122752-carl-von-linne.html": [
-"fr/p/2106291-carl-von-linne.html",
-"Carl von Linné – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2101521-carl-von-linne.html",
+"Carl von Linné - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126214-carnaval.html": [
 "fr/p/2099562-carnaval.html",
 "Carnaval – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126231-carotte.html": [
-"fr/p/2101424-carotte.html",
-"Carotte – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2392204-carotte.html",
+"Carotte – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126250-carpe-commune.html": [
 "fr/p/2099829-carpe-commune.html",
@@ -2887,8 +3083,8 @@
 "Carthage – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126291-cartilage.html": [
-"fr/p/2365890-cartilage.html",
-"Cartilage – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2096106-cartilage.html",
+"Cartilage - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126305-casablanca.html": [
 "fr/p/2106086-casablanca.html",
@@ -3039,8 +3235,8 @@
 "Chemin de fer – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126894-chevreuil-d-europe.html": [
-"fr/p/2103351-chevreuil-d-europe.html",
-"Chevreuil d'Europe – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2095751-chevreuil-d-europe.html",
+"Chevreuil d'Europe - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126912-chewing-gum.html": [
 "fr/p/2106481-chewing-gum.html",
@@ -3195,8 +3391,8 @@
 "Coche de plaisance – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18127737-coco-chanel.html": [
-"fr/p/2106877-coco-chanel.html",
-"Coco Chanel – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100755-coco-chanel.html",
+"Coco Chanel - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18127767-cocotier.html": [
 "fr/p/2359991-cocotier.html",
@@ -3287,8 +3483,8 @@
 "Conseil national – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18128766-constantin-ier.html": [
-"fr/p/2105749-constantin-ier.html",
-"Constantin Ier – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100205-constantin-ier.html",
+"Constantin Ier - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18128889-continent.html": [
 "fr/p/2100208-continent.html",
@@ -3319,8 +3515,8 @@
 "Cordillère des Andes – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18129205-corne.html": [
-"fr/p/2105726-corne.html",
-"Corne – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100171-corne.html",
+"Corne - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18129261-corneille-noire.html": [
 "fr/p/2099512-corneille-noire.html",
@@ -3371,8 +3567,8 @@
 "Courgette – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18129751-courrier.html": [
-"fr/p/2099932-courrier.html",
-"Courrier - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2105603-courrier.html",
+"Courrier – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18129786-courrier-electronique.html": [
 "fr/p/2106632-courrier-electronique.html",
@@ -3515,8 +3711,8 @@
 "Danemark – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18131364-cygne.html": [
-"fr/p/2096246-cygne.html",
-"Cygne - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2104413-cygne.html",
+"Cygne – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18131403-cur.html": [
 "fr/p/2106594-cur.html",
@@ -3587,8 +3783,8 @@
 "Digestion – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18132280-digue.html": [
-"fr/p/2106194-digue.html",
-"Digue – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2101345-digue.html",
+"Digue - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18132318-dindon-sauvage.html": [
 "fr/p/2095509-dindon-sauvage.html",
@@ -3607,8 +3803,8 @@
 "Discothèque – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18132470-disque-blu-ray.html": [
-"fr/p/2106852-disque-blu-ray.html",
-"Disque Blu-ray – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100562-disque-blu-ray.html",
+"Disque Blu-ray - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18132508-disque-celeste-de-nebra.html": [
 "fr/p/2106542-disque-celeste-de-nebra.html",
@@ -3735,8 +3931,8 @@
 "Elfe – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18133690-eliomys-quercinus.html": [
-"fr/p/2095627-eliomys-quercinus.html",
-"Eliomys quercinus - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2103237-eliomys-quercinus.html",
+"Eliomys quercinus – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18133726-ella-fitzgerald.html": [
 "fr/p/2102089-ella-fitzgerald.html",
@@ -3771,8 +3967,8 @@
 "Enfant soldat – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18133976-engrais.html": [
-"fr/p/2105760-engrais.html",
-"Engrais – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100242-engrais.html",
+"Engrais - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18133996-enseignant.html": [
 "fr/p/2100137-enseignant.html",
@@ -3807,8 +4003,8 @@
 "Eswatini – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18134206-euro.html": [
-"fr/p/2104516-euro.html",
-"Euro – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2098426-euro.html",
+"Euro - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18134232-europe.html": [
 "fr/p/2104647-europe.html",
@@ -3843,8 +4039,8 @@
 "Debrecen – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18134446-falco.html": [
-"fr/p/2106786-falco.html",
-"Falco – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2096391-falco.html",
+"Falco - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18134467-farine.html": [
 "fr/p/2101514-farine.html",
@@ -3959,8 +4155,8 @@
 "Nice – Fiche de géographie : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18135119-flechettes.html": [
-"fr/p/2099738-flechettes.html",
-"Fléchettes - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2105524-flechettes.html",
+"Fléchettes – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18135148-flute.html": [
 "fr/p/2102315-flute.html",
@@ -4007,8 +4203,8 @@
 "Four à micro-ondes – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18135467-fourrure.html": [
-"fr/p/2099780-fourrure.html",
-"Fourrure - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2105544-fourrure.html",
+"Fourrure – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18135486-fraction.html": [
 "fr/p/2360413-fraction.html",
@@ -4183,8 +4379,8 @@
 "Glis glis – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18136966-gengis-khan.html": [
-"fr/p/2104469-gengis-khan.html",
-"Gengis Khan – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2096440-gengis-khan.html",
+"Gengis Khan - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18137015-gibraltar.html": [
 "fr/p/2105710-gibraltar.html",
@@ -4227,8 +4423,8 @@
 "Grand Tétras – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18137416-grand-duc-de-luxembourg.html": [
-"fr/p/2105816-grand-duc-de-luxembourg.html",
-"Grand-duc de Luxembourg – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100337-grand-duc-de-luxembourg.html",
+"Grand-duc de Luxembourg - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18137438-grande-roue.html": [
 "fr/p/2097108-grande-roue.html",
@@ -4259,8 +4455,8 @@
 "Grue – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18137680-grue-cendree.html": [
-"fr/p/2100323-grue-cendree.html",
-"Grue cendrée - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2105806-grue-cendree.html",
+"Grue cendrée – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18137723-grece.html": [
 "fr/p/2098147-grece.html",
@@ -4407,8 +4603,8 @@
 "Handball – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18141325-handicap.html": [
-"fr/p/2106158-handicap.html",
-"Handicap – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2101273-handicap.html",
+"Handicap - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18141356-hanoucca.html": [
 "fr/p/2106983-hanoucca.html",
@@ -4499,8 +4695,8 @@
 "Air – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18142209-alaudidae.html": [
-"fr/p/2101575-alaudidae.html",
-"Alaudidae - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2106320-alaudidae.html",
+"Alaudidae – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18142231-allemand.html": [
 "fr/p/2082530-allemand.html",
@@ -4683,8 +4879,8 @@
 "Calcium – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18143591-canton-d-uri.html": [
-"fr/p/2095938-canton-d-uri.html",
-"Canton d'Uri - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2103658-canton-d-uri.html",
+"Canton d'Uri – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18143609-capra.html": [
 "fr/p/2098869-capra.html",
@@ -4767,8 +4963,8 @@
 "Cheloniidae – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18144148-cheval-de-troie.html": [
-"fr/p/2380678-cheval-de-troie.html",
-"Cheval de Troie – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2096111-cheval-de-troie.html",
+"Cheval de Troie – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18144174-chisinau.html": [
 "fr/p/2369636-chisinau.html",
@@ -5151,8 +5347,8 @@
 "Forestier – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18146671-foret.html": [
-"fr/p/2100029-foret.html",
-"Forêt - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2105650-foret.html",
+"Forêt – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18146681-foret-humide.html": [
 "fr/p/2105668-foret-humide.html",
@@ -5391,8 +5587,8 @@
 "Hiroshima – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18148068-hirundinidae.html": [
-"fr/p/2096230-hirundinidae.html",
-"Hirundinidae - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2104410-hirundinidae.html",
+"Hirundinidae – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18148117-henri-rousseau.html": [
 "fr/p/2095946-henri-rousseau.html",
@@ -5599,8 +5795,8 @@
 "Johanna Spyri – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18153454-johannesbourg.html": [
-"fr/p/2105409-johannesbourg.html",
-"Johannesbourg – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2099521-johannesbourg.html",
+"Johannesbourg - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18153494-jordanie.html": [
 "fr/p/2098747-jordanie.html",
@@ -5811,8 +6007,8 @@
 "Lacertidae – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18154999-lagos.html": [
-"fr/p/2106311-lagos.html",
-"Lagos – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2101559-lagos.html",
+"Lagos - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18155019-lait.html": [
 "fr/p/2363717-lait.html",
@@ -6031,8 +6227,8 @@
 "Les Trois Mousquetaires – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18156942-joseph-beuys.html": [
-"fr/p/2098000-joseph-beuys.html",
-"Joseph Beuys – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2096151-joseph-beuys.html",
+"Joseph Beuys - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18156960-les-verts.html": [
 "fr/p/2104720-les-verts.html",
@@ -6087,8 +6283,8 @@
 "Liechtenstein – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18157326-lime.html": [
-"fr/p/2105794-lime.html",
-"Lime – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100309-lime.html",
+"Lime - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18157349-limes.html": [
 "fr/p/2100845-limes.html",
@@ -6275,8 +6471,8 @@
 "Madrid – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18158567-magie.html": [
-"fr/p/2106257-magie.html",
-"Magie – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2101467-magie.html",
+"Magie - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18158589-magnesium.html": [
 "fr/p/2379170-magnesium.html",
@@ -6319,8 +6515,8 @@
 "Malaisie – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18158830-maldives.html": [
-"fr/p/2106271-maldives.html",
-"Maldives – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2101495-maldives.html",
+"Maldives - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18158868-mali.html": [
 "fr/p/2106084-mali.html",
@@ -6351,16 +6547,16 @@
 "Manchester United Football Club – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18159705-mandarin-standard.html": [
-"fr/p/2100129-mandarin-standard.html",
-"Mandarin standard - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2105707-mandarin-standard.html",
+"Mandarin standard – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18159730-manganese.html": [
 "fr/p/2371029-manganese.html",
 "Manganèse - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18159754-manifestation.html": [
-"fr/p/2106466-manifestation.html",
-"Manifestation – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2392569-manifestation.html",
+"Manifestation – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18159779-manioc.html": [
 "fr/p/2101750-manioc.html",
@@ -6542,6 +6738,10 @@
 "fr/p/2095638-mer-morte.html",
 "Mer Morte – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18167094-mousson.html": [
+"fr/p/2095930-mousson.html",
+"Mousson – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18167222-mythe.html": [
 "fr/p/2371107-mythe.html",
 "Mythe – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -6598,6 +6798,10 @@
 "fr/p/2098850-parlement.html",
 "Parlement – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18170443-patrimoine-mondial.html": [
+"fr/p/2105653-patrimoine-mondial.html",
+"Patrimoine mondial – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18170525-pays-de-galles.html": [
 "fr/p/2101169-pays-de-galles.html",
 "Pays de Galles – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -6626,13 +6830,21 @@
 "fr/p/2372420-pfirsich.html",
 "Pfirsich - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18171207-pinales.html": [
+"fr/p/2105783-pinales.html",
+"Pinales – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18171245-planetarium.html": [
-"fr/p/2102904-planetarium.html",
-"Planétarium – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2392230-planetarium.html",
+"Planétarium – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18171337-pluton.html": [
 "fr/p/2102976-pluton.html",
 "Pluton – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18171354-plutonium.html": [
+"fr/p/2104146-plutonium.html",
+"Plutonium – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18171448-poison.html": [
 "fr/p/2372484-poison.html",
@@ -6698,6 +6910,10 @@
 "fr/p/2372544-proverbe.html",
 "Proverbe - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18172875-prehistoire.html": [
+"fr/p/2103263-prehistoire.html",
+"Préhistoire – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18172894-preposition.html": [
 "fr/p/2103918-preposition.html",
 "Préposition – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -6746,6 +6962,10 @@
 "fr/p/2375107-cuir.html",
 "Cuir – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18175892-dalai-lama.html": [
+"fr/p/2375123-dalai-lama.html",
+"Dalaï-lama – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18175914-diabolo.html": [
 "fr/p/2375144-diabolo.html",
 "Diabolo – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -6753,6 +6973,10 @@
 "fr/p/18175951-dune.html": [
 "fr/p/2375927-dune.html",
 "Dune – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18176639-fee.html": [
+"fr/p/2375935-fee.html",
+"Fée – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18176678-geocaching.html": [
 "fr/p/2375940-geocaching.html",
@@ -6838,6 +7062,14 @@
 "fr/p/2376024-nez.html",
 "Nez – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18184452-nicaragua.html": [
+"fr/p/2100164-nicaragua.html",
+"Nicaragua – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18184469-nickel.html": [
+"fr/p/2104149-nickel.html",
+"Nickel – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18184609-nom.html": [
 "fr/p/2106855-nom.html",
 "Nom – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -6853,6 +7085,10 @@
 "fr/p/18184783-mer-d-aral.html": [
 "fr/p/2099645-mer-d-aral.html",
 "Mer d'Aral – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18184917-meuble.html": [
+"fr/p/2364143-meuble.html",
+"Meuble – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18184961-mexique.html": [
 "fr/p/2364152-mexique.html",
@@ -6922,6 +7158,10 @@
 "fr/p/2364301-mythologie-grecque.html",
 "Mythologie grecque – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18186943-metre.html": [
+"fr/p/2375201-metre.html",
+"Mètre – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18186981-mecanicien-automobile.html": [
 "fr/p/2099580-mecanicien-automobile.html",
 "Mécanicien automobile – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -6941,6 +7181,10 @@
 "fr/p/18187292-metal.html": [
 "fr/p/2102185-metal.html",
 "Métal – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18187303-methanisation.html": [
+"fr/p/2100380-methanisation.html",
+"Méthanisation – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18187330-metro.html": [
 "fr/p/2364330-metro.html",
@@ -6965,6 +7209,10 @@
 "fr/p/18187561-neige.html": [
 "fr/p/2360905-neige.html",
 "Neige – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18187634-noyer.html": [
+"fr/p/2103109-noyer.html",
+"Noyer – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18187712-nepal.html": [
 "fr/p/2371128-nepal.html",
@@ -7082,6 +7330,10 @@
 "fr/p/2096854-pendule.html",
 "Pendule – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18189478-permis-de-conduire.html": [
+"fr/p/2364604-permis-de-conduire.html",
+"Permis de conduire – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18189486-perruche-ondulee.html": [
 "fr/p/2095106-perruche-ondulee.html",
 "Perruche ondulée – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -7190,9 +7442,17 @@
 "fr/p/2103214-rangifer-tarandus.html",
 "Rangifer tarandus – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18191043-relique.html": [
+"fr/p/2103177-relique.html",
+"Relique – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18191075-chelles.html": [
 "fr/p/2388429-chelles.html",
 "Chelles – Fiche de géographie : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18191083-renard-polaire.html": [
+"fr/p/2098884-renard-polaire.html",
+"Renard polaire – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18191099-renard-roux.html": [
 "fr/p/2103762-renard-roux.html",
@@ -7262,6 +7522,10 @@
 "fr/p/2106687-rouille.html",
 "Rouille – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18192161-route-de-la-soie.html": [
+"fr/p/2372885-route-de-la-soie.html",
+"Route de la soie – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18192241-ruisseau.html": [
 "fr/p/2102355-ruisseau.html",
 "Ruisseau – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -7269,6 +7533,10 @@
 "fr/p/18192306-rutherfordium.html": [
 "fr/p/2104970-rutherfordium.html",
 "Rutherfordium – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18192341-realisme.html": [
+"fr/p/2097988-realisme.html",
+"Réalisme – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18192360-recit.html": [
 "fr/p/2372925-recit.html",
@@ -7281,6 +7549,10 @@
 "fr/p/18192417-republique-centrafricaine.html": [
 "fr/p/2104697-republique-centrafricaine.html",
 "République centrafricaine – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18192514-russe.html": [
+"fr/p/2098830-russe.html",
+"Russe – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18192542-reunification-allemande.html": [
 "fr/p/2373121-reunification-allemande.html",
@@ -7382,6 +7654,10 @@
 "fr/p/2106758-shanghai.html",
 "Shanghai – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18194220-siberie.html": [
+"fr/p/2103466-siberie.html",
+"Sibérie – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18194283-silicium.html": [
 "fr/p/2373230-silicium.html",
 "Silicium – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -7438,6 +7714,10 @@
 "fr/p/2101253-superstition.html",
 "Superstition – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18195791-suricate.html": [
+"fr/p/2101962-suricate.html",
+"Suricate – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18195822-suede.html": [
 "fr/p/2106693-suede.html",
 "Suède – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -7462,6 +7742,10 @@
 "fr/p/2095527-senegal.html",
 "Sénégal – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18196324-separation-des-pouvoirs.html": [
+"fr/p/2106543-separation-des-pouvoirs.html",
+"Séparation des pouvoirs – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18196380-seville.html": [
 "fr/p/2096044-seville.html",
 "Séville – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -7481,6 +7765,10 @@
 "fr/p/18196611-talibans.html": [
 "fr/p/2365059-talibans.html",
 "Talibans – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18196647-tallinn.html": [
+"fr/p/2100070-tallinn.html",
+"Tallinn – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18196732-tambour.html": [
 "fr/p/2103118-tambour.html",
@@ -7545,6 +7833,10 @@
 "fr/p/18198328-tique.html": [
 "fr/p/2097236-tique.html",
 "Tique – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18198351-tirana.html": [
+"fr/p/2103136-tirana.html",
+"Tirana – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18198397-titanic.html": [
 "fr/p/2095823-titanic.html",
@@ -7618,6 +7910,10 @@
 "fr/p/2374710-telegraphie.html",
 "Télégraphie – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18199877-telephone-mobile.html": [
+"fr/p/2102341-telephone-mobile.html",
+"Téléphone mobile – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18200048-ukraine.html": [
 "fr/p/2379126-ukraine.html",
 "Ukraine – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
@@ -7629,6 +7925,10 @@
 "fr/p/18200210-uniforme.html": [
 "fr/p/2106104-uniforme.html",
 "Uniforme – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18200309-uranus.html": [
+"fr/p/2095700-uranus.html",
+"Uranus – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18200362-uruguay.html": [
 "fr/p/2097813-uruguay.html",
@@ -7690,6 +7990,10 @@
 "fr/p/2095540-vilnius.html",
 "Vilnius – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18201295-violoncelle.html": [
+"fr/p/2098005-violoncelle.html",
+"Violoncelle – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18201380-vladimir-poutine.html": [
 "fr/p/2102884-vladimir-poutine.html",
 "Vladimir Poutine – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -7742,6 +8046,14 @@
 "fr/p/2365212-yangtse.html",
 "Yangtsé – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18202155-yo-yo.html": [
+"fr/p/2101923-yo-yo.html",
+"Yo-yo – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18202227-youri-gagarine.html": [
+"fr/p/2100373-youri-gagarine.html",
+"Youri Gagarine – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18202335-zagreb.html": [
 "fr/p/2096892-zagreb.html",
 "Zagreb – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -7782,6 +8094,10 @@
 "fr/p/2365224-education.html",
 "Éducation – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
+"fr/p/18203139-eglise-saint-paul-de-francfort.html": [
+"fr/p/2106444-eglise-saint-paul-de-francfort.html",
+"Église Saint-Paul de Francfort – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
 "fr/p/18203183-eglise-catholique.html": [
 "fr/p/2368881-eglise-catholique.html",
 "Église catholique – Fiche : texte à trous, compréhension orale et mots mêlés"
@@ -7797,6 +8113,10 @@
 "fr/p/18203410-epice.html": [
 "fr/p/2102252-epice.html",
 "Épice – Fiche : texte à trous, compréhension orale et mots mêlés"
+],
+"fr/p/18203422-epilepsie.html": [
+"fr/p/2106990-epilepsie.html",
+"Épilepsie – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18203436-epinard.html": [
 "fr/p/2098024-epinard.html",
