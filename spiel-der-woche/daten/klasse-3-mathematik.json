@@ -1,0 +1,163 @@
+{
+  "klasse": 3,
+  "fach": "Mathematik",
+  "versatz": 2,
+  "saetze": [
+    {
+      "typ": "paare",
+      "titel": "Einmaleins-Paare",
+      "aufgaben": [
+        {
+          "aufgabe": "2 × 3",
+          "loesung": 6
+        },
+        {
+          "aufgabe": "4 × 2",
+          "loesung": 8
+        },
+        {
+          "aufgabe": "5 × 2",
+          "loesung": 10
+        },
+        {
+          "aufgabe": "3 × 4",
+          "loesung": 12
+        }
+      ]
+    },
+    {
+      "typ": "duell",
+      "titel": "Rechenduell bis 100",
+      "aufgaben": [
+        {
+          "aufgabe": "28 + 17",
+          "loesung": 45,
+          "falsch": [
+            35,
+            44
+          ]
+        },
+        {
+          "aufgabe": "76 - 28",
+          "loesung": 48,
+          "falsch": [
+            38,
+            52
+          ]
+        },
+        {
+          "aufgabe": "56 + 37",
+          "loesung": 93,
+          "falsch": [
+            83,
+            87
+          ]
+        },
+        {
+          "aufgabe": "91 - 26",
+          "loesung": 65,
+          "falsch": [
+            75,
+            85
+          ]
+        },
+        {
+          "aufgabe": "48 + 24",
+          "loesung": 72,
+          "falsch": [
+            62,
+            82
+          ]
+        },
+        {
+          "aufgabe": "82 - 39",
+          "loesung": 43,
+          "falsch": [
+            53,
+            57
+          ]
+        }
+      ]
+    },
+    {
+      "typ": "blitz",
+      "titel": "Stimmt die Rechnung?",
+      "aufgaben": [
+        {
+          "aufgabe": "19 + 24",
+          "loesung": 43,
+          "wahr": true
+        },
+        {
+          "aufgabe": "80 - 37",
+          "loesung": 47,
+          "wahr": false
+        },
+        {
+          "aufgabe": "35 + 18",
+          "loesung": 53,
+          "wahr": true
+        },
+        {
+          "aufgabe": "63 - 26",
+          "loesung": 47,
+          "wahr": false
+        }
+      ]
+    },
+    {
+      "typ": "duell",
+      "titel": "Rechenduell bis 1.000",
+      "aufgaben": [
+        {
+          "aufgabe": "126 + 241",
+          "loesung": 367,
+          "falsch": [
+            357,
+            377
+          ]
+        },
+        {
+          "aufgabe": "438 - 125",
+          "loesung": 313,
+          "falsch": [
+            303,
+            312
+          ]
+        },
+        {
+          "aufgabe": "245 + 132",
+          "loesung": 377,
+          "falsch": [
+            387,
+            397
+          ]
+        },
+        {
+          "aufgabe": "586 - 264",
+          "loesung": 322,
+          "falsch": [
+            312,
+            332
+          ]
+        },
+        {
+          "aufgabe": "317 + 252",
+          "loesung": 569,
+          "falsch": [
+            579,
+            669
+          ]
+        },
+        {
+          "aufgabe": "695 - 273",
+          "loesung": 422,
+          "falsch": [
+            412,
+            420
+          ]
+        }
+      ]
+    }
+  ]
+}

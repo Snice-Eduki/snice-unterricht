@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #172e2b;
+  background: #f3f6eb;
+  --gruen: #16564c;
+  --rand: #b6c7b9;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.rahmen { width: min(94%, 68rem); margin-inline: auto; }
+.kopf { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; padding-block: 1.15rem; border-bottom: 1px solid var(--rand); }
+a { color: #145349; text-underline-offset: .2em; }
+.kopf a { font-weight: 700; }
+main { padding-block: clamp(1.5rem, 4vw, 3rem); }
+h1, h2 { line-height: 1.1; margin: 0 0 .65rem; }
+h1 { font-size: clamp(2rem, 5vw, 4rem); letter-spacing: -.035em; }
+h2 { font-size: clamp(1.65rem, 4vw, 2.8rem); }
+p { line-height: 1.5; }
+.einleitung, .fach { font-size: 1.1rem; }
+.fach { margin: 0 0 .45rem; font-weight: 700; color: var(--gruen); }
+.uhr { font-variant-numeric: tabular-nums; }
+.uhr time { white-space: nowrap; font-weight: 800; }
+.klassen, .optionen { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .65rem; }
+.klassenkarte, .spielfeld { border: 1px solid var(--rand); border-radius: 1.15rem; background: #fffef9; padding: clamp(1rem, 3vw, 2rem); }
+.klassenkarte { display: grid; gap: .4rem; text-decoration: none; }
+.klassenkarte:hover { background: #e1efda; }
+.klassenkarte strong { font-size: 1.35rem; }
+button {
+  background: #e6f0df;
+  border: 2px solid #5b8674;
+  color: #172e2b;
+  border-radius: .65rem;
+  font: inherit;
+  font-weight: 700;
+  min-height: 3rem;
+  padding: .5rem .85rem;
+  cursor: pointer;
+}
+button:hover:enabled { background: #d3e6c9; }
+:focus-visible { outline: 3px solid #7940a0; outline-offset: 3px; }
+button:disabled { cursor: default; }
+button.ausgewaehlt { background: #fff0c1; border-color: #816328; }
+button.paar { background: #cfe6d5; border-color: #417b52; }
+.rechnung { font-size: clamp(2rem, 6vw, 4.65rem); font-weight: 800; margin: .25em 0; }
+.optionen button { font-size: clamp(1.25rem, 3vw, 2rem); }
+.karten { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; }
+.karten button { font-size: clamp(1rem, 3.5vw, 2.2rem); min-height: clamp(3.2rem, 9vw, 6rem); padding-inline: .15rem; }
+.teams { display: flex; flex-wrap: wrap; gap: .45rem 1rem; font-weight: 700; }
+.feedback { min-height: 1.5em; overflow-wrap: anywhere; }
+.material, footer { font-size: .95rem; }
+footer { border-top: 1px solid var(--rand); padding-block: 1rem; }
