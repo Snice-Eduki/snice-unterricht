@@ -1472,6 +1472,10 @@
 "es/musica.html",
 "musica"
 ],
+"es/p/17899305-automovil.html": [
+"es/recursos.html",
+"Todos los recursos"
+],
 "es/p/17899786-bamberg.html": [
 "es/recursos.html",
 "Todos los recursos"
@@ -1536,7 +1540,15 @@
 "es/recursos.html",
 "Todos los recursos"
 ],
+"es/p/17913861-marmol.html": [
+"es/recursos.html",
+"Todos los recursos"
+],
 "es/p/17914305-nordlingen.html": [
+"es/recursos.html",
+"Todos los recursos"
+],
+"es/p/17915815-ortoedro.html": [
 "es/recursos.html",
 "Todos los recursos"
 ],
@@ -1561,6 +1573,10 @@
 "Todos los recursos"
 ],
 "es/p/17921165-rothenburg-ob-der-tauber.html": [
+"es/recursos.html",
+"Todos los recursos"
+],
+"es/p/17922497-tecnecio.html": [
 "es/recursos.html",
 "Todos los recursos"
 ],
@@ -1596,13 +1612,49 @@
 "es/recursos.html",
 "Todos los recursos"
 ],
+"es/p/18323329-el-poder-del-rey-sol-busqueda-del-tesoro-de-lectura.html": [
+"es/p/18323329-el-rey-sol-busqueda-del-tesoro-de-lectura.html",
+"«El Rey Sol» – Búsqueda del tesoro de lectura"
+],
+"es/p/2088463-dardos.html": [
+"es/p/17904174-dardos.html",
+"Dardos – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
+"es/p/2088884-comercio.html": [
+"es/p/17903016-comercio.html",
+"Comercio – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
+"es/p/2088908-alaska.html": [
+"es/p/17897739-alaska.html",
+"Alaska – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
 "es/p/2095178-gunther-uecker.html": [
 "es/p/18175379-gunther-uecker.html",
 "Günther Uecker – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
+"es/p/2095265-periodico.html": [
+"es/p/17915453-periodico.html",
+"Periódico – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
 "es/p/2095292-tormenta-electrica.html": [
 "es/p/18178763-tormenta-electrica.html",
 "Tormenta eléctrica – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
+"es/p/2095312-henri-rousseau.html": [
+"es/p/17909776-henri-rousseau.html",
+"Henri Rousseau – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
+"es/p/2095796-somalia.html": [
+"es/p/17922828-somalia.html",
+"Somalia – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
+"es/p/2095800-imperio-otomano.html": [
+"es/p/17910589-imperio-otomano.html",
+"Imperio otomano – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
+"es/p/2095919-muerte.html": [
+"es/p/17913811-muerte.html",
+"Muerte – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
 "es/p/2096367-vasco-da-gama.html": [
 "es/p/18183395-vasco-da-gama.html",
@@ -1636,13 +1688,25 @@
 "es/p/18175317-cancer.html",
 "Cáncer – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
+"es/p/2099936-menstruacion.html": [
+"es/p/18147789-menstruacion.html",
+"Menstruación – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
 "es/p/2100114-squalius-cephalus.html": [
 "es/p/18177180-squalius-cephalus.html",
 "Squalius cephalus – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
+"es/p/2101008-jura.html": [
+"es/p/18134427-jura.html",
+"Jura – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
 "es/p/2101211-spiel-des-jahres.html": [
 "es/p/18177150-spiel-des-jahres.html",
 "Spiel des Jahres – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
+"es/p/2101242-psicologia.html": [
+"es/p/17917323-psicologia.html",
+"Psicología – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
 "es/p/2101942-ventana.html": [
 "es/p/18183511-ventana.html",
@@ -1651,6 +1715,14 @@
 "es/p/2102316-poesia-lirica.html": [
 "es/p/18175451-poesia-lirica.html",
 "Poesía lírica – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
+"es/p/2104013-horno-de-microondas.html": [
+"es/p/18129967-horno-de-microondas.html",
+"Horno de microondas – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
+],
+"es/p/2105087-juglans.html": [
+"es/p/17912444-juglans.html",
+"Juglans – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
 "es/p/2366217-sodio.html": [
 "es/p/18177106-sodio.html",
@@ -1816,38 +1888,6 @@
 "es/p/18175343-eco.html",
 "Eco – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
 ],
-"es/p/2375730-marmol.html": [
-"es/p/17913861-marmol.html",
-"Mármol – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
-],
-"es/p/2375739-ortoedro.html": [
-"es/p/17915815-ortoedro.html",
-"Ortoedro – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
-],
-"es/p/2375749-tecnecio.html": [
-"es/p/17922497-tecnecio.html",
-"Tecnecio – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
-],
-"es/p/2375761-automovil.html": [
-"es/p/17899305-automovil.html",
-"Automóvil – Ficha: texto con huecos, comprensión auditiva y sopa de letras"
-],
-"es/p/2376071-dardos.html": [
-"es/p/17904174-dardos.html",
-"Dardos – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2376074-juglans.html": [
-"es/p/17912444-juglans.html",
-"Juglans – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2376077-jura.html": [
-"es/p/18134427-jura.html",
-"Jura – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2376080-somalia.html": [
-"es/p/17922828-somalia.html",
-"Somalia – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
 "es/p/2378962-gremio.html": [
 "es/p/18175366-gremio.html",
 "Gremio – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
@@ -1903,42 +1943,6 @@
 "es/p/2380103-pensamiento.html": [
 "es/p/18170212-pensamiento.html",
 "Pensamiento – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2392540-horno-de-microondas.html": [
-"es/p/18129967-horno-de-microondas.html",
-"Horno de microondas – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2392544-psicologia.html": [
-"es/p/17917323-psicologia.html",
-"Psicología – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2392578-alaska.html": [
-"es/p/17897739-alaska.html",
-"Alaska – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2392591-comercio.html": [
-"es/p/17903016-comercio.html",
-"Comercio – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2392599-henri-rousseau.html": [
-"es/p/17909776-henri-rousseau.html",
-"Henri Rousseau – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2392605-imperio-otomano.html": [
-"es/p/17910589-imperio-otomano.html",
-"Imperio otomano – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2392612-menstruacion.html": [
-"es/p/18147789-menstruacion.html",
-"Menstruación – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2392621-muerte.html": [
-"es/p/17913811-muerte.html",
-"Muerte – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
-],
-"es/p/2392645-periodico.html": [
-"es/p/17915453-periodico.html",
-"Periódico – Ficha de comprensión lectora primaria: texto con huecos y sopa de letras"
 ],
 "es/p/2397511-taller-de-deporte-atletismo-correr-saltar-y-lanzar-tarjetas-de-tareas.html": [
 "es/recursos.html",
@@ -2815,8 +2819,8 @@
 "Botswana – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18120489-bouche.html": [
-"fr/p/2104737-bouche.html",
-"Bouche – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2099294-bouche.html",
+"Bouche - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18120533-bouddha.html": [
 "fr/p/2106836-bouddha.html",
@@ -2995,8 +2999,8 @@
 "Canal de Panama – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18122270-canal-de-suez.html": [
-"fr/p/2105632-canal-de-suez.html",
-"Canal de Suez – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100012-canal-de-suez.html",
+"Canal de Suez - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18122304-canberra.html": [
 "fr/p/2106283-canberra.html",
@@ -3059,16 +3063,16 @@
 "Carl Friedrich Gauss – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18122752-carl-von-linne.html": [
-"fr/p/2101521-carl-von-linne.html",
-"Carl von Linné - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2106291-carl-von-linne.html",
+"Carl von Linné – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126214-carnaval.html": [
 "fr/p/2099562-carnaval.html",
 "Carnaval – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126231-carotte.html": [
-"fr/p/2101424-carotte.html",
-"Carotte – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2392204-carotte.html",
+"Carotte – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126250-carpe-commune.html": [
 "fr/p/2099829-carpe-commune.html",
@@ -3083,8 +3087,8 @@
 "Carthage – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126291-cartilage.html": [
-"fr/p/2096106-cartilage.html",
-"Cartilage - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2365890-cartilage.html",
+"Cartilage – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126305-casablanca.html": [
 "fr/p/2106086-casablanca.html",
@@ -3235,8 +3239,8 @@
 "Chemin de fer – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126894-chevreuil-d-europe.html": [
-"fr/p/2103351-chevreuil-d-europe.html",
-"Chevreuil d'Europe – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2095751-chevreuil-d-europe.html",
+"Chevreuil d'Europe - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18126912-chewing-gum.html": [
 "fr/p/2106481-chewing-gum.html",
@@ -3279,8 +3283,8 @@
 "Chocolat – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18127104-chouette-hulotte.html": [
-"fr/p/2101122-chouette-hulotte.html",
-"Chouette hulotte – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2392579-chouette-hulotte.html",
+"Chouette hulotte – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18127124-christianisme.html": [
 "fr/p/2099987-christianisme.html",
@@ -3515,8 +3519,8 @@
 "Cordillère des Andes – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18129205-corne.html": [
-"fr/p/2105726-corne.html",
-"Corne – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100171-corne.html",
+"Corne - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18129261-corneille-noire.html": [
 "fr/p/2099512-corneille-noire.html",
@@ -3743,8 +3747,8 @@
 "Dasypodidae – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18131748-degre-celsius.html": [
-"fr/p/2105597-degre-celsius.html",
-"Degré Celsius – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2099913-degre-celsius.html",
+"Degré Celsius - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18131793-delhi.html": [
 "fr/p/2360133-delhi.html",
@@ -3987,8 +3991,8 @@
 "Equus quagga quagga – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18134119-esperanto.html": [
-"fr/p/2098796-esperanto.html",
-"Espéranto – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2392547-esperanto.html",
+"Espéranto – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18134144-estomac.html": [
 "fr/p/2101902-estomac.html",
@@ -4039,8 +4043,8 @@
 "Debrecen – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18134446-falco.html": [
-"fr/p/2096391-falco.html",
-"Falco - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2106786-falco.html",
+"Falco – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18134467-farine.html": [
 "fr/p/2101514-farine.html",
@@ -4363,8 +4367,8 @@
 "Germanium – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18136687-giacomo-puccini.html": [
-"fr/p/2103285-giacomo-puccini.html",
-"Giacomo Puccini – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2095680-giacomo-puccini.html",
+"Giacomo Puccini - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18136773-giuseppe-verdi.html": [
 "fr/p/2096370-giuseppe-verdi.html",
@@ -4379,8 +4383,8 @@
 "Glis glis – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18136966-gengis-khan.html": [
-"fr/p/2104469-gengis-khan.html",
-"Gengis Khan – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2096440-gengis-khan.html",
+"Gengis Khan - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18137015-gibraltar.html": [
 "fr/p/2105710-gibraltar.html",
@@ -4455,8 +4459,8 @@
 "Grue – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18137680-grue-cendree.html": [
-"fr/p/2105806-grue-cendree.html",
-"Grue cendrée – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100323-grue-cendree.html",
+"Grue cendrée - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18137723-grece.html": [
 "fr/p/2098147-grece.html",
@@ -4695,8 +4699,8 @@
 "Air – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18142209-alaudidae.html": [
-"fr/p/2106320-alaudidae.html",
-"Alaudidae – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2101575-alaudidae.html",
+"Alaudidae - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18142231-allemand.html": [
 "fr/p/2082530-allemand.html",
@@ -4879,8 +4883,8 @@
 "Calcium – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18143591-canton-d-uri.html": [
-"fr/p/2103658-canton-d-uri.html",
-"Canton d'Uri – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2095938-canton-d-uri.html",
+"Canton d'Uri - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18143609-capra.html": [
 "fr/p/2098869-capra.html",
@@ -4963,8 +4967,8 @@
 "Cheloniidae – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18144148-cheval-de-troie.html": [
-"fr/p/2096111-cheval-de-troie.html",
-"Cheval de Troie – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2380678-cheval-de-troie.html",
+"Cheval de Troie – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18144174-chisinau.html": [
 "fr/p/2369636-chisinau.html",
@@ -5347,8 +5351,8 @@
 "Forestier – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18146671-foret.html": [
-"fr/p/2105650-foret.html",
-"Forêt – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2100029-foret.html",
+"Forêt - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18146681-foret-humide.html": [
 "fr/p/2105668-foret-humide.html",
@@ -5587,8 +5591,8 @@
 "Hiroshima – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18148068-hirundinidae.html": [
-"fr/p/2104410-hirundinidae.html",
-"Hirundinidae – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2096230-hirundinidae.html",
+"Hirundinidae - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18148117-henri-rousseau.html": [
 "fr/p/2095946-henri-rousseau.html",
@@ -5879,8 +5883,8 @@
 "Kazakhstan – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18154012-keir-starmer.html": [
-"fr/p/2105552-keir-starmer.html",
-"Keir Starmer – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2099795-keir-starmer.html",
+"Keir Starmer - Fiche - texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18154048-kika.html": [
 "fr/p/2363565-kika.html",
@@ -6151,8 +6155,8 @@
 "Larinae – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18156277-larix.html": [
-"fr/p/2098811-larix.html",
-"Larix – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2379517-larix.html",
+"Larix – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18156305-larve.html": [
 "fr/p/2363761-larve.html",
@@ -6283,8 +6287,8 @@
 "Liechtenstein – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18157326-lime.html": [
-"fr/p/2100309-lime.html",
-"Lime - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2105794-lime.html",
+"Lime – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18157349-limes.html": [
 "fr/p/2100845-limes.html",
@@ -6539,8 +6543,8 @@
 "Manchester – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18159656-manchester-city-football-club.html": [
-"fr/p/2100929-manchester-city-football-club.html",
-"Manchester City Football Club - Fiche - texte à trous, compréhension orale et mots mêlés"
+"fr/p/2106898-manchester-city-football-club.html",
+"Manchester City Football Club – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18159680-manchester-united-football-club.html": [
 "fr/p/2364010-manchester-united-football-club.html",
@@ -6835,8 +6839,8 @@
 "Pinales – Fiche : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18171245-planetarium.html": [
-"fr/p/2102904-planetarium.html",
-"Planétarium – Fiche : texte à trous, compréhension orale et mots mêlés"
+"fr/p/2392230-planetarium.html",
+"Planétarium – Fiche CM1-CM2 : texte à trous, compréhension orale et mots mêlés"
 ],
 "fr/p/18171337-pluton.html": [
 "fr/p/2102976-pluton.html",
