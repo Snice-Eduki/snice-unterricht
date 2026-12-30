@@ -159,7 +159,7 @@ def render(g):
                                     "contentUrl": f'{SITE}/' + (th["stufen"]["kl7-10"]["farbig"]["pdf"] if "stufen" in th else th["pdf"])}}
                       for th in heute["themen"]]}
     inner = f"""{CSS}<div class="ta" data-k="alle" data-f="alle"><h1>Tagesaktuelle Arbeitsblätter zu Nachrichten – kostenlos</h1>
-<p class="lead">Jeden Tag neu: <strong>kostenlose Arbeitsblätter zu aktuellen Nachrichten</strong> für Klasse 5–6 und 7–10, zu den Themen des täglichen Nachrichten-Reels „Dein Morgen-Update“. Mit Lesetext, Aufgaben, Kartenaufgabe und Lösungsblatt für Lehrkräfte.</p>
+<p class="lead">Jeden Tag neu: <strong>kostenlose Arbeitsblätter zu aktuellen Nachrichten</strong> für Klasse 5–6 und 7–10, zu den Themen des täglichen Nachrichten-Reels „Dein Tagesupdate“. Mit Lesetext, Aufgaben, Kartenaufgabe und Lösungsblatt für Lehrkräfte.</p>
 <nav class="sprung" aria-label="Auf dieser Seite"><a href="#heute">Heute</a><a href="#archiv">Archiv</a><a href="#hinweise">Hinweise</a><a href="newsletter.html">Newsletter</a></nav>
 <h2 id="heute">Heute: {_datum(heute["datum"])}</h2>{wahl}
 <div class="cards">{karten}</div>
