@@ -6264,6 +6264,171 @@
      "foto": "Gunofficial1998, CC BY-SA 4.0, Wikimedia Commons"
     }
    ]
+  },
+  {
+   "datum": "2026-12-30",
+   "themen": [
+    {
+     "id": "o1",
+     "titel": "Der DAX beendet das Jahr im Plus",
+     "fach": "Wirtschaft",
+     "teaser": "Aktienmarkt, Bundesrepublik: Heute war der letzte Börsentag des Jahres.",
+     "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_dax-jahresende-2026.jpg",
+     "foto": "Thomas Richter/user:THOMAS, CC BY-SA 3.0, Wikimedia Commons"
+    },
+    {
+     "id": "o2",
+     "titel": "Wenig Hoffnung auf neue Jobs",
+     "fach": "Wirtschaft / Arbeit",
+     "teaser": "Arbeitsmarkt, Bundesrepublik: Fachleute erwarten im neuen Jahr keine schnelle Besserung bei den Jobs.",
+     "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_arbeitsmarkt-barometer-dezember-2026.jpg",
+     "foto": "Zepraba, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+     "id": "o3",
+     "titel": "8,34 Milliarden Menschen auf der Erde",
+     "fach": "Erdkunde",
+     "teaser": "Weltbevölkerung, ganze Erde: Zum Jahreswechsel leben rund 8,34 Milliarden Menschen auf der Erde.",
+     "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_weltbevoelkerung-jahreswechsel-2026.jpg",
+     "foto": "NASA/Apollo 17 crew, Public domain, Wikimedia Commons"
+    },
+    {
+     "id": "o4",
+     "titel": "Preise in Spanien steigen langsamer",
+     "fach": "Wirtschaft",
+     "teaser": "Inflationsrate, Spanien: In Spanien hat sich die Teuerung im Dezember abgeschwächt.",
+     "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_inflation-spanien-dezember-2026.jpg",
+     "foto": "Zarateman, CC0, Wikimedia Commons"
+    },
+    {
+     "id": "o5",
+     "titel": "Klimawandel zeigt sich immer deutlicher",
+     "fach": "Erdkunde / Naturwissenschaften",
+     "teaser": "Wetterforschung, weltweit: Forscher haben eine Bilanz der Wetterextreme in diesem Jahr gezogen.",
+     "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026_kl7-10_farbig.pdf",
+     "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026_Loesung_kl7-10_farbig.pdf",
+     "stufen": {
+      "kl5-6": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026_kl5-6_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026_Loesung_kl5-6_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026_kl5-6_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026_Loesung_kl5-6_sw.pdf"
+       }
+      },
+      "kl7-10": {
+       "farbig": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026_kl7-10_farbig.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026_Loesung_kl7-10_farbig.pdf"
+       },
+       "sw": {
+        "pdf": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026_kl7-10_sw.pdf",
+        "loesung": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026_Loesung_kl7-10_sw.pdf"
+       }
+      }
+     },
+     "thumb": "tagesaktuell/2026-12-30/Tagesaktuell_2026-12-30_extremwetter-bilanz-2026.jpg",
+     "foto": "Tomas Castelazo, CC BY 3.0, Wikimedia Commons"
+    }
+   ]
   }
  ]
 }
